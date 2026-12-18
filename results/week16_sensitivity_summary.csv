@@ -1,0 +1,8 @@
+family,perturbation,rows,routes_changed_pct_mean,routes_changed_pct_max,time_change_pct_mean,time_change_pct_max,max_regret_pct,p_high_range
+CPD,"CPD worse: P(high) x1.2, P(low) x0.8",4,5.75,10.0,2.34,5.26,1.4,0.402..0.770
+CPD,"CPD better: P(high) x0.8, P(low) x1.2",4,7.92,10.33,2.59,5.36,0.82,0.259..0.669
+CPD random,random ±20% (30 draws),120,2.08,9.0,0.59,4.54,0.82,0.298..0.783
+k / Δ,k (= level shift Δ) x1.2,4,8.58,10.33,3.28,10.61,2.36,0.330..0.727
+k / Δ,k (= level shift Δ) x0.8,4,8.67,13.0,2.75,7.56,1.63,0.330..0.727
+base congestion,base congestion x1.2,4,18.67,26.33,12.88,19.88,4.42,0.330..0.727
+base congestion,base congestion x0.8,4,14.08,14.67,10.15,14.49,2.0,0.330..0.727

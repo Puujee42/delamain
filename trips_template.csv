@@ -1,0 +1,4 @@
+origin,destination,departure,weather,minutes,note,congestion
+# HOW TO USE: delete these '#' example rows and add one row per measured car trip; congestion is optional,,,,,,
+# Сүхбаатарын талбай,Нарантуул зах,2026-12-07 08:20,snow,21.5,"example only: stopwatch, door to door",red
+# n682258997,U33,2026-12-08 18:05,clear,44,example only: Вокзал bus stop -> airport (station id),

@@ -1,0 +1,38 @@
+date,name,kind,status,source_url,note
+2026-01-01,New Year,holiday,verified,https://en.wikipedia.org/wiki/Public_holidays_in_Mongolia,fixed date in the Labour Law; also built into calendar_ub.py
+2026-02-17,Tsagaan Sar eve (Bituun),holiday,verified,https://ikon.mn/n/3kvg,government decision: rest day; the working day is moved to Sat 28 Feb
+2026-02-18,Tsagaan Sar day 1,holiday,verified,https://ikon.mn/n/3kvg,lunar; 18 Feb = new year day 1 (ikon.mn); Wikipedia also 18-20 Feb; officeholidays.com says 17-19 Feb
+2026-02-19,Tsagaan Sar day 2,holiday,verified,https://en.wikipedia.org/wiki/Public_holidays_in_Mongolia,lunar; see 2026-02-18
+2026-02-20,Tsagaan Sar day 3,holiday,verified,https://en.wikipedia.org/wiki/Public_holidays_in_Mongolia,lunar; see 2026-02-18
+2026-02-28,Working Saturday (for Bituun 17 Feb),workday,verified,https://ikon.mn/n/3kvg,transferred working day: a Saturday that is a workday
+2026-03-08,International Women's Day,holiday,verified,https://en.wikipedia.org/wiki/Public_holidays_in_Mongolia,fixed date (a Sunday in 2026)
+2026-05-31,Buddha's Birthday,holiday,verified,https://en.wikipedia.org/wiki/Public_holidays_in_Mongolia,lunar; Wikipedia and officeholidays.com agree; a Sunday in 2026
+2026-06-01,Children's Day,holiday,verified,https://en.wikipedia.org/wiki/Public_holidays_in_Mongolia,fixed date
+2026-07-10,Naadam,holiday,verified,https://ikon.mn/n/3ohf,law: 10-15 July (ikon.mn/n/3occ); 2026: rest 10-19 July by government decision
+2026-07-11,Naadam,holiday,verified,https://ikon.mn/n/3ohf,see 2026-07-10
+2026-07-12,Naadam,holiday,verified,https://ikon.mn/n/3ohf,see 2026-07-10
+2026-07-13,Naadam,holiday,verified,https://ikon.mn/n/3ohf,see 2026-07-10
+2026-07-14,Naadam,holiday,verified,https://ikon.mn/n/3ohf,see 2026-07-10
+2026-07-15,Naadam,holiday,verified,https://ikon.mn/n/3ohf,see 2026-07-10
+2026-07-16,Naadam extra rest day,holiday,verified,https://ikon.mn/n/3ohf,government decision 2026-06-24 (11-12 July fell on a weekend); the make-up working days were not found
+2026-07-17,Naadam extra rest day,holiday,verified,https://ikon.mn/n/3ohf,see 2026-07-16
+2026-11-10,Chinggis Khaan's Birthday,holiday,verified,https://ikon.mn/n/3rft,lunar (first day of the first winter month); ikon.mn: rest day Tue 10 Nov
+2026-11-26,Republic Day,holiday,verified,https://ikon.mn/n/3rft,fixed date
+2026-12-29,Independence Day,holiday,verified,https://en.wikipedia.org/wiki/Public_holidays_in_Mongolia,fixed date
+2027-01-01,New Year,holiday,verified,https://www.officeholidays.com/countries/mongolia/2027,fixed date
+2027-02-06,Tsagaan Sar eve (Bituun),holiday,unverified,https://www.officeholidays.com/countries/mongolia/2027,lunar; one secondary source only; whether Bituun is a rest day is decided yearly by the government (a Saturday in 2027)
+2027-02-07,Tsagaan Sar day 1,holiday,unverified,https://www.officeholidays.com/countries/mongolia/2027,lunar; one secondary source; no official decision found
+2027-02-08,Tsagaan Sar day 2,holiday,unverified,https://www.officeholidays.com/countries/mongolia/2027,lunar; see 2027-02-07
+2027-02-09,Tsagaan Sar day 3,holiday,unverified,https://www.officeholidays.com/countries/mongolia/2027,lunar; see 2027-02-07
+2027-03-08,International Women's Day,holiday,verified,https://www.officeholidays.com/countries/mongolia/2027,fixed date
+2027-05-20,Buddha's Birthday,holiday,unverified,https://www.officeholidays.com/countries/mongolia/2027,lunar; one secondary source only
+2027-06-01,Children's Day,holiday,verified,https://www.officeholidays.com/countries/mongolia/2027,fixed date
+2027-07-10,Naadam,holiday,verified,https://ikon.mn/n/3occ,law: 10-15 July; extra or transferred days for 2027 are not decided yet
+2027-07-11,Naadam,holiday,verified,https://ikon.mn/n/3occ,see 2027-07-10
+2027-07-12,Naadam,holiday,verified,https://ikon.mn/n/3occ,see 2027-07-10
+2027-07-13,Naadam,holiday,verified,https://ikon.mn/n/3occ,see 2027-07-10
+2027-07-14,Naadam,holiday,verified,https://ikon.mn/n/3occ,see 2027-07-10
+2027-07-15,Naadam,holiday,verified,https://ikon.mn/n/3occ,see 2027-07-10
+2027-11-29,Chinggis Khaan's Birthday,holiday,unverified,https://www.officeholidays.com/countries/mongolia/2027,lunar; officeholidays.com says 29 Nov; Wikipedia's table shows 10 Nov; no official source found
+2027-11-26,Republic Day,holiday,verified,https://www.officeholidays.com/countries/mongolia/2027,fixed date
+2027-12-29,Independence Day,holiday,verified,https://www.officeholidays.com/countries/mongolia/2027,fixed date

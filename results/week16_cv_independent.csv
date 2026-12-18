@@ -1,0 +1,27 @@
+world,trips,model,rmse_min,mae_min,bias_min,mape_pct,rmse_workday,rmse_weekend_holiday,data
+hidden_var,480,no network (base congestion),2.45,1.772,-0.647,13.38,2.571,2.19,SYNTHETIC
+hidden_var,480,"Week XIII network, assumed CPD",2.498,1.791,-0.503,13.54,2.474,2.546,SYNTHETIC
+hidden_var,480,"Week XIII network, learned",2.383,1.703,0.024,13.12,2.364,2.422,SYNTHETIC
+hidden_var,480,"Week XVI network, assumed CPD",2.377,1.713,-0.572,12.81,2.408,2.315,SYNTHETIC
+hidden_var,480,"Week XVI network, learned",2.341,1.666,0.009,12.72,2.365,2.292,SYNTHETIC
+hidden_var,480,"Week XVI network, learned + k fitted",2.337,1.675,-0.145,12.73,2.374,2.262,SYNTHETIC
+hidden_var,480,"SYNTHETIC oracle (generator mean, best possible)",1.766,1.288,-0.112,9.96,1.735,1.826,SYNTHETIC
+hidden_var,1920,no network (base congestion),2.416,1.754,-0.503,13.71,2.536,2.145,SYNTHETIC
+hidden_var,1920,"Week XIII network, assumed CPD",2.335,1.696,-0.387,13.39,2.335,2.337,SYNTHETIC
+hidden_var,1920,"Week XIII network, learned",2.242,1.643,0.097,13.2,2.236,2.253,SYNTHETIC
+hidden_var,1920,"Week XVI network, assumed CPD",2.234,1.627,-0.428,12.7,2.282,2.131,SYNTHETIC
+hidden_var,1920,"Week XVI network, learned",2.198,1.613,0.096,12.87,2.233,2.122,SYNTHETIC
+hidden_var,1920,"SYNTHETIC oracle (generator mean, best possible)",1.772,1.264,-0.044,10.19,1.791,1.73,SYNTHETIC
+smooth_form,480,no network (base congestion),1.933,1.487,0.717,13.59,1.99,1.814,SYNTHETIC
+smooth_form,480,"Week XIII network, assumed CPD",1.984,1.381,0.861,12.67,1.828,2.261,SYNTHETIC
+smooth_form,480,"Week XIII network, learned",1.667,1.157,0.18,10.25,1.586,1.817,SYNTHETIC
+smooth_form,480,"Week XVI network, assumed CPD",1.803,1.289,0.792,11.8,1.82,1.767,SYNTHETIC
+smooth_form,480,"Week XVI network, learned",1.585,1.105,0.143,9.62,1.587,1.581,SYNTHETIC
+smooth_form,480,"Week XVI network, learned + k fitted",1.549,1.091,0.066,9.48,1.576,1.494,SYNTHETIC
+smooth_form,480,"SYNTHETIC oracle (generator mean, best possible)",1.34,0.963,-0.009,8.23,1.296,1.423,SYNTHETIC
+smooth_form,1920,no network (base congestion),2.032,1.52,0.685,13.96,2.102,1.877,SYNTHETIC
+smooth_form,1920,"Week XIII network, assumed CPD",1.942,1.394,0.801,13.1,1.877,2.071,SYNTHETIC
+smooth_form,1920,"Week XIII network, learned",1.654,1.161,0.018,10.27,1.708,1.537,SYNTHETIC
+smooth_form,1920,"Week XVI network, assumed CPD",1.823,1.334,0.76,12.45,1.877,1.706,SYNTHETIC
+smooth_form,1920,"Week XVI network, learned",1.593,1.119,0.018,9.83,1.685,1.38,SYNTHETIC
+smooth_form,1920,"SYNTHETIC oracle (generator mean, best possible)",1.384,0.977,-0.001,8.59,1.421,1.303,SYNTHETIC

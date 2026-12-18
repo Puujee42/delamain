@@ -1,0 +1,15 @@
+world,model,trips,rmse_min,mae_min,bias_min,mape_pct,rmse_workday,rmse_weekend_holiday,data
+calendar,no network (base congestion),480,3.255,2.412,-0.139,19.14,3.18,3.377,SYNTHETIC
+calendar,"Week XIII network, assumed CPD",480,3.037,2.2,-0.109,17.77,2.82,3.371,SYNTHETIC
+calendar,"Week XIII network, learned",480,3.05,2.246,0.036,18.28,2.879,3.317,SYNTHETIC
+calendar,"Week XVI network, assumed CPD",480,2.953,2.163,-0.175,17.32,2.818,3.168,SYNTHETIC
+calendar,"Week XVI network, learned",480,2.953,2.165,-0.008,17.65,2.806,3.185,SYNTHETIC
+calendar,"Week XVI network, learned + k fitted",480,3.001,2.185,0.037,17.81,2.881,3.192,SYNTHETIC
+calendar,SYNTHETIC truth (best possible),480,2.939,2.157,-0.162,17.33,2.8,3.159,SYNTHETIC
+no_calendar,no network (base congestion),480,3.275,2.428,-0.293,19.04,3.135,3.497,SYNTHETIC
+no_calendar,"Week XIII network, assumed CPD",480,2.946,2.119,-0.262,16.69,2.81,3.163,SYNTHETIC
+no_calendar,"Week XIII network, learned",480,2.966,2.161,-0.001,17.38,2.82,3.196,SYNTHETIC
+no_calendar,"Week XVI network, assumed CPD",480,3.011,2.186,-0.329,17.2,2.816,3.313,SYNTHETIC
+no_calendar,"Week XVI network, learned",480,2.992,2.173,-0.046,17.51,2.823,3.258,SYNTHETIC
+no_calendar,"Week XVI network, learned + k fitted",480,3.05,2.194,0.012,17.7,2.916,3.263,SYNTHETIC
+no_calendar,SYNTHETIC truth (best possible),480,2.945,2.142,-0.149,17.02,2.811,3.158,SYNTHETIC

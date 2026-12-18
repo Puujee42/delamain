@@ -33,12 +33,14 @@ except ImportError:  # fine for your own export; install defusedxml for untruste
 
 from audit import scc
 
-CLASS_ORDER = ["motorway", "trunk", "primary", "secondary", "tertiary", "unclassified", "residential"]
+# living_street (Week XVI, opt-in with --min-class living_street): shared courtyard streets; its speed
+# and congestion below are ASSUMED. The default --min-class keeps them out, so earlier graphs are unchanged.
+CLASS_ORDER = ["motorway", "trunk", "primary", "secondary", "tertiary", "unclassified", "residential", "living_street"]
 DEFAULT_SPEED = {"motorway": 80, "trunk": 70, "primary": 60, "secondary": 50, "tertiary": 40,
-                 "unclassified": 40, "residential": 30}
+                 "unclassified": 40, "residential": 30, "living_street": 20}
 # ASSUMED typical congestion (0-1) by class; replace with measured values when you have them.
 DEFAULT_CONG = {"motorway": 0.35, "trunk": 0.45, "primary": 0.55, "secondary": 0.45, "tertiary": 0.35,
-                "unclassified": 0.25, "residential": 0.20}
+                "unclassified": 0.25, "residential": 0.20, "living_street": 0.15}
 
 
 def hav(a, b):

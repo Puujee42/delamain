@@ -24,6 +24,7 @@ SIGNAL_CONGESTION_FACTOR = 2.0
 
 
 def haversine_km(lat1, lon1, lat2, lon2):
+    """Great-circle distance in km between two (lat, lon) points."""
     r = 6371.0
     p1, p2 = math.radians(lat1), math.radians(lat2)
     dphi = p2 - p1
@@ -47,6 +48,7 @@ class Graph:
 
     # ---------- loading ----------
     def load(self, nodes_csv="nodes.csv", edges_csv="edges.csv"):
+        """Read nodes.csv + edges.csv (+ landmarks.csv if present next to them); returns self."""
         with open(nodes_csv, encoding="utf-8") as f:
             for r in csv.DictReader(f):
                 self.nodes[r["id"]] = (r["name"], float(r["lat"]), float(r["lon"]))
@@ -137,6 +139,7 @@ class Graph:
         return round(t, 2)
 
     def neighbors(self, node):
+        """[(neighbour id, distance km, time min)] for every edge leaving `node`."""
         return [(e["dst"], e["distance_km"], e["time_min"]) for e in self.adj[node]]
 
     def heuristic_time_min(self, node, goal, max_speed_kmh=None):
@@ -167,6 +170,7 @@ class Graph:
 
     # ---------- validation ----------
     def validate(self):
+        """Data checks: congestion range, one-way pairs, reachability from the first node, heavy roads."""
         issues = []
         # congestion range
         for e in self.edges:
@@ -191,6 +195,7 @@ class Graph:
                 "unreachable_from_start": unreachable, "heavy": heavy}
 
     def report(self):
+        """Print the Week X graph report (sizes, one-way roads, heavy congestion, problems)."""
         v = self.validate()
         name = lambda i: self.nodes[i][0]
         print("=== Road graph report (Week X) ===")

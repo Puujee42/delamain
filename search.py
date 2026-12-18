@@ -1,3 +1,15 @@
+"""search.py - Week XI: Uniform-Cost Search (Dijkstra) and A* on a graph.Graph.
+
+    ucs(g, start, goal, cost="time")    -> (path, cost, nodes expanded)
+    astar(g, start, goal, cost="time")  -> (path, cost, nodes expanded)
+
+cost="time" uses edge minutes with the admissible heuristic g.heuristic_time_min
+(straight line / fastest road speed, plus ALT landmark bounds where available);
+cost="dist" uses km with the straight-line distance. Both return (None, inf, n)
+if the goal cannot be reached.
+
+    python3 search.py      # tests (PASS/FAIL, exit code)
+"""
 import heapq
 import itertools
 
@@ -84,6 +96,7 @@ def _fmt(g, path):
 
 
 def run_tests():
+    """Week XI search tests (PASS/FAIL lines); returns True if all pass."""
     g = Graph().load()
     ids = list(g.nodes)
     ok = True

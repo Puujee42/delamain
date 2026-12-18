@@ -1,0 +1,9 @@
+# Runtime: the route search, Bayesian networks, places and calibration
+# (graph.py, search.py, traffic.py, traffic_bn.py, calendar_ub.py, places.py, trips.py,
+#  calibrate.py, app.py) use the Python standard library only (Python >= 3.10). Nothing to install.
+#
+# Optional:
+matplotlib>=3.8    # charts (experiments*.py, make_*week*.py) and visualizer.py (needs tkinter for the window)
+defusedxml>=0.7    # osm_to_graph.py / make_ub_graph.py: safe parsing of the raw OpenStreetMap XML
+# Tests can run without pytest (python3 run_tests.py); see requirements-dev.txt for pytest.
+# Building the PDFs needs LibreOffice (soffice), a system package.

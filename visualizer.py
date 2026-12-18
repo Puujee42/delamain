@@ -6,7 +6,12 @@ Tabs
   Map & route      roads coloured by expected congestion, UCS / A* route, the
                    nodes each algorithm expanded. Left click = start, right
                    click = destination.
-  Bayesian network the W, T -> C network with live probability bars (posterior
+  Bayes network (explained)
+                   the Week XVI calendar network for a general audience: the inputs
+                   (time, day type, school, weather), the hidden demand, the
+                   congestion and the minutes of the route on the map; how the
+                   headline number is computed; what changes the risk (viz_bayes.py).
+  Bayesian network the Week XIII W, T -> C network with live probability bars (posterior
                    vs prior). Setting an observed congestion level shows
                    diagnostic reasoning: P(weather | congestion), P(time | ...).
   CPD table        all 9 rows of P(C | W, T) and a heatmap of P(high | W, T).
@@ -22,7 +27,11 @@ Tabs
 
     python3 visualizer.py                          # window (needs tkinter)
     python3 visualizer.py --graph osm --weather snow --time "evening peak" --road-class
-    python3 visualizer.py --snapshot out_dir       # save the 6 views as PNG, no window
+    python3 visualizer.py --depart "2026-12-03 08:15" --weather snow   # Week XVI network
+    python3 visualizer.py --snapshot out_dir       # save the 8 views as PNG, no window
+
+Setting a day type or school term (or --depart) switches the routing to the Week XVI
+calendar network (traffic_bn.py); without them it is the Week XIII network.
 
 If this Python has no tkinter (the pyenv build here), the window is reopened
 with /usr/bin/python3 automatically. Offline, read-only: nothing is written
@@ -44,6 +53,7 @@ import matplotlib  # noqa: E402
 from graph import Graph  # noqa: E402
 from search import astar, ucs  # noqa: E402
 import traffic as T  # noqa: E402
+import traffic_bn as BN  # noqa: E402
 
 GRAPHS = {"ub": ("data_ub", "U01", "U33", "UB small: 53 landmarks (real map)"),
           "ub_m": ("data_ub_m", "U01", "U33", "UB medium: + named places (real map)"),
@@ -55,6 +65,20 @@ GRAPHS = {"ub": ("data_ub", "U01", "U33", "UB small: 53 landmarks (real map)"),
 WEATHER_OPTS = ["(unknown)"] + T.WEATHER
 TIME_OPTS = ["(unknown)"] + T.TIME
 CONG_OPTS = ["(not observed)"] + T.LEVEL
+DAY_OPTS = ["(unknown)"] + BN.DAY
+SCHOOL_OPTS = ["(unknown)"] + BN.SCHOOL
+
+
+def uses_xvi(st):
+    """Day type or school known -> the Week XVI calendar network is used for routing."""
+    return bool(st.get("day") or st.get("school"))
+
+
+def cong_dist(st):
+    """P(congestion) used for routing: Week XVI network if day / school is known, else Week XIII."""
+    if uses_xvi(st):
+        return BN.CalendarBN().congestion_dist(st["weather"], st["time"], st.get("day"), st.get("school"))
+    return T.congestion_dist(st["weather"], st["time"])
 PURPLE, GREY, RED, DARK, YELLOW = "#5b52a8", "#9aa2c0", "#e5473e", "#1a1f3d", "#f6e985"
 COS_LAT = math.cos(math.radians(47.9))
 
@@ -100,12 +124,14 @@ class Model:
         return self.graphs[key]
 
     def conditioned(self, st):
-        key = (st["graph"], st["weather"], st["time"], st["road_class"], st["expected_time"])
+        key = (st["graph"], st["weather"], st["time"], st.get("day"), st.get("school"), st["road_class"],
+               st["expected_time"])
         if key not in self.cond:
             g = self.graph(st["graph"])
-            if st["weather"] or st["time"]:
+            if st["weather"] or st["time"] or uses_xvi(st):
                 g = T.apply_conditions(g, st["weather"], st["time"], by_class=st["road_class"],
-                                       expected="time" if st["expected_time"] else "congestion")
+                                       expected="time" if st["expected_time"] else "congestion",
+                                       dist=cong_dist(st) if uses_xvi(st) else None)
             if len(self.cond) > (3 if len(g.nodes) > 5000 else 12):
                 self.cond.clear()
             self.cond[key] = g
@@ -116,7 +142,7 @@ class Model:
         res = dict(g=g, base=self.graph(st["graph"]))
         res["ucs"] = run_search(ucs, g, st["src"], st["dst"], st["cost"])
         res["astar"] = run_search(astar, g, st["src"], st["dst"], st["cost"])
-        res["p"] = T.congestion_dist(st["weather"], st["time"])
+        res["p"] = cong_dist(st)
         return res
 
 
@@ -157,7 +183,7 @@ def load_geometry(g, folder):
 
 def default_state(graph="city"):
     _, s, t, _ = GRAPHS[graph]
-    return dict(graph=graph, weather=None, time=None, congestion=None, road_class=False,
+    return dict(graph=graph, weather=None, time=None, day=None, school=None, congestion=None, road_class=False,
                 expected_time=False, cost="time", src=s, dst=t, samples=2000)
 
 
@@ -173,17 +199,42 @@ def road_names(g, path):
     return out
 
 
+def drive_inputs(st):
+    """What the 3D drive (tab and browser page) uses for the current state: the network the
+    map routes with (Week XVI once day / school is set, else Week XIII), the road-class
+    sensitivities (toggle off = k 1.0 for every class), the evidence and the graph folder."""
+    bn = BN.CalendarBN() if uses_xvi(st) else BN.WeatherTimeBN()
+    k = dict(T.ROAD_CLASS_K) if st["road_class"] else {c: 1.0 for c in T.ROAD_CLASS_K}
+    ev = {key: st.get(key) for key in ("weather", "time", "day", "school")}
+    return bn, k, ev, os.path.join(HERE, GRAPHS[st["graph"]][0])
+
+
+def export_3d(model, st, path, departure=None):
+    """Write the 3D drive page (city3d.py) for the current state: same graph, start / end,
+    evidence and road-class setting. Returns (path, scene)."""
+    import city3d as C3
+    import places as PL
+    bn, k, ev, folder = drive_inputs(st)
+    g = model.graph(st["graph"])
+    labels = tuple(f"{g.nodes[n][0]} ({n})" for n in (st["src"], st["dst"]))
+    scene = C3.build_scene(g, st["src"], st["dst"], ev, geo=C3.load_geometry(folder), rows=PL.load(folder), k=k,
+                           labels=labels, source=GRAPHS[st["graph"]][3], departure=departure or "", bn=bn)
+    return C3.write_html(scene, path), scene
+
+
 def summary_text(st, res):
     g, U, A = res["g"], res["ucs"], res["astar"]
     unit = "min" if st["cost"] == "time" else "km"
     p = res["p"]
     name = lambda i: g.nodes[i][0]
     lines = [f"{GRAPHS[st['graph']][3]}",
-             f"weather = {st['weather'] or 'unknown'}, time = {st['time'] or 'unknown'}",
+             f"weather = {st['weather'] or 'unknown'}, time = {st['time'] or 'unknown'}"
+             + (f", day = {st.get('day') or 'unknown'}, school = {st.get('school') or 'unknown'}" if uses_xvi(st) else ""),
+             "network: " + ("Week XVI calendar (traffic_bn.py), ASSUMED tables" if uses_xvi(st) else "Week XIII (W, T -> C)"),
              "P(congestion) low/med/high = " + " / ".join(f"{p[l]:.2f}" for l in T.LEVEL),
              f"model: {'road-class' if st['road_class'] else 'uniform'}"
              f"{', E[travel time]' if st['expected_time'] else ''}"
-             + ("" if (st["weather"] or st["time"]) else "  (no conditions: edges.csv as is)"),
+             + ("" if (st["weather"] or st["time"] or uses_xvi(st)) else "  (no conditions: edges.csv as is)"),
              "",
              f"{name(st['src'])}  ->  {name(st['dst'])}   (optimize {st['cost']})"]
     if A["path"] is None:
@@ -494,10 +545,14 @@ def snapshot(st, out_dir):
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
     os.makedirs(out_dir, exist_ok=True)
+    import viz_bayes
+    import viz_drive3d
     import viz_tabs
     import viz_trace
     model = Model()
     res = model.compute(st)
+    bn, k, ev, folder = drive_inputs(st)
+    drive = viz_drive3d.build(model.graph(st["graph"]), folder, st["src"], st["dst"], bn, k, ev)
     segs = viz_trace.group_segments(viz_trace.route_segments(res["g"], res["base"], res["astar"]["path"])) \
         if res["astar"]["path"] else []
     sel = viz_tabs.default_selected(segs)
@@ -505,9 +560,11 @@ def snapshot(st, out_dir):
     for name, fn in [("map", lambda f: draw_map(f, st, res)),
                      ("route", lambda f: viz_tabs.draw_route(f, st, res, segs, sel)),
                      ("steps", lambda f: viz_tabs.draw_trace_final(f, res["g"], st, st["cost"])),
+                     ("bayes_explained", lambda f: viz_bayes.draw_bn_explained(f, st, res)),
+                     ("drive3d", lambda f: viz_drive3d.draw_drive3d(f, drive)),
                      ("bayes_net", lambda f: draw_bn(f, st)),
                      ("cpd", lambda f: draw_cpd(f, st)), ("checks", lambda f: draw_checks(f, model, st))]:
-        fig = plt.figure(figsize=(12, 7.5) if name == "route" else (11, 6.5), dpi=110)
+        fig = plt.figure(figsize=(12, 7.5) if name in ("route", "bayes_explained", "drive3d") else (11, 6.5), dpi=110)
         fn(fig)
         p = os.path.join(out_dir, f"viz_{name}.png")
         fig.savefig(p)
@@ -555,6 +612,16 @@ class App:
                                  if os.path.exists(os.path.join(HERE, v[0], "nodes.csv"))])
         combo("Weather (evidence)", "weather", WEATHER_OPTS)
         combo("Time of day (evidence)", "time", TIME_OPTS)
+        combo("Day type (Week XVI network)", "day", DAY_OPTS)
+        combo("School (Week XVI network)", "school", SCHOOL_OPTS)
+        ttk.Label(side, text="Departure YYYY-MM-DD HH:MM (sets time, day, school)").pack(anchor="w", pady=(6, 0))
+        dep = ttk.Frame(side)
+        dep.pack(anchor="w", fill="x")
+        self.depart = tk.StringVar()
+        ent = ttk.Entry(dep, textvariable=self.depart, width=18)
+        ent.pack(side="left")
+        ent.bind("<Return>", lambda _e: self.set_departure())
+        ttk.Button(dep, text="Set", command=self.set_departure).pack(side="left", padx=4)
         combo("Observed congestion (BN tab only)", "congestion", CONG_OPTS)
         combo("Optimize", "cost", ["time", "dist"])
         self.bools = {}
@@ -571,13 +638,14 @@ class App:
                     command=lambda: self.on_change("samples")).pack(anchor="w")
         ttk.Button(side, text="Swap from/to", command=self.swap).pack(anchor="w", fill="x", pady=(8, 2))
         ttk.Button(side, text="Reset evidence", command=self.reset).pack(anchor="w", fill="x")
+        ttk.Button(side, text="3D drive in the browser", command=self.drive_3d).pack(anchor="w", fill="x", pady=(2, 0))
         self.info = tk.Text(side, width=46, height=18, wrap="word", font=("monospace", 9))
         self.info.pack(anchor="w", fill="both", expand=True, pady=(10, 0))
 
         nb = ttk.Notebook(root)
         nb.pack(side="right", fill="both", expand=True)
         self.figs, self.canvases = {}, {}
-        for name in ("Map & route", "Bayesian network", "CPD table", "Checks"):
+        for name in ("Map & route", "Bayes network (explained)", "Bayesian network", "CPD table", "Checks"):
             frame = ttk.Frame(nb)
             nb.add(frame, text=name)
             fig = Figure(figsize=(10, 7), dpi=100)
@@ -589,10 +657,13 @@ class App:
             self.figs[name], self.canvases[name] = fig, canvas
         self.nb = nb
         import viz_tabs
+        import viz_drive3d
         self.route_tab = viz_tabs.RouteTab(nb, self)
         self.step_tab = viz_tabs.StepTab(nb, self)
-        nb.insert(1, self.route_tab.frame)
-        nb.insert(2, self.step_tab.frame)
+        self.drive_tab = viz_drive3d.DriveTab(nb, self)
+        nb.insert(1, self.drive_tab.frame)
+        nb.insert(2, self.route_tab.frame)
+        nb.insert(3, self.step_tab.frame)
         nb.bind("<<NotebookTabChanged>>", lambda _e: self.redraw(only_visible=True))
         self.sync_widgets()
         self.redraw()
@@ -611,6 +682,8 @@ class App:
         self.vars["graph"][0].set(st["graph"])
         self.vars["weather"][0].set(st["weather"] or WEATHER_OPTS[0])
         self.vars["time"][0].set(st["time"] or TIME_OPTS[0])
+        self.vars["day"][0].set(st.get("day") or DAY_OPTS[0])
+        self.vars["school"][0].set(st.get("school") or SCHOOL_OPTS[0])
         self.vars["congestion"][0].set(st["congestion"] or CONG_OPTS[0])
         self.vars["cost"][0].set(st["cost"])
         for k, b in self.bools.items():
@@ -621,12 +694,13 @@ class App:
         if key == "graph":
             new = self.vars["graph"][0].get()
             if new != st["graph"]:
-                keep = {k: st[k] for k in ("weather", "time", "congestion", "road_class", "expected_time", "cost", "samples")}
+                keep = {k: st[k] for k in ("weather", "time", "day", "school", "congestion", "road_class", "expected_time",
+                                           "cost", "samples")}
                 self.st = st = dict(default_state(new), **keep)
                 self.root.config(cursor="watch"); self.root.update()
                 self.sync_widgets()
                 self.root.config(cursor="")
-        elif key in ("weather", "time", "congestion"):
+        elif key in ("weather", "time", "day", "school", "congestion"):
             v = self.vars[key][0].get()
             st[key] = None if v.startswith("(") else v
         elif key in ("src", "dst"):
@@ -642,14 +716,47 @@ class App:
                 return
         self.redraw()
 
+    def set_departure(self):
+        """Departure date/time -> time of day, day type and school term (calendar_ub.py)."""
+        import calendar_ub as cal
+        try:
+            ev = cal.evidence(self.depart.get())
+        except ValueError as err:
+            self.info.delete("1.0", "end"); self.info.insert("end", str(err))
+            return
+        self.st.update(ev)
+        self.departure = cal.parse_departure(self.depart.get()).strftime("%Y-%m-%d %H:%M")
+        self.sync_widgets(); self.redraw()
+
+    @staticmethod
+    def drive_inputs(st):
+        return drive_inputs(st)
+
+    def drive_3d(self):
+        """Open the 3D city view (city3d.py) with the car driving the current route."""
+        import webbrowser
+        self.info.delete("1.0", "end"); self.info.insert("end", "Building the 3D page ...")
+        self.root.update_idletasks()
+        try:
+            path, sc = export_3d(self.model, self.st, os.path.join(HERE, "results", "city3d_visualizer.html"),
+                                 getattr(self, "departure", None))
+        except (ValueError, OSError) as err:
+            self.info.delete("1.0", "end"); self.info.insert("end", f"3D page failed: {err}")
+            return
+        webbrowser.open("file://" + os.path.abspath(path))
+        self.info.delete("1.0", "end")
+        self.info.insert("end", f"3D page: {path}\nBayes route {sc['routes']['bayes']['minutes']:.1f} min "
+                                f"({sc['routes']['bayes']['km']:.1f} km). Opened in the web browser.")
+
     def swap(self):
         self.st["src"], self.st["dst"] = self.st["dst"], self.st["src"]
         self.sync_widgets(); self.redraw()
 
     def reset(self):
-        for k in ("weather", "time", "congestion"):
+        for k in ("weather", "time", "day", "school", "congestion"):
             self.st[k] = None
         self.st["road_class"] = self.st["expected_time"] = False
+        self.departure = None
         self.sync_widgets(); self.redraw()
 
     def on_click(self, ev):
@@ -674,7 +781,10 @@ class App:
             self.info.delete("1.0", "end")
             self.info.insert("end", summary_text(st, res))
             current = self.nb.tab(self.nb.select(), "text")
-            for name, fn in (("Map & route", lambda f: draw_map(f, st, res)), ("Bayesian network", lambda f: draw_bn(f, st)),
+            import viz_bayes
+            for name, fn in (("Map & route", lambda f: draw_map(f, st, res)),
+                             ("Bayes network (explained)", lambda f: viz_bayes.draw_bn_explained(f, st, res)),
+                             ("Bayesian network", lambda f: draw_bn(f, st)),
                              ("CPD table", lambda f: draw_cpd(f, st)),
                              ("Checks", lambda f: draw_checks(f, self.model, st))):
                 if only_visible and name != current:
@@ -684,7 +794,11 @@ class App:
                     continue  # expensive: only when visible
                 fn(self.figs[name])
                 self.canvases[name].draw_idle()
-            if current == "Route details":
+            if current != "3D drive":
+                self.drive_tab.stop()
+            if current == "3D drive":
+                self.drive_tab.refresh(st, res)
+            elif current == "Route details":
                 self.route_tab.refresh(st, res)
             elif current == "Step-by-step (code)":
                 self.step_tab.refresh(st, res)
@@ -708,6 +822,9 @@ def main():
     ap.add_argument("--graph", choices=list(GRAPHS), default="ub")
     ap.add_argument("--weather")
     ap.add_argument("--time", nargs="+")
+    ap.add_argument("--day", choices=BN.DAY, help="day type (Week XVI network)")
+    ap.add_argument("--school", choices=BN.SCHOOL, help="school term or break (Week XVI network)")
+    ap.add_argument("--depart", help='departure "YYYY-MM-DD HH:MM": sets time, day type and school (Week XVI)')
     ap.add_argument("--congestion", choices=T.LEVEL, help="observed congestion (Bayesian network tab)")
     ap.add_argument("--road-class", action="store_true")
     ap.add_argument("--expected-time", action="store_true")
@@ -715,7 +832,7 @@ def main():
     ap.add_argument("--from", dest="src")
     ap.add_argument("--to", dest="dst")
     ap.add_argument("--samples", type=int, default=2000)
-    ap.add_argument("--snapshot", metavar="DIR", help="save the 4 tabs as PNG and exit (no window)")
+    ap.add_argument("--snapshot", metavar="DIR", help="save the 8 views as PNG and exit (no window)")
     a = ap.parse_args()
     st = default_state(a.graph)
     try:
@@ -723,7 +840,13 @@ def main():
     except ValueError as err:
         ap.error(str(err))
     st.update(congestion=a.congestion, road_class=a.road_class, expected_time=a.expected_time, cost=a.cost,
-              samples=max(100, a.samples))
+              samples=max(100, a.samples), day=a.day, school=a.school)
+    if a.depart:
+        import calendar_ub as cal
+        try:
+            st.update(cal.evidence(a.depart))
+        except ValueError as err:
+            ap.error(str(err))
     g = Model().graph(a.graph)
     for k in ("src", "dst"):
         v = getattr(a, k)

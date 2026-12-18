@@ -1,0 +1,71 @@
+train_trips,model,metric,value,seeds,data
+60,"Week XIII network, assumed CPD",held-out RMSE (min),2.8687,3,SYNTHETIC
+60,"Week XIII network, assumed CPD",L1 error of P(C|evidence),0.1903,3,SYNTHETIC
+60,"Week XVI network, assumed CPD",held-out RMSE (min),2.7619,3,SYNTHETIC
+60,"Week XVI network, assumed CPD",L1 error of P(C|evidence),0.0541,3,SYNTHETIC
+60,SYNTHETIC truth (best possible),held-out RMSE (min),2.7595,3,SYNTHETIC
+60,SYNTHETIC truth (best possible),L1 error of P(C|evidence),0.0,3,SYNTHETIC
+60,"Week XIII network, learned",held-out RMSE (min),2.8262,3,SYNTHETIC
+60,"Week XIII network, learned",L1 error of P(C|evidence),0.2617,3,SYNTHETIC
+60,"Week XVI network, learned",held-out RMSE (min),2.7687,3,SYNTHETIC
+60,"Week XVI network, learned",L1 error of P(C|evidence),0.1929,3,SYNTHETIC
+60,"Week XVI network, learned, alpha 30",held-out RMSE (min),2.763,3,SYNTHETIC
+60,"Week XVI network, learned, alpha 30",L1 error of P(C|evidence),0.1238,3,SYNTHETIC
+60,"Week XVI network, learned with observed level",held-out RMSE (min),2.7745,3,SYNTHETIC
+60,"Week XVI network, learned with observed level",L1 error of P(C|evidence),0.1888,3,SYNTHETIC
+120,"Week XIII network, assumed CPD",held-out RMSE (min),2.8687,3,SYNTHETIC
+120,"Week XIII network, assumed CPD",L1 error of P(C|evidence),0.1903,3,SYNTHETIC
+120,"Week XVI network, assumed CPD",held-out RMSE (min),2.7619,3,SYNTHETIC
+120,"Week XVI network, assumed CPD",L1 error of P(C|evidence),0.0541,3,SYNTHETIC
+120,SYNTHETIC truth (best possible),held-out RMSE (min),2.7595,3,SYNTHETIC
+120,SYNTHETIC truth (best possible),L1 error of P(C|evidence),0.0,3,SYNTHETIC
+120,"Week XIII network, learned",held-out RMSE (min),2.8291,3,SYNTHETIC
+120,"Week XIII network, learned",L1 error of P(C|evidence),0.1985,3,SYNTHETIC
+120,"Week XVI network, learned",held-out RMSE (min),2.7646,3,SYNTHETIC
+120,"Week XVI network, learned",L1 error of P(C|evidence),0.1186,3,SYNTHETIC
+120,"Week XVI network, learned, alpha 30",held-out RMSE (min),2.7594,3,SYNTHETIC
+120,"Week XVI network, learned, alpha 30",L1 error of P(C|evidence),0.0935,3,SYNTHETIC
+120,"Week XVI network, learned with observed level",held-out RMSE (min),2.764,3,SYNTHETIC
+120,"Week XVI network, learned with observed level",L1 error of P(C|evidence),0.1337,3,SYNTHETIC
+240,"Week XIII network, assumed CPD",held-out RMSE (min),2.8687,3,SYNTHETIC
+240,"Week XIII network, assumed CPD",L1 error of P(C|evidence),0.1903,3,SYNTHETIC
+240,"Week XVI network, assumed CPD",held-out RMSE (min),2.7619,3,SYNTHETIC
+240,"Week XVI network, assumed CPD",L1 error of P(C|evidence),0.0541,3,SYNTHETIC
+240,SYNTHETIC truth (best possible),held-out RMSE (min),2.7595,3,SYNTHETIC
+240,SYNTHETIC truth (best possible),L1 error of P(C|evidence),0.0,3,SYNTHETIC
+240,"Week XIII network, learned",held-out RMSE (min),2.8339,3,SYNTHETIC
+240,"Week XIII network, learned",L1 error of P(C|evidence),0.2019,3,SYNTHETIC
+240,"Week XVI network, learned",held-out RMSE (min),2.7846,3,SYNTHETIC
+240,"Week XVI network, learned",L1 error of P(C|evidence),0.1457,3,SYNTHETIC
+240,"Week XVI network, learned, alpha 30",held-out RMSE (min),2.7706,3,SYNTHETIC
+240,"Week XVI network, learned, alpha 30",L1 error of P(C|evidence),0.1058,3,SYNTHETIC
+240,"Week XVI network, learned with observed level",held-out RMSE (min),2.7857,3,SYNTHETIC
+240,"Week XVI network, learned with observed level",L1 error of P(C|evidence),0.1283,3,SYNTHETIC
+480,"Week XIII network, assumed CPD",held-out RMSE (min),2.8687,3,SYNTHETIC
+480,"Week XIII network, assumed CPD",L1 error of P(C|evidence),0.1903,3,SYNTHETIC
+480,"Week XVI network, assumed CPD",held-out RMSE (min),2.7619,3,SYNTHETIC
+480,"Week XVI network, assumed CPD",L1 error of P(C|evidence),0.0541,3,SYNTHETIC
+480,SYNTHETIC truth (best possible),held-out RMSE (min),2.7595,3,SYNTHETIC
+480,SYNTHETIC truth (best possible),L1 error of P(C|evidence),0.0,3,SYNTHETIC
+480,"Week XIII network, learned",held-out RMSE (min),2.8128,3,SYNTHETIC
+480,"Week XIII network, learned",L1 error of P(C|evidence),0.1694,3,SYNTHETIC
+480,"Week XVI network, learned",held-out RMSE (min),2.7698,3,SYNTHETIC
+480,"Week XVI network, learned",L1 error of P(C|evidence),0.1102,3,SYNTHETIC
+480,"Week XVI network, learned, alpha 30",held-out RMSE (min),2.7638,3,SYNTHETIC
+480,"Week XVI network, learned, alpha 30",L1 error of P(C|evidence),0.0882,3,SYNTHETIC
+480,"Week XVI network, learned with observed level",held-out RMSE (min),2.7723,3,SYNTHETIC
+480,"Week XVI network, learned with observed level",L1 error of P(C|evidence),0.1053,3,SYNTHETIC
+1920,"Week XIII network, assumed CPD",held-out RMSE (min),2.8687,3,SYNTHETIC
+1920,"Week XIII network, assumed CPD",L1 error of P(C|evidence),0.1903,3,SYNTHETIC
+1920,"Week XVI network, assumed CPD",held-out RMSE (min),2.7619,3,SYNTHETIC
+1920,"Week XVI network, assumed CPD",L1 error of P(C|evidence),0.0541,3,SYNTHETIC
+1920,SYNTHETIC truth (best possible),held-out RMSE (min),2.7595,3,SYNTHETIC
+1920,SYNTHETIC truth (best possible),L1 error of P(C|evidence),0.0,3,SYNTHETIC
+1920,"Week XIII network, learned",held-out RMSE (min),2.7918,3,SYNTHETIC
+1920,"Week XIII network, learned",L1 error of P(C|evidence),0.1428,3,SYNTHETIC
+1920,"Week XVI network, learned",held-out RMSE (min),2.7474,3,SYNTHETIC
+1920,"Week XVI network, learned",L1 error of P(C|evidence),0.0815,3,SYNTHETIC
+1920,"Week XVI network, learned, alpha 30",held-out RMSE (min),2.7497,3,SYNTHETIC
+1920,"Week XVI network, learned, alpha 30",L1 error of P(C|evidence),0.0707,3,SYNTHETIC
+1920,"Week XVI network, learned with observed level",held-out RMSE (min),2.7506,3,SYNTHETIC
+1920,"Week XVI network, learned with observed level",L1 error of P(C|evidence),0.0678,3,SYNTHETIC

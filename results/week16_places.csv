@@ -1,0 +1,121 @@
+graph,type,places
+data_osm,supermarket,3205
+data_osm,bus_stop,387
+data_osm,school,166
+data_osm,hotel,142
+data_osm,kindergarten,132
+data_osm,petrol_station,105
+data_osm,hospital,101
+data_osm,market,55
+data_osm,university,55
+data_osm,mall,54
+data_osm,temple,49
+data_osm,historic,44
+data_osm,sports_centre,44
+data_osm,park,32
+data_osm,police,29
+data_osm,bus_station,25
+data_osm,college,19
+data_osm,museum,19
+data_osm,attraction,17
+data_osm,community_centre,17
+data_osm,district,17
+data_osm,library,15
+data_osm,post_office,13
+data_osm,fire_station,12
+data_osm,theatre,10
+data_osm,cinema,9
+data_osm,stadium,4
+data_osm,railway_station,3
+data_osm,square,3
+data_osm,airport,1
+data_osm,artwork,1
+data_osm,bell,1
+data_osm,restaurant,1
+data_osm,ALL,4787
+data_osm,(raw OSM elements),5184
+data_osm,(after dedup),4938
+data_osm,(dropped: > 1500 m from graph),151
+data_osm,(median snap m),153
+data_osm,(90% snap m),513
+data_osm,(both MN and EN name),575
+data_ub_full,supermarket,3297
+data_ub_full,bus_stop,401
+data_ub_full,school,168
+data_ub_full,hotel,145
+data_ub_full,kindergarten,134
+data_ub_full,petrol_station,121
+data_ub_full,hospital,102
+data_ub_full,market,56
+data_ub_full,university,55
+data_ub_full,mall,54
+data_ub_full,temple,51
+data_ub_full,historic,44
+data_ub_full,sports_centre,44
+data_ub_full,park,32
+data_ub_full,police,30
+data_ub_full,bus_station,27
+data_ub_full,attraction,22
+data_ub_full,district,20
+data_ub_full,museum,20
+data_ub_full,college,19
+data_ub_full,community_centre,18
+data_ub_full,library,15
+data_ub_full,fire_station,13
+data_ub_full,post_office,13
+data_ub_full,theatre,11
+data_ub_full,cinema,9
+data_ub_full,railway_station,4
+data_ub_full,stadium,4
+data_ub_full,square,3
+data_ub_full,airport,1
+data_ub_full,artwork,1
+data_ub_full,bell,1
+data_ub_full,restaurant,1
+data_ub_full,ALL,4936
+data_ub_full,(raw OSM elements),5184
+data_ub_full,(after dedup),4938
+data_ub_full,(dropped: > 1500 m from graph),2
+data_ub_full,(median snap m),38
+data_ub_full,(90% snap m),106
+data_ub_full,(both MN and EN name),597
+data_ub_full_ls,supermarket,3297
+data_ub_full_ls,bus_stop,401
+data_ub_full_ls,school,168
+data_ub_full_ls,hotel,145
+data_ub_full_ls,kindergarten,134
+data_ub_full_ls,petrol_station,121
+data_ub_full_ls,hospital,102
+data_ub_full_ls,market,56
+data_ub_full_ls,university,55
+data_ub_full_ls,mall,54
+data_ub_full_ls,temple,51
+data_ub_full_ls,historic,44
+data_ub_full_ls,sports_centre,44
+data_ub_full_ls,park,32
+data_ub_full_ls,police,30
+data_ub_full_ls,bus_station,27
+data_ub_full_ls,attraction,22
+data_ub_full_ls,district,20
+data_ub_full_ls,museum,20
+data_ub_full_ls,college,19
+data_ub_full_ls,community_centre,18
+data_ub_full_ls,library,15
+data_ub_full_ls,fire_station,13
+data_ub_full_ls,post_office,13
+data_ub_full_ls,theatre,11
+data_ub_full_ls,cinema,9
+data_ub_full_ls,railway_station,4
+data_ub_full_ls,stadium,4
+data_ub_full_ls,square,3
+data_ub_full_ls,airport,1
+data_ub_full_ls,artwork,1
+data_ub_full_ls,bell,1
+data_ub_full_ls,restaurant,1
+data_ub_full_ls,ALL,4936
+data_ub_full_ls,(raw OSM elements),5184
+data_ub_full_ls,(after dedup),4938
+data_ub_full_ls,(dropped: > 1500 m from graph),2
+data_ub_full_ls,(median snap m),37
+data_ub_full_ls,(90% snap m),101
+data_ub_full_ls,(both MN and EN name),597

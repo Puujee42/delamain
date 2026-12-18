@@ -8,6 +8,8 @@ import random
 import sys
 import tempfile
 
+import numpy as np
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 
@@ -71,14 +73,19 @@ def run_tests():
     for gname in ("ub", "ub_l", "city", "scale", "osm"):
         st = dict(V.default_state(gname), weather="rain", time="morning_peak", road_class=True, samples=500)
         res = model.compute(st)
-        for fn in (lambda f: V.draw_map(f, st, res), lambda f: V.draw_bn(f, st), lambda f: V.draw_cpd(f, st)):
+        import viz_bayes as VBN
+        import viz_drive3d as VD
+        bn_, k_, ev_, folder_ = V.drive_inputs(st)
+        drive = VD.build(model.graph(gname), folder_, st["src"], st["dst"], bn_, k_, ev_)
+        for fn in (lambda f: V.draw_map(f, st, res), lambda f: V.draw_bn(f, st), lambda f: V.draw_cpd(f, st),
+                   lambda f: VBN.draw_bn_explained(f, st, res), lambda f: VD.draw_drive3d(f, drive)):
             fig = plt.figure(); fn(fig); fig.canvas.draw(); plt.close(fig); drawn += 1
         fig = plt.figure()
         ck = V.draw_checks(fig, model, st, V.checks(model, st, pairs=60))
         fig.canvas.draw(); plt.close(fig); drawn += 1
         all_pass &= ck["bad"] == 0 and ck["sums_ok"]
-    check(f"All 4 views drawn on UB small + large, city, 64-node and OSM graphs ({drawn} figures); UCS == A* in Checks",
-          drawn == 20 and all_pass)
+    check(f"All 6 views drawn on UB small + large, city, 64-node and OSM graphs ({drawn} figures); UCS == A* in Checks",
+          drawn == 30 and all_pass)
 
     # 6. step-by-step tracer == search.py on every pair (city graph, plain and snow+evening road-class)
     import viz_trace as VT
@@ -139,15 +146,70 @@ def run_tests():
     check(f"Route + step views drawn on 6 graphs (incl. the full street graph); A* finishes in fewer steps than "
           f"UCS on {n}/6", n == 6)
 
-    # 11. snapshot mode writes the 6 PNGs
+    # 11. Hand case L - the "Bayes network (explained)" tab, snow, workday, morning peak, school term:
+    #     P(R) = 0.05 / 0.85 / 0.10 (PRIOR_CPD_DEMAND row); P(high | R, snow) = 0.25 / 0.65 / 0.75
+    #     P(high) = 0.05*0.25 + 0.85*0.65 + 0.10*0.75 = 0.0125 + 0.5525 + 0.075 = 0.64
+    import viz_bayes as VBN
+    import traffic_bn as BN
+    stl = dict(V.default_state("city"), weather="snow", time="morning_peak", day="workday", school="term",
+               src="N04", dst="N05")
+    resl = model.compute(stl)
+    xl = VBN.explain(stl, resl)
+    exp_hand = sum(xl["pc"][c] * xl["times"][c] for c in T.LEVEL)
+    check("Hand L: explained tab P(high) = 0.05*0.25 + 0.85*0.65 + 0.10*0.75 = 0.64, contributions add up, "
+          "formula text, 6 what-if bars, expected route minutes = sum P(c) t(c)",
+          abs(xl["pc"]["high"] - 0.64) < 1e-12 and abs(xl["contrib"]["high"]["medium"] - 0.5525) < 1e-12
+          and all(abs(sum(xl["contrib"][c].values()) - xl["pc"][c]) < 1e-12 for c in T.LEVEL)
+          and "0.05x0.25 + 0.85x0.65 + 0.10x0.75 = 0.64" in VBN.formula(xl) and len(xl["whatif"]) == 6
+          and abs(xl["exp_min"] - exp_hand) < 1e-9 and xl["times"]["low"] < xl["times"]["high"])
+    xu = VBN.explain(V.default_state("city"))
+    check("Explained tab with nothing known equals the network's prior P(C) (unknown inputs averaged out)",
+          all(abs(xu["pc"][c] - BN.CalendarBN().congestion_dist()[c]) < 1e-9 for c in T.LEVEL) and xu["times"] is None)
+    check("Day type / school set -> routing uses the Week XVI network (summary and P(congestion) follow it)",
+          V.uses_xvi(stl) and abs(resl["p"]["high"] - 0.64) < 1e-12 and "Week XVI" in V.summary_text(stl, resl)
+          and not V.uses_xvi(st) and "Week XIII" in V.summary_text(st, res))
+
+    # 11b. 3D drive tab: same routes as the browser page, the car moves along them, follow mode stays in its window
+    import viz_drive3d as VD
+    import city3d as C3
+    std = dict(V.default_state("osm"), weather="snow", day="workday", school="term", time="morning_peak", road_class=True)
+    bn_, k_, ev_, folder_ = V.drive_inputs(std)
+    D = VD.build(model.graph("osm"), folder_, std["src"], std["dst"], bn_, k_, ev_)
+    _, sc3 = V.export_3d(model, std, os.path.join(tempfile.gettempdir(), "viz_city3d_test.html"))
+    check("3D drive tab: P(C) and the minutes of every mode equal the browser page (city3d.py)",
+          D["p"] == sc3["p"] and all(abs(D["routes"][m]["minutes"] - sc3["routes"][m]["minutes"]) < 1e-9 for m in VD.MODES))
+    r = D["routes"]["bayes"]
+    c0, cm, c1 = VD.car_at(r, 0), VD.car_at(r, r["T"] / 2), VD.car_at(r, r["T"] + 5)
+    sx, sy = r["segs"][0]["xy"][0]
+    ex, ey = r["segs"][-1]["xy"][-1]
+    check("car_at: starts at the start, ends at the end (clamped), half the time is part-way along",
+          abs(c0["x"] - sx) < 1e-9 and abs(c0["y"] - sy) < 1e-9 and abs(c1["x"] - ex) < 1e-6
+          and abs(c1["d"] - r["D"]) < 1e-6 and 0 < cm["d"] < r["D"])
+    check("time_at_dist inverts the car's distance (speed profile click)",
+          abs(VD.time_at_dist(r, cm["d"]) - r["T"] / 2) < 1e-6)
+    sc_high = VD.street_congestion(D, "high")
+    check("level colours = clip(base + k * SHIFT) (high >= Bayes >= low street by street, within [0, 0.95])",
+          (sc_high >= VD.street_congestion(D, "low") - 1e-12).all() and sc_high.max() <= T.C_MAX)
+    fig = plt.figure(figsize=(12, 7.5))
+    A = VD.draw_drive3d(fig, D, mode="high", follow=True, t=r["T"] / 3)
+    fig.canvas.draw()
+    c = VD.car_at(D["routes"]["high"], r["T"] / 3)
+    segs = A["clip_sets"][0][0]._segments3d if A["clip_sets"] else []  # 3D data (get_segments is projected)
+    inside = all(abs(x - c["x"]) <= VD.FOLLOW_KM + 1e-9 and abs(y - c["y"]) <= VD.FOLLOW_KM + 1e-9
+                 for sg in segs for x, y in np.asarray(sg)[:, :2])
+    check(f"Follow car: only street pieces inside the {2 * VD.FOLLOW_KM:.1f} km window are drawn ({len(segs)} pieces)",
+          inside and len(segs) > 0)
+    plt.close(fig)
+
+    # 12. snapshot mode writes the 8 PNGs
     with tempfile.TemporaryDirectory() as d:
         import io
         from contextlib import redirect_stdout
         with redirect_stdout(io.StringIO()):
             files = V.snapshot(dict(V.default_state("city"), weather="snow", time="morning_peak"), d)
         sizes = [os.path.getsize(f) for f in files]
-    check(f"--snapshot writes 6 PNG files ({', '.join(os.path.basename(f) for f in files)})",
-          len(files) == 6 and all(s > 10000 for s in sizes))
+    check(f"--snapshot writes 8 PNG files ({', '.join(os.path.basename(f) for f in files)})",
+          len(files) == 8 and all(s > 10000 for s in sizes) and any("drive3d" in f for f in files))
 
     print("\nALL TESTS PASSED" if ok else "\nSOME TESTS FAILED")
     return ok

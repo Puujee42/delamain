@@ -6,7 +6,6 @@
 Prints a scorecard (PASS / WARN / FAIL) and writes audit_report.md.
 """
 import csv
-import math
 import statistics as st
 import sys
 from collections import defaultdict

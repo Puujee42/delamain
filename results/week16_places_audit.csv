@@ -1,0 +1,4 @@
+graph,graph_nodes,graph_edges,places,dropped_far,median_snap_m,p90_snap_m,p95_snap_m,max_snap_m,snap_warning_over_150m,over_500m,nodes_used,places_sharing_node,shared_groups,largest_group,largest_group_node,both_names
+data_osm,1852,2444,4787,151,153,513,724,1498,2426,494,1051,4486,750,31,N1843,575
+data_ub_full,25810,62128,4936,2,38,106,140,1329,193,9,3290,2596,950,12,J10555,597
+data_ub_full_ls,26109,62823,4936,2,37,101,127,1329,156,9,3328,2563,955,10,P0038,597

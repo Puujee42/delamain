@@ -194,20 +194,22 @@ def expected_edge_time(dist_km, speed_kmh, base, dist, k=1.0, signals=0):
                           + Graph.signal_delay_min(signals, edge_congestion(base, l, k))) for l in LEVEL)
 
 
-def apply_conditions(g, weather=None, time=None, by_class=False, k=None, expected="congestion"):
+def apply_conditions(g, weather=None, time=None, by_class=False, k=None, expected="congestion", dist=None):
     """Return a COPY of g whose edges use the given weather / time (either may
     be None = unknown, summed out). The original graph is not modified.
 
     by_class=True   scale each road's shift by its class sensitivity (Week XIV);
     k               optional {'local','main','arterial'} -> sensitivity, overrides
                     ROAD_CLASS_K (used by calibrate.py);
-    expected        'congestion' (Week XIII: time at E[c]) or 'time' (Week XV: E[t]).
+    expected        'congestion' (Week XIII: time at E[c]) or 'time' (Week XV: E[t]);
+    dist            optional P(level) {'low','medium','high'} computed elsewhere (Week XVI:
+                    the calendar network in traffic_bn.py); overrides weather / time.
     Each edge keeps 'base_congestion' (from edges.csv); 'congestion' = E[c] and
     'time_min' are replaced."""
     if expected not in ("congestion", "time"):
         raise ValueError("expected must be 'congestion' or 'time'")
     kmap = k or ROAD_CLASS_K
-    p = congestion_dist(weather, time)
+    p = dist or congestion_dist(weather, time)
     g2 = copy.deepcopy(g)
     for e in g2.edges:  # g.edges and g.adj share the same dicts (deepcopy keeps that)
         base = e.get("base_congestion", e["congestion"])
@@ -242,6 +244,7 @@ def _edge(g, a, b):
 
 
 def run_tests():
+    """Week XIII network tests: CPDs, hand cases A-E, admissibility, 210-pair optimality."""
     from search import ucs, astar
 
     ok = True
@@ -350,6 +353,7 @@ def run_tests():
 
 
 def demo():
+    """Print the CPD table, diagnostic posteriors and example routes."""
     from search import astar
     g = Graph().load()
     names = lambda p: " -> ".join(g.nodes[i][0] for i in p)

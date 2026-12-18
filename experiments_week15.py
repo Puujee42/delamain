@@ -33,6 +33,7 @@ GRAPHS = [("city", ".", None), ("scale", "data_scale", None), ("osm", "data_osm"
 
 
 def load(folder):
+    """Load a graph folder (generates data_scale/ if missing)."""
     if folder == "data_scale" and not os.path.exists("data_scale/edges.csv"):
         import scale_test
         scale_test.generate()
@@ -42,6 +43,7 @@ def load(folder):
 
 
 def sample_pairs(g, n=None, seed=SEED):
+    """All ordered pairs, or n random ordered pairs (seeded)."""
     ids = list(g.nodes)
     if n is None:
         return [(s, t) for s in ids for t in ids if s != t]
@@ -53,10 +55,12 @@ def sample_pairs(g, n=None, seed=SEED):
 
 
 def path_time(g, path):
+    """Minutes of a given path on graph g (fastest parallel edge)."""
     return sum(min(e["time_min"] for e in g.adj[a] if e["dst"] == b) for a, b in zip(path, path[1:]))
 
 
 def e1_search(g, pairs):
+    """E1: UCS vs A* node expansions, timings and optimality."""
     rows = []
     for w, t in [(None, None)] + CONDITIONS:
         gc = g if w is None else apply_conditions(g, w, t, by_class=True)
@@ -78,6 +82,7 @@ def e1_search(g, pairs):
 
 
 def route_changes(g, pairs, by_class, expected="congestion"):
+    """Routes that differ from the clear + off-peak plan, and the time saved."""
     gref = apply_conditions(g, *REFERENCE, by_class=by_class, expected=expected)
     ref = {p: astar(gref, *p)[0] for p in pairs}
     rows = []
@@ -98,6 +103,7 @@ def route_changes(g, pairs, by_class, expected="congestion"):
 
 
 def e2_routes(g, pairs):
+    """E2: route changes, uniform vs road-class model."""
     rows = []
     for model, by_class in (("uniform", False), ("road_class", True)):
         for r in route_changes(g, pairs, by_class):
@@ -106,6 +112,7 @@ def e2_routes(g, pairs):
 
 
 def e3_expected_time(graphs):
+    """E3: E[t] vs t(E[c]) cost and route differences."""
     rows = []
     for gname, g, pairs in graphs:
         for w, t in [("rain", "morning_peak"), ("snow", "evening_peak")]:
@@ -127,12 +134,14 @@ def e3_expected_time(graphs):
 
 
 def write_csv(path, rows):
+    """Write a list of dicts as CSV."""
     with open(path, "w", newline="", encoding="utf-8") as f:
         wr = csv.DictWriter(f, fieldnames=list(rows[0]))
         wr.writeheader(); wr.writerows(rows)
 
 
 def main():
+    """Run E1-E3 and print the tables."""
     os.makedirs(OUT, exist_ok=True)
     loaded = [(name, load(folder), n) for name, folder, n in GRAPHS]
     graphs = [(name, g, sample_pairs(g, n)) for name, g, n in loaded]

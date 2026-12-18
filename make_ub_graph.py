@@ -409,7 +409,8 @@ def merge_tiles():
 def ensure_roads(full=False):
     if full and not os.path.exists(ROADS_ALL_OSM):
         merge_tiles()
-    osm_file, folder, cls = (ROADS_ALL_OSM, ROADS_ALL, "residential") if full else (ROADS_OSM, ROADS, "tertiary")
+    osm_file, folder, cls = (ROADS_ALL_OSM, ROADS_ALL, "living_street" if ROADS_ALL.endswith("_ls") else "residential") \
+        if full else (ROADS_OSM, ROADS, "tertiary")
     if not os.path.exists(os.path.join(folder, "edges.csv")):
         import subprocess
         subprocess.run([sys.executable, os.path.join(HERE, "osm_to_graph.py"), osm_file, "--out", folder,
@@ -825,7 +826,15 @@ def main():
     ap.add_argument("--level", choices=list(LEVELS) + ["all"], default="all",
                     help="small = 53 landmarks (data_ub), medium = + named places (data_ub_m), "
                          "large = + bus stops (data_ub_l), full = every street junction + all stations (data_ub_full)")
+    ap.add_argument("--living-street", action="store_true",
+                    help="with --level full: also use the 201 OSM living_street ways of the local extract and write "
+                         "data_osm_all_ls/ + data_ub_full_ls/ (data_ub_full/ stays unchanged)")
     a = ap.parse_args()
+    if a.living_street:
+        global ROADS_ALL
+        ROADS_ALL = os.path.join(HERE, "data_osm_all_ls")
+        LEVELS["full"] = "data_ub_full_ls"
+        a.level = "full"
     places, roads, pieces = load_places(), None, None
     for level in (LEVELS if a.level == "all" else [a.level]):
         if level == "full":
