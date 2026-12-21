@@ -1,0 +1,315 @@
+{
+ "note": "MODEL ratios vs UNESCAP SUTI 2021 (source SUTI2021): Fig 1-60 and Table 1-16 REAL; Fig 1-63 values IMAGE-DERIVED (APPROXIMATE). Published speeds are BUS speeds incl. stops (method not stated); only ratios are compared. Nothing fitted. ANALYSIS.md 14.9.",
+ "model_params": {
+  "file": "results/published_calibration.json",
+  "m": {
+   "night|workday": 0.0,
+   "morning|workday": 0.5531,
+   "midday|workday": 0.8281,
+   "evening|workday": 2.0,
+   "night|weekend_holiday": 0.0,
+   "morning|weekend_holiday": 0.0,
+   "midday|weekend_holiday": 2.0,
+   "evening|weekend_holiday": 2.0
+  },
+  "profile": "smooth"
+ },
+ "fig1_63_ratio_comparison": [
+  {
+   "area": "citywide",
+   "model_average": "kmh_length_weighted_mean",
+   "ratio": "weekday midday / morning",
+   "published_image_derived": 0.9879518072289155,
+   "model": 0.9016407701788218,
+   "gap_model_minus_published": -0.08631103705009369,
+   "gap_pct": -8.736361067265586
+  },
+  {
+   "area": "citywide",
+   "model_average": "kmh_length_weighted_mean",
+   "ratio": "weekday evening / morning",
+   "published_image_derived": 0.891566265060241,
+   "model": 0.7817023890514092,
+   "gap_model_minus_published": -0.10986387600883174,
+   "gap_pct": -12.322569876666268
+  },
+  {
+   "area": "citywide",
+   "model_average": "kmh_length_weighted_mean",
+   "ratio": "weekend / weekday, morning",
+   "published_image_derived": 1.6265060240963853,
+   "model": 1.244999012979399,
+   "gap_model_minus_published": -0.38150701111698626,
+   "gap_pct": -23.455616239044343
+  },
+  {
+   "area": "citywide",
+   "model_average": "kmh_length_weighted_mean",
+   "ratio": "weekend / weekday, midday",
+   "published_image_derived": 1.0975609756097562,
+   "model": 0.8592580191148753,
+   "gap_model_minus_published": -0.23830295649488087,
+   "gap_pct": -21.712047147311363
+  },
+  {
+   "area": "citywide",
+   "model_average": "kmh_length_weighted_mean",
+   "ratio": "weekend / weekday, evening",
+   "published_image_derived": 1.1959459459459458,
+   "model": 1.0,
+   "gap_model_minus_published": -0.19594594594594583,
+   "gap_pct": -16.384180790960446
+  },
+  {
+   "area": "citywide",
+   "model_average": "kmh_length_weighted_mean",
+   "ratio": "weekend midday / morning",
+   "published_image_derived": 0.6666666666666666,
+   "model": 0.6222832741714668,
+   "gap_model_minus_published": -0.04438339249519985,
+   "gap_pct": -6.657508874279983
+  },
+  {
+   "area": "citywide",
+   "model_average": "kmh_length_weighted_mean",
+   "ratio": "weekend evening / morning",
+   "published_image_derived": 0.6555555555555556,
+   "model": 0.6278739026312337,
+   "gap_model_minus_published": -0.027681652924321898,
+   "gap_pct": -4.222625022354187
+  },
+  {
+   "area": "citywide",
+   "model_average": "kmh_total_km_over_hours",
+   "ratio": "weekday midday / morning",
+   "published_image_derived": 0.9879518072289155,
+   "model": 0.8942678596293311,
+   "gap_model_minus_published": -0.09368394759958443,
+   "gap_pct": -9.482643476543306
+  },
+  {
+   "area": "citywide",
+   "model_average": "kmh_total_km_over_hours",
+   "ratio": "weekday evening / morning",
+   "published_image_derived": 0.891566265060241,
+   "model": 0.7647997264028025,
+   "gap_model_minus_published": -0.12676653865743848,
+   "gap_pct": -14.21840906563161
+  },
+  {
+   "area": "citywide",
+   "model_average": "kmh_total_km_over_hours",
+   "ratio": "weekend / weekday, morning",
+   "published_image_derived": 1.6265060240963853,
+   "model": 1.2633640993523745,
+   "gap_model_minus_published": -0.36314192474401086,
+   "gap_pct": -22.326503521298445
+  },
+  {
+   "area": "citywide",
+   "model_average": "kmh_total_km_over_hours",
+   "ratio": "weekend / weekday, midday",
+   "published_image_derived": 1.0975609756097562,
+   "model": 0.8469471097707714,
+   "gap_model_minus_published": -0.2506138658389848,
+   "gap_pct": -22.833707776440836
+  },
+  {
+   "area": "citywide",
+   "model_average": "kmh_total_km_over_hours",
+   "ratio": "weekend / weekday, evening",
+   "published_image_derived": 1.1959459459459458,
+   "model": 1.0,
+   "gap_model_minus_published": -0.19594594594594583,
+   "gap_pct": -16.384180790960446
+  },
+  {
+   "area": "citywide",
+   "model_average": "kmh_total_km_over_hours",
+   "ratio": "weekend midday / morning",
+   "published_image_derived": 0.6666666666666666,
+   "model": 0.5995085498014491,
+   "gap_model_minus_published": -0.06715811686521755,
+   "gap_pct": -10.073717529782634
+  },
+  {
+   "area": "citywide",
+   "model_average": "kmh_total_km_over_hours",
+   "ratio": "weekend evening / morning",
+   "published_image_derived": 0.6555555555555556,
+   "model": 0.6053676266365761,
+   "gap_model_minus_published": -0.050187928918979496,
+   "gap_pct": -7.655785767301959
+  },
+  {
+   "area": "central",
+   "model_average": "kmh_length_weighted_mean",
+   "ratio": "weekday midday / morning",
+   "published_image_derived": 0.9856115107913669,
+   "model": 0.878873720946424,
+   "gap_model_minus_published": -0.10673778984494287,
+   "gap_pct": -10.829600575508803
+  },
+  {
+   "area": "central",
+   "model_average": "kmh_length_weighted_mean",
+   "ratio": "weekday evening / morning",
+   "published_image_derived": 0.8057553956834531,
+   "model": 0.7370114407232903,
+   "gap_model_minus_published": -0.06874395496016283,
+   "gap_pct": -8.531615838805928
+  },
+  {
+   "area": "central",
+   "model_average": "kmh_total_km_over_hours",
+   "ratio": "weekday midday / morning",
+   "published_image_derived": 0.9856115107913669,
+   "model": 0.8785123758307235,
+   "gap_model_minus_published": -0.10709913496064338,
+   "gap_pct": -10.866262598196663
+  },
+  {
+   "area": "central",
+   "model_average": "kmh_total_km_over_hours",
+   "ratio": "weekday evening / morning",
+   "published_image_derived": 0.8057553956834531,
+   "model": 0.7328969066922242,
+   "gap_model_minus_published": -0.07285848899122893,
+   "gap_pct": -9.042258901590017
+  }
+ ],
+ "weekend_over_weekday_allday": {
+  "published_REAL_fig1_60": 1.3797356828193834,
+  "model_allday_07_21": 0.9828779401723077,
+  "model_mean_of_3_windows": 1.0475707422637397
+ },
+ "allday_hourly": {
+  "weekday": {
+   "mean_of_hourly_kmh": 16.44605290926159,
+   "hourly_kmh": [
+    18.29,
+    18.29,
+    18.04,
+    16.59,
+    16.36,
+    16.36,
+    16.36,
+    16.36,
+    16.36,
+    16.01,
+    14.13,
+    13.86,
+    15.04,
+    18.21
+   ]
+  },
+  "weekend": {
+   "mean_of_hourly_kmh": 16.164462607419818,
+   "hourly_kmh": [
+    23.11,
+    23.11,
+    21.38,
+    14.61,
+    13.86,
+    13.86,
+    13.86,
+    13.86,
+    13.86,
+    13.86,
+    13.86,
+    13.86,
+    15.04,
+    18.21
+   ]
+  }
+ },
+ "table1_16_count_ratios_REAL": {
+  "East 4-way": {
+   "midday/morning": 0.9964604493690367,
+   "evening/morning": 1.0369344413665744
+  },
+  "Wrestling Center": {
+   "midday/morning": 1.0280259951259139,
+   "evening/morning": 0.9947197400487409
+  },
+  "Central Post Office": {
+   "midday/morning": 1.041977890648342,
+   "evening/morning": 1.063489692261727
+  },
+  "West 4-way": {
+   "midday/morning": 1.1895057766367136,
+   "evening/morning": 1.0110718870346598
+  },
+  "25 Pharmacy": {
+   "midday/morning": 1.0796158612143743,
+   "evening/morning": 1.0195167286245352
+  },
+  "Sapporo Center": {
+   "midday/morning": 1.0776765065977418,
+   "evening/morning": 1.053054006257652
+  },
+  "mean": {
+   "midday/morning": 1.0688770799320204,
+   "evening/morning": 1.0297977492656483
+  }
+ },
+ "model_peace_ave_by_window": {
+  "weekday morning": {
+   "kmh": 15.966980372899911,
+   "E_c": 0.5493695003641464,
+   "p_high": 0.2687661580162905
+  },
+  "weekday midday": {
+   "kmh": 15.012661263445024,
+   "E_c": 0.5834591577085181,
+   "p_high": 0.3447004060511769
+  },
+  "weekday evening": {
+   "kmh": 13.77596895218105,
+   "E_c": 0.6303916870918762,
+   "p_high": 0.4794560727032504
+  },
+  "weekend morning": {
+   "kmh": 17.99197724481294,
+   "E_c": 0.4886925721512714,
+   "p_high": 0.13586846818981485
+  },
+  "weekend midday": {
+   "kmh": 13.696486212059552,
+   "E_c": 0.6339008880596619,
+   "p_high": 0.48796507401058525
+  },
+  "weekend evening": {
+   "kmh": 13.77596895218105,
+   "E_c": 0.6303916870918762,
+   "p_high": 0.4794560727032504
+  }
+ },
+ "jica2021_offpeak": {
+  "published_jica2021_central_kmh": 14.664136622390892,
+  "published_jica2021_runs_kmh": [
+   12.3,
+   14.7,
+   16.7,
+   9.0,
+   13.9,
+   13.6,
+   14.5,
+   23.1,
+   16.1,
+   15.1,
+   13.6,
+   19.8
+  ],
+  "model_15_17_on_jica2020_routes_kmh": 11.980343460325471,
+  "model_12_30_14_30_on_jica2020_routes_kmh": 12.118678283170377,
+  "model_07_30_09_30_on_jica2020_routes_kmh": 13.623675902425227,
+  "model_minus_published_pct": -18.301746847935775,
+  "inside_published_run_range": true,
+  "published_jica2020_peak_runs_kmh": 11.972676522104694,
+  "model_jica2020_peak_runs_kmh": 12.066458726897126,
+  "published_offpeak_over_peak": 1.2248002019696314,
+  "model_offpeak_over_peak": 0.9928632527139303,
+  "note": "JICA2021 corridors are not placed on the graph: the model is driven on the JICA2020 corridor routes (as in section 12). Published ratio mixes different corridors and years (2021 vs 2019/2020)."
+ }
+}

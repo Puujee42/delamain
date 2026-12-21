@@ -1,0 +1,1333 @@
+{
+ "note": "ANALYSIS.md 14.13. Times are MODEL output (no measured trip of this route exists). Published speeds are REAL as each source says. what_if = the published-TD route length at a measured speed (arithmetic, not a prediction).",
+ "query": {
+  "start": "U01 Sukhbaatar Square",
+  "end": "U33 Buyant-Ukhaa Airport (place snaps 1033 m to the road)",
+  "graph": "data_ub_full",
+  "departs": [
+   "2026-12-23 07:30",
+   "2026-12-23 12:00",
+   "2026-12-23 18:00",
+   "2026-12-23 21:00",
+   "2026-12-26 12:00"
+  ]
+ },
+ "modes": [
+  {
+   "mode": "desktop GUI --graph ub",
+   "label": "no conditions (GUI default)",
+   "depart": null,
+   "minutes": 30.96,
+   "km": 15.3,
+   "kmh": 29.6,
+   "roads": [
+    "Peace Avenue / Ikh Surguulyn street",
+    "Chinggis Avenue / Чингисийн өргөн чөлөө",
+    "Чингисийн өргөн чөлөө",
+    "Наадамчдын зам / Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": {
+    "trunk": 13.37,
+    "secondary": 1.93
+   },
+   "range": null,
+   "note": "Week XIII network, uniform model"
+  },
+  {
+   "mode": "desktop GUI --graph ub",
+   "label": "time = morning peak (Week XIII)",
+   "depart": null,
+   "minutes": 33.71,
+   "km": 15.3,
+   "kmh": 27.2,
+   "roads": [
+    "Peace Avenue / Ikh Surguulyn street",
+    "Chinggis Avenue / Чингисийн өргөн чөлөө",
+    "Чингисийн өргөн чөлөө",
+    "Наадамчдын зам / Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": {
+    "trunk": 13.37,
+    "secondary": 1.93
+   },
+   "range": null,
+   "note": "Week XIII network, uniform model"
+  },
+  {
+   "mode": "desktop GUI --graph ub",
+   "label": "time = evening peak (Week XIII)",
+   "depart": null,
+   "minutes": 35.04,
+   "km": 15.3,
+   "kmh": 26.2,
+   "roads": [
+    "Peace Avenue / Ikh Surguulyn street",
+    "Chinggis Avenue / Чингисийн өргөн чөлөө",
+    "Чингисийн өргөн чөлөө",
+    "Наадамчдын зам / Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": {
+    "trunk": 13.37,
+    "secondary": 1.93
+   },
+   "range": null,
+   "note": "Week XIII network, uniform model"
+  },
+  {
+   "mode": "desktop GUI --graph ub",
+   "label": "time = off-peak (Week XIII)",
+   "depart": null,
+   "minutes": 28.0,
+   "km": 15.3,
+   "kmh": 32.8,
+   "roads": [
+    "Peace Avenue / Ikh Surguulyn street",
+    "Chinggis Avenue / Чингисийн өргөн чөлөө",
+    "Чингисийн өргөн чөлөө",
+    "Наадамчдын зам / Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": {
+    "trunk": 13.37,
+    "secondary": 1.93
+   },
+   "range": null,
+   "note": "Week XIII network, uniform model"
+  },
+  {
+   "mode": "desktop GUI --graph ub",
+   "label": "--depart (Week XVI, assumed)",
+   "depart": "2026-12-23 07:30",
+   "minutes": 32.19,
+   "km": 15.3,
+   "kmh": 28.5,
+   "roads": [
+    "Peace Avenue / Ikh Surguulyn street",
+    "Chinggis Avenue / Чингисийн өргөн чөлөө",
+    "Чингисийн өргөн чөлөө",
+    "Наадамчдын зам / Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": {
+    "trunk": 13.37,
+    "secondary": 1.93
+   },
+   "range": null,
+   "note": "Week XVI calendar network"
+  },
+  {
+   "mode": "desktop GUI --graph ub",
+   "label": "--depart (Week XVI, assumed)",
+   "depart": "2026-12-23 12:00",
+   "minutes": 28.42,
+   "km": 15.3,
+   "kmh": 32.3,
+   "roads": [
+    "Peace Avenue / Ikh Surguulyn street",
+    "Chinggis Avenue / Чингисийн өргөн чөлөө",
+    "Чингисийн өргөн чөлөө",
+    "Наадамчдын зам / Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": {
+    "trunk": 13.37,
+    "secondary": 1.93
+   },
+   "range": null,
+   "note": "Week XVI calendar network"
+  },
+  {
+   "mode": "desktop GUI --graph ub",
+   "label": "--depart (Week XVI, assumed)",
+   "depart": "2026-12-23 18:00",
+   "minutes": 34.23,
+   "km": 15.3,
+   "kmh": 26.8,
+   "roads": [
+    "Peace Avenue / Ikh Surguulyn street",
+    "Chinggis Avenue / Чингисийн өргөн чөлөө",
+    "Чингисийн өргөн чөлөө",
+    "Наадамчдын зам / Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": {
+    "trunk": 13.37,
+    "secondary": 1.93
+   },
+   "range": null,
+   "note": "Week XVI calendar network"
+  },
+  {
+   "mode": "desktop GUI --graph ub",
+   "label": "--depart (Week XVI, assumed)",
+   "depart": "2026-12-23 21:00",
+   "minutes": 28.42,
+   "km": 15.3,
+   "kmh": 32.3,
+   "roads": [
+    "Peace Avenue / Ikh Surguulyn street",
+    "Chinggis Avenue / Чингисийн өргөн чөлөө",
+    "Чингисийн өргөн чөлөө",
+    "Наадамчдын зам / Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": {
+    "trunk": 13.37,
+    "secondary": 1.93
+   },
+   "range": null,
+   "note": "Week XVI calendar network"
+  },
+  {
+   "mode": "desktop GUI --graph ub",
+   "label": "--depart (Week XVI, assumed)",
+   "depart": "2026-12-26 12:00",
+   "minutes": 28.62,
+   "km": 15.3,
+   "kmh": 32.1,
+   "roads": [
+    "Peace Avenue / Ikh Surguulyn street",
+    "Chinggis Avenue / Чингисийн өргөн чөлөө",
+    "Чингисийн өргөн чөлөө",
+    "Наадамчдын зам / Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": {
+    "trunk": 13.37,
+    "secondary": 1.93
+   },
+   "range": null,
+   "note": "Week XVI calendar network"
+  },
+  {
+   "mode": "desktop GUI --graph ub_full",
+   "label": "no conditions (GUI default)",
+   "depart": null,
+   "minutes": 29.08,
+   "km": 16.32,
+   "kmh": 33.7,
+   "roads": [
+    "Ikh Surguulyn street",
+    "Peace Avenue",
+    "С.Чоймболын гудамж",
+    "Партизаны гудамж",
+    "Seoul Street",
+    "Undsen khuuliin street",
+    "Нарны гүүр",
+    "Engels street",
+    "Yйлдвэрийн гудамж",
+    "Ноолуурын гудамж",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": {
+    "trunk": 9.11,
+    "secondary": 2.59,
+    "tertiary": 1.87,
+    "primary": 1.48,
+    "trunk_link": 0.82,
+    "residential": 0.46
+   },
+   "range": null,
+   "note": "Week XIII network, uniform model"
+  },
+  {
+   "mode": "desktop GUI --graph ub_full",
+   "label": "time = morning peak (Week XIII)",
+   "depart": null,
+   "minutes": 31.68,
+   "km": 16.32,
+   "kmh": 30.9,
+   "roads": [
+    "Ikh Surguulyn street",
+    "Peace Avenue",
+    "С.Чоймболын гудамж",
+    "Партизаны гудамж",
+    "Seoul Street",
+    "Undsen khuuliin street",
+    "Нарны гүүр",
+    "Engels street",
+    "Yйлдвэрийн гудамж",
+    "Ноолуурын гудамж",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": {
+    "trunk": 9.11,
+    "secondary": 2.59,
+    "tertiary": 1.87,
+    "primary": 1.48,
+    "trunk_link": 0.82,
+    "residential": 0.46
+   },
+   "range": null,
+   "note": "Week XIII network, uniform model"
+  },
+  {
+   "mode": "desktop GUI --graph ub_full",
+   "label": "time = evening peak (Week XIII)",
+   "depart": null,
+   "minutes": 32.96,
+   "km": 16.32,
+   "kmh": 29.7,
+   "roads": [
+    "Ikh Surguulyn street",
+    "Peace Avenue",
+    "С.Чоймболын гудамж",
+    "Партизаны гудамж",
+    "Seoul Street",
+    "Undsen khuuliin street",
+    "Нарны гүүр",
+    "Engels street",
+    "Yйлдвэрийн гудамж",
+    "Ноолуурын гудамж",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": {
+    "trunk": 9.11,
+    "secondary": 2.59,
+    "tertiary": 1.87,
+    "primary": 1.48,
+    "trunk_link": 0.82,
+    "residential": 0.46
+   },
+   "range": null,
+   "note": "Week XIII network, uniform model"
+  },
+  {
+   "mode": "desktop GUI --graph ub_full",
+   "label": "time = off-peak (Week XIII)",
+   "depart": null,
+   "minutes": 26.37,
+   "km": 16.32,
+   "kmh": 37.1,
+   "roads": [
+    "Ikh Surguulyn street",
+    "Peace Avenue",
+    "С.Чоймболын гудамж",
+    "Партизаны гудамж",
+    "Seoul Street",
+    "Undsen khuuliin street",
+    "Нарны гүүр",
+    "Engels street",
+    "Yйлдвэрийн гудамж",
+    "Ноолуурын гудамж",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": {
+    "trunk": 9.11,
+    "secondary": 2.59,
+    "tertiary": 1.87,
+    "primary": 1.48,
+    "trunk_link": 0.82,
+    "residential": 0.46
+   },
+   "range": null,
+   "note": "Week XIII network, uniform model"
+  },
+  {
+   "mode": "desktop GUI --graph ub_full",
+   "label": "--depart (Week XVI, assumed)",
+   "depart": "2026-12-23 07:30",
+   "minutes": 30.25,
+   "km": 16.32,
+   "kmh": 32.4,
+   "roads": [
+    "Ikh Surguulyn street",
+    "Peace Avenue",
+    "С.Чоймболын гудамж",
+    "Партизаны гудамж",
+    "Seoul Street",
+    "Undsen khuuliin street",
+    "Нарны гүүр",
+    "Engels street",
+    "Yйлдвэрийн гудамж",
+    "Ноолуурын гудамж",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": {
+    "trunk": 9.11,
+    "secondary": 2.59,
+    "tertiary": 1.87,
+    "primary": 1.48,
+    "trunk_link": 0.82,
+    "residential": 0.46
+   },
+   "range": null,
+   "note": "Week XVI calendar network"
+  },
+  {
+   "mode": "desktop GUI --graph ub_full",
+   "label": "--depart (Week XVI, assumed)",
+   "depart": "2026-12-23 12:00",
+   "minutes": 26.74,
+   "km": 16.32,
+   "kmh": 36.6,
+   "roads": [
+    "Ikh Surguulyn street",
+    "Peace Avenue",
+    "С.Чоймболын гудамж",
+    "Партизаны гудамж",
+    "Seoul Street",
+    "Undsen khuuliin street",
+    "Нарны гүүр",
+    "Engels street",
+    "Yйлдвэрийн гудамж",
+    "Ноолуурын гудамж",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": {
+    "trunk": 9.11,
+    "secondary": 2.59,
+    "tertiary": 1.87,
+    "primary": 1.48,
+    "trunk_link": 0.82,
+    "residential": 0.46
+   },
+   "range": null,
+   "note": "Week XVI calendar network"
+  },
+  {
+   "mode": "desktop GUI --graph ub_full",
+   "label": "--depart (Week XVI, assumed)",
+   "depart": "2026-12-23 18:00",
+   "minutes": 32.18,
+   "km": 16.32,
+   "kmh": 30.4,
+   "roads": [
+    "Ikh Surguulyn street",
+    "Peace Avenue",
+    "С.Чоймболын гудамж",
+    "Партизаны гудамж",
+    "Seoul Street",
+    "Undsen khuuliin street",
+    "Нарны гүүр",
+    "Engels street",
+    "Yйлдвэрийн гудамж",
+    "Ноолуурын гудамж",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": {
+    "trunk": 9.11,
+    "secondary": 2.59,
+    "tertiary": 1.87,
+    "primary": 1.48,
+    "trunk_link": 0.82,
+    "residential": 0.46
+   },
+   "range": null,
+   "note": "Week XVI calendar network"
+  },
+  {
+   "mode": "desktop GUI --graph ub_full",
+   "label": "--depart (Week XVI, assumed)",
+   "depart": "2026-12-23 21:00",
+   "minutes": 26.74,
+   "km": 16.32,
+   "kmh": 36.6,
+   "roads": [
+    "Ikh Surguulyn street",
+    "Peace Avenue",
+    "С.Чоймболын гудамж",
+    "Партизаны гудамж",
+    "Seoul Street",
+    "Undsen khuuliin street",
+    "Нарны гүүр",
+    "Engels street",
+    "Yйлдвэрийн гудамж",
+    "Ноолуурын гудамж",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": {
+    "trunk": 9.11,
+    "secondary": 2.59,
+    "tertiary": 1.87,
+    "primary": 1.48,
+    "trunk_link": 0.82,
+    "residential": 0.46
+   },
+   "range": null,
+   "note": "Week XVI calendar network"
+  },
+  {
+   "mode": "desktop GUI --graph ub_full",
+   "label": "--depart (Week XVI, assumed)",
+   "depart": "2026-12-26 12:00",
+   "minutes": 26.93,
+   "km": 16.32,
+   "kmh": 36.4,
+   "roads": [
+    "Ikh Surguulyn street",
+    "Peace Avenue",
+    "С.Чоймболын гудамж",
+    "Партизаны гудамж",
+    "Seoul Street",
+    "Undsen khuuliin street",
+    "Нарны гүүр",
+    "Engels street",
+    "Yйлдвэрийн гудамж",
+    "Ноолуурын гудамж",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": {
+    "trunk": 9.11,
+    "secondary": 2.59,
+    "tertiary": 1.87,
+    "primary": 1.48,
+    "trunk_link": 0.82,
+    "residential": 0.46
+   },
+   "range": null,
+   "note": "Week XVI calendar network"
+  },
+  {
+   "mode": "app.py default",
+   "label": "no flags (edges.csv as is)",
+   "depart": null,
+   "minutes": 29.08,
+   "km": 16.32,
+   "kmh": 33.7,
+   "roads": [
+    "Ikh Surguulyn street",
+    "Peace Avenue",
+    "С.Чоймболын гудамж",
+    "Партизаны гудамж",
+    "Seoul Street",
+    "Undsen khuuliin street",
+    "Нарны гүүр",
+    "Engels street",
+    "Yйлдвэрийн гудамж",
+    "Ноолуурын гудамж",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": {
+    "trunk": 9.11,
+    "secondary": 2.59,
+    "tertiary": 1.87,
+    "primary": 1.48,
+    "trunk_link": 0.82,
+    "residential": 0.46
+   },
+   "range": null,
+   "note": ""
+  },
+  {
+   "mode": "app.py --depart",
+   "label": "Week XVI calendar network, ASSUMED",
+   "depart": "2026-12-23 07:30",
+   "minutes": 30.25,
+   "km": 16.32,
+   "kmh": 32.4,
+   "roads": [
+    "Ikh Surguulyn street",
+    "Peace Avenue",
+    "С.Чоймболын гудамж",
+    "Партизаны гудамж",
+    "Seoul Street",
+    "Undsen khuuliin street",
+    "Нарны гүүр",
+    "Engels street",
+    "Yйлдвэрийн гудамж",
+    "Ноолуурын гудамж",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": {
+    "trunk": 9.11,
+    "secondary": 2.59,
+    "tertiary": 1.87,
+    "primary": 1.48,
+    "trunk_link": 0.82,
+    "residential": 0.46
+   },
+   "range": null,
+   "note": ""
+  },
+  {
+   "mode": "web GUI (server.py)",
+   "label": "headline 'expected (Bayes)', ASSUMED",
+   "depart": "2026-12-23 07:30",
+   "minutes": 30.59,
+   "km": 16.09,
+   "kmh": 31.6,
+   "roads": [
+    "Ikh Surguulyn street",
+    "Peace Avenue",
+    "С.Чоймболын гудамж",
+    "Партизаны гудамж",
+    "Seoul Street",
+    "Undsen khuuliin street",
+    "Нарны гүүр",
+    "Engels street",
+    "Yйлдвэрийн гудамж",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": null,
+   "range": null,
+   "note": "all-high-congestion route 35.53 min"
+  },
+  {
+   "mode": "app.py --published",
+   "label": "calibrated v2, snapshot",
+   "depart": "2026-12-23 07:30",
+   "minutes": 43.02,
+   "km": 15.37,
+   "kmh": 21.4,
+   "roads": [
+    "Ikh Surguulyn street",
+    "Peace Avenue",
+    "Chinggis Avenue",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Peace Bridge",
+    "Chinggis Avenue",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": {
+    "trunk": 11.52,
+    "secondary": 1.46,
+    "trunk_link": 1.06,
+    "tertiary": 0.78,
+    "residential": 0.39,
+    "primary": 0.16
+   },
+   "range": null,
+   "note": ""
+  },
+  {
+   "mode": "app.py --published --td",
+   "label": "calibrated v2, TD-Dijkstra",
+   "depart": "2026-12-23 07:30",
+   "minutes": 43.02,
+   "km": 15.37,
+   "kmh": 21.4,
+   "roads": [
+    "Ikh Surguulyn street",
+    "Peace Avenue",
+    "Chinggis Avenue",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Peace Bridge",
+    "Chinggis Avenue",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": {
+    "trunk": 11.52,
+    "secondary": 1.46,
+    "trunk_link": 1.06,
+    "tertiary": 0.78,
+    "residential": 0.39,
+    "primary": 0.16
+   },
+   "range": "Range : typically 34-54 min (expected 43 min) | 80% range, calibrated on 24 runs from 3 corridors on 2 days (JICA 2019-2020, weekday peaks); held-out coverage 21/24. Not checked for weekends, off-peak or short trips.",
+   "note": ""
+  },
+  {
+   "mode": "app.py --depart",
+   "label": "Week XVI calendar network, ASSUMED",
+   "depart": "2026-12-23 12:00",
+   "minutes": 26.74,
+   "km": 16.32,
+   "kmh": 36.6,
+   "roads": [
+    "Ikh Surguulyn street",
+    "Peace Avenue",
+    "С.Чоймболын гудамж",
+    "Партизаны гудамж",
+    "Seoul Street",
+    "Undsen khuuliin street",
+    "Нарны гүүр",
+    "Engels street",
+    "Yйлдвэрийн гудамж",
+    "Ноолуурын гудамж",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": {
+    "trunk": 9.11,
+    "secondary": 2.59,
+    "tertiary": 1.87,
+    "primary": 1.48,
+    "trunk_link": 0.82,
+    "residential": 0.46
+   },
+   "range": null,
+   "note": ""
+  },
+  {
+   "mode": "web GUI (server.py)",
+   "label": "headline 'expected (Bayes)', ASSUMED",
+   "depart": "2026-12-23 12:00",
+   "minutes": 27.95,
+   "km": 16.32,
+   "kmh": 35.0,
+   "roads": [
+    "Ikh Surguulyn street",
+    "Peace Avenue",
+    "С.Чоймболын гудамж",
+    "Партизаны гудамж",
+    "Seoul Street",
+    "Undsen khuuliin street",
+    "Нарны гүүр",
+    "Engels street",
+    "Yйлдвэрийн гудамж",
+    "Ноолуурын гудамж",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": null,
+   "range": null,
+   "note": "all-high-congestion route 35.53 min"
+  },
+  {
+   "mode": "app.py --published",
+   "label": "calibrated v2, snapshot",
+   "depart": "2026-12-23 12:00",
+   "minutes": 46.91,
+   "km": 15.37,
+   "kmh": 19.7,
+   "roads": [
+    "Ikh Surguulyn street",
+    "Peace Avenue",
+    "Chinggis Avenue",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Peace Bridge",
+    "Chinggis Avenue",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": {
+    "trunk": 11.52,
+    "secondary": 1.46,
+    "trunk_link": 1.06,
+    "tertiary": 0.78,
+    "residential": 0.39,
+    "primary": 0.16
+   },
+   "range": null,
+   "note": ""
+  },
+  {
+   "mode": "app.py --published --td",
+   "label": "calibrated v2, TD-Dijkstra",
+   "depart": "2026-12-23 12:00",
+   "minutes": 46.91,
+   "km": 15.37,
+   "kmh": 19.7,
+   "roads": [
+    "Ikh Surguulyn street",
+    "Peace Avenue",
+    "Chinggis Avenue",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Peace Bridge",
+    "Chinggis Avenue",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": {
+    "trunk": 11.52,
+    "secondary": 1.46,
+    "trunk_link": 1.06,
+    "tertiary": 0.78,
+    "residential": 0.39,
+    "primary": 0.16
+   },
+   "range": "Range : typically 38-59 min (expected 47 min) | 80% range, calibrated on 24 runs from 3 corridors on 2 days (JICA 2019-2020, weekday peaks); held-out coverage 21/24. Not checked for weekends, off-peak or short trips.",
+   "note": ""
+  },
+  {
+   "mode": "app.py --depart",
+   "label": "Week XVI calendar network, ASSUMED",
+   "depart": "2026-12-23 18:00",
+   "minutes": 32.18,
+   "km": 16.32,
+   "kmh": 30.4,
+   "roads": [
+    "Ikh Surguulyn street",
+    "Peace Avenue",
+    "С.Чоймболын гудамж",
+    "Партизаны гудамж",
+    "Seoul Street",
+    "Undsen khuuliin street",
+    "Нарны гүүр",
+    "Engels street",
+    "Yйлдвэрийн гудамж",
+    "Ноолуурын гудамж",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": {
+    "trunk": 9.11,
+    "secondary": 2.59,
+    "tertiary": 1.87,
+    "primary": 1.48,
+    "trunk_link": 0.82,
+    "residential": 0.46
+   },
+   "range": null,
+   "note": ""
+  },
+  {
+   "mode": "web GUI (server.py)",
+   "label": "headline 'expected (Bayes)', ASSUMED",
+   "depart": "2026-12-23 18:00",
+   "minutes": 31.84,
+   "km": 16.09,
+   "kmh": 30.3,
+   "roads": [
+    "Ikh Surguulyn street",
+    "Peace Avenue",
+    "С.Чоймболын гудамж",
+    "Партизаны гудамж",
+    "Seoul Street",
+    "Undsen khuuliin street",
+    "Нарны гүүр",
+    "Engels street",
+    "Yйлдвэрийн гудамж",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": null,
+   "range": null,
+   "note": "all-high-congestion route 35.53 min"
+  },
+  {
+   "mode": "app.py --published",
+   "label": "calibrated v2, snapshot",
+   "depart": "2026-12-23 18:00",
+   "minutes": 55.14,
+   "km": 15.37,
+   "kmh": 16.7,
+   "roads": [
+    "Ikh Surguulyn street",
+    "Peace Avenue",
+    "Chinggis Avenue",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Peace Bridge",
+    "Chinggis Avenue",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": {
+    "trunk": 11.52,
+    "secondary": 1.46,
+    "trunk_link": 1.06,
+    "tertiary": 0.78,
+    "residential": 0.39,
+    "primary": 0.16
+   },
+   "range": null,
+   "note": ""
+  },
+  {
+   "mode": "app.py --published --td",
+   "label": "calibrated v2, TD-Dijkstra",
+   "depart": "2026-12-23 18:00",
+   "minutes": 55.14,
+   "km": 15.37,
+   "kmh": 16.7,
+   "roads": [
+    "Ikh Surguulyn street",
+    "Peace Avenue",
+    "Chinggis Avenue",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Peace Bridge",
+    "Chinggis Avenue",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": {
+    "trunk": 11.52,
+    "secondary": 1.46,
+    "trunk_link": 1.06,
+    "tertiary": 0.78,
+    "residential": 0.39,
+    "primary": 0.16
+   },
+   "range": "Range : typically 44-69 min (expected 55 min) | 80% range, calibrated on 24 runs from 3 corridors on 2 days (JICA 2019-2020, weekday peaks); held-out coverage 21/24. Not checked for weekends, off-peak or short trips.",
+   "note": ""
+  },
+  {
+   "mode": "app.py --depart",
+   "label": "Week XVI calendar network, ASSUMED",
+   "depart": "2026-12-23 21:00",
+   "minutes": 26.74,
+   "km": 16.32,
+   "kmh": 36.6,
+   "roads": [
+    "Ikh Surguulyn street",
+    "Peace Avenue",
+    "С.Чоймболын гудамж",
+    "Партизаны гудамж",
+    "Seoul Street",
+    "Undsen khuuliin street",
+    "Нарны гүүр",
+    "Engels street",
+    "Yйлдвэрийн гудамж",
+    "Ноолуурын гудамж",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": {
+    "trunk": 9.11,
+    "secondary": 2.59,
+    "tertiary": 1.87,
+    "primary": 1.48,
+    "trunk_link": 0.82,
+    "residential": 0.46
+   },
+   "range": null,
+   "note": ""
+  },
+  {
+   "mode": "web GUI (server.py)",
+   "label": "headline 'expected (Bayes)', ASSUMED",
+   "depart": "2026-12-23 21:00",
+   "minutes": 27.95,
+   "km": 16.32,
+   "kmh": 35.0,
+   "roads": [
+    "Ikh Surguulyn street",
+    "Peace Avenue",
+    "С.Чоймболын гудамж",
+    "Партизаны гудамж",
+    "Seoul Street",
+    "Undsen khuuliin street",
+    "Нарны гүүр",
+    "Engels street",
+    "Yйлдвэрийн гудамж",
+    "Ноолуурын гудамж",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": null,
+   "range": null,
+   "note": "all-high-congestion route 35.53 min"
+  },
+  {
+   "mode": "app.py --published",
+   "label": "calibrated v2, snapshot",
+   "depart": "2026-12-23 21:00",
+   "minutes": 42.74,
+   "km": 15.37,
+   "kmh": 21.6,
+   "roads": [
+    "Ikh Surguulyn street",
+    "Peace Avenue",
+    "Chinggis Avenue",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Peace Bridge",
+    "Chinggis Avenue",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": {
+    "trunk": 11.52,
+    "secondary": 1.46,
+    "trunk_link": 1.06,
+    "tertiary": 0.78,
+    "residential": 0.39,
+    "primary": 0.16
+   },
+   "range": null,
+   "note": ""
+  },
+  {
+   "mode": "app.py --published --td",
+   "label": "calibrated v2, TD-Dijkstra",
+   "depart": "2026-12-23 21:00",
+   "minutes": 40.65,
+   "km": 15.37,
+   "kmh": 22.7,
+   "roads": [
+    "Ikh Surguulyn street",
+    "Peace Avenue",
+    "Chinggis Avenue",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Peace Bridge",
+    "Chinggis Avenue",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": {
+    "trunk": 11.52,
+    "secondary": 1.46,
+    "trunk_link": 1.06,
+    "tertiary": 0.78,
+    "residential": 0.39,
+    "primary": 0.16
+   },
+   "range": "Range : typically 33-51 min (expected 41 min) | 80% range, calibrated on 24 runs from 3 corridors on 2 days (JICA 2019-2020, weekday peaks); held-out coverage 21/24. Not checked for weekends, off-peak or short trips.",
+   "note": ""
+  },
+  {
+   "mode": "app.py --depart",
+   "label": "Week XVI calendar network, ASSUMED",
+   "depart": "2026-12-26 12:00",
+   "minutes": 26.93,
+   "km": 16.32,
+   "kmh": 36.4,
+   "roads": [
+    "Ikh Surguulyn street",
+    "Peace Avenue",
+    "С.Чоймболын гудамж",
+    "Партизаны гудамж",
+    "Seoul Street",
+    "Undsen khuuliin street",
+    "Нарны гүүр",
+    "Engels street",
+    "Yйлдвэрийн гудамж",
+    "Ноолуурын гудамж",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": {
+    "trunk": 9.11,
+    "secondary": 2.59,
+    "tertiary": 1.87,
+    "primary": 1.48,
+    "trunk_link": 0.82,
+    "residential": 0.46
+   },
+   "range": null,
+   "note": ""
+  },
+  {
+   "mode": "web GUI (server.py)",
+   "label": "headline 'expected (Bayes)', ASSUMED",
+   "depart": "2026-12-26 12:00",
+   "minutes": 28.12,
+   "km": 16.32,
+   "kmh": 34.8,
+   "roads": [
+    "Ikh Surguulyn street",
+    "Peace Avenue",
+    "С.Чоймболын гудамж",
+    "Партизаны гудамж",
+    "Seoul Street",
+    "Undsen khuuliin street",
+    "Нарны гүүр",
+    "Engels street",
+    "Yйлдвэрийн гудамж",
+    "Ноолуурын гудамж",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": null,
+   "range": null,
+   "note": "all-high-congestion route 35.53 min"
+  },
+  {
+   "mode": "app.py --published",
+   "label": "calibrated v2, snapshot",
+   "depart": "2026-12-26 12:00",
+   "minutes": 55.14,
+   "km": 15.37,
+   "kmh": 16.7,
+   "roads": [
+    "Ikh Surguulyn street",
+    "Peace Avenue",
+    "Chinggis Avenue",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Peace Bridge",
+    "Chinggis Avenue",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": {
+    "trunk": 11.52,
+    "secondary": 1.46,
+    "trunk_link": 1.06,
+    "tertiary": 0.78,
+    "residential": 0.39,
+    "primary": 0.16
+   },
+   "range": null,
+   "note": ""
+  },
+  {
+   "mode": "app.py --published --td",
+   "label": "calibrated v2, TD-Dijkstra",
+   "depart": "2026-12-26 12:00",
+   "minutes": 55.14,
+   "km": 15.37,
+   "kmh": 16.7,
+   "roads": [
+    "Ikh Surguulyn street",
+    "Peace Avenue",
+    "Chinggis Avenue",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Peace Bridge",
+    "Chinggis Avenue",
+    "Чингисийн өргөн чөлөө",
+    "Chinggis Avenue",
+    "Наадамчдын зам"
+   ],
+   "km_by_class": {
+    "trunk": 11.52,
+    "secondary": 1.46,
+    "trunk_link": 1.06,
+    "tertiary": 0.78,
+    "residential": 0.39,
+    "primary": 0.16
+   },
+   "range": "Range : typically 44-69 min (expected 55 min) | 80% range, calibrated on 24 runs from 3 corridors on 2 days (JICA 2019-2020, weekday peaks); held-out coverage 21/24. Not checked for weekends, off-peak or short trips.",
+   "note": ""
+  }
+ ],
+ "split_published_td": {
+  "2026-12-23 07:30": {
+   "within 3 km": {
+    "km": 3.72,
+    "min": 14.44,
+    "kmh": 15.5
+   },
+   "beyond 3 km": {
+    "km": 11.64,
+    "min": 28.58,
+    "kmh": 24.4
+   }
+  },
+  "2026-12-23 18:00": {
+   "within 3 km": {
+    "km": 3.72,
+    "min": 17.72,
+    "kmh": 12.6
+   },
+   "beyond 3 km": {
+    "km": 11.64,
+    "min": 37.41,
+    "kmh": 18.7
+   }
+  }
+ },
+ "overlap": {
+  "app.py default": {
+   "km": 16.32,
+   "shared_km": {
+    "JICA2020 corridor 1 home": 0.96,
+    "JICA2020 corridor 3 out": 0.7,
+    "JICA2020 corridor 3 home": 0.76,
+    "JICA2012 2 A": 0.65,
+    "JICA2012 2 B": 0.65
+   },
+   "max_shared_km": 0.96
+  },
+  "--published --td 07:30": {
+   "km": 15.37,
+   "shared_km": {
+    "JICA2020 corridor 3 out": 2.24,
+    "JICA2020 corridor 3 home": 4.18,
+    "JICA2012 2 A": 3.85,
+    "JICA2012 2 B": 1.84
+   },
+   "max_shared_km": 4.18
+  },
+  "--published --td 18:00": {
+   "km": 15.37,
+   "shared_km": {
+    "JICA2020 corridor 3 out": 2.24,
+    "JICA2020 corridor 3 home": 4.18,
+    "JICA2012 2 A": 3.85,
+    "JICA2012 2 B": 1.84
+   },
+   "max_shared_km": 4.18
+  }
+ },
+ "published": {
+  "JICA2020 (REAL, GPS car runs 2019-2020, weekday peaks, 3 central corridors 15.2-15.9 km), km/h [min, max]": {
+   "all 24 peak runs": [
+    7.2,
+    18.4
+   ],
+   "corridor 1": [
+    9.8,
+    15.6
+   ],
+   "corridor 2": [
+    9.7,
+    18.4
+   ],
+   "corridor 3": [
+    7.2,
+    14.2
+   ],
+   "morning runs": [
+    10.9,
+    18.4
+   ],
+   "evening runs": [
+    7.2,
+    14.9
+   ]
+  },
+  "JICA2012 (REAL 2012, Chinggis Ave / Ajilchin routes, vehicle type not stated), km/h [min, max]": {
+   "all 18 runs": [
+    6.59,
+    22.0
+   ],
+   "R-2": [
+    6.59,
+    14.54
+   ],
+   "evening runs": [
+    8.89,
+    16.59
+   ]
+  },
+  "JICA2021 (REAL, video car, weekday 15:00-17:00), km/h [min, max]": {
+   "6 central corridors": [
+    9.0,
+    23.1
+   ],
+   "eastern bypass (corridor 3)": [
+    35.4,
+    37.2
+   ]
+  },
+  "GPS2013 trunk roads, category 6 (REAL 2013, 3 cars, November), km/h weekday": {
+   "morning": 57.0,
+   "midday": 35.9,
+   "evening": 9.4,
+   "night": 55.8
+  },
+  "city figures (REAL figures, method not stated), km/h": {
+   "UB2021 peak / average": [
+    8.9,
+    13.0
+   ],
+   "WB2019 arterial roads at peak / average": [
+    9,
+    13
+   ],
+   "CITY2022 rush hours": [
+    8.9,
+    10.8
+   ],
+   "AIRI2024 average": [
+    12,
+    12
+   ],
+   "ADB central Peace Avenue at peak": [
+    5,
+    8
+   ]
+  }
+ },
+ "new_airport": {
+  "data_ub": {
+   "nodes": 53,
+   "min_lat": 47.843115,
+   "max_lat": 47.995927,
+   "nodes_south_of_47_75": 0
+  },
+  "data_ub_full": {
+   "nodes": 25810,
+   "min_lat": 47.777767,
+   "max_lat": 48.077654,
+   "nodes_south_of_47_75": 0
+  },
+  "data_osm": {
+   "nodes": 1852,
+   "min_lat": 47.825296,
+   "max_lat": 48.033462,
+   "nodes_south_of_47_75": 0
+  },
+  "aerodromes_in_ub_places_json": [
+   {
+    "id": "way/28902695",
+    "name_en": "Buyant-Ukhaa International Airport",
+    "center": {
+     "lat": 47.8429127,
+     "lon": 106.765268
+    }
+   }
+  ],
+  "airport_places_data_ub_full": [
+   {
+    "id": "w28902695",
+    "name_en": "Buyant-Ukhaa International Airport",
+    "node": "U33",
+    "snap_m": 1033
+   }
+  ],
+  "download_box": "47.80,106.65,48.00,107.15 (fetch_osm_ub.sh)"
+ },
+ "what_if": {
+  "15.37 km at the JICA2020 peak-run speeds 7.2-18.4 km/h, min": [
+   50.1,
+   128.1
+  ]
+ }
+}

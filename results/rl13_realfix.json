@@ -1,0 +1,52 @@
+{
+ "note": "REAL data: 24 JICA2020 GPS runs (published speeds); world = SYNTHETIC simulator. Weekend correction impossible: no real weekend run exists in the data.",
+ "own_trips_total": 1,
+ "own_trips_on_this_graph": 0,
+ "jica_repeat_noise_floor_log_sd": 0.1205057695820727,
+ "models": [
+  {
+   "model": "none (v2 world)",
+   "n_runs": 24,
+   "n_corridors": 3,
+   "loco_mean_abs_err_pct": 11.700909614177341,
+   "loco_bias_pct": 1.184957822371135,
+   "coefs_per_fold": "[[], [], []]",
+   "corridor1_mean_abs_pct": 14.625977241849974,
+   "corridor2_mean_abs_pct": 8.65025688890101,
+   "corridor3_mean_abs_pct": 11.82649471178104
+  },
+  {
+   "model": "level only",
+   "n_runs": 24,
+   "n_corridors": 3,
+   "loco_mean_abs_err_pct": 12.399635121936063,
+   "loco_bias_pct": 1.199186538823084,
+   "coefs_per_fold": "[[0.013], [-0.032], [0.016]]",
+   "corridor1_mean_abs_pct": 14.810320858530963,
+   "corridor2_mean_abs_pct": 9.957203095551149,
+   "corridor3_mean_abs_pct": 12.431381411726072
+  },
+  {
+   "model": "centre only",
+   "n_runs": 24,
+   "n_corridors": 3,
+   "loco_mean_abs_err_pct": 12.529008568353847,
+   "loco_bias_pct": 1.5460450878471195,
+   "coefs_per_fold": "[[0.006], [-0.042], [0.035]]",
+   "corridor1_mean_abs_pct": 14.682792751562602,
+   "corridor2_mean_abs_pct": 9.849226779103102,
+   "corridor3_mean_abs_pct": 13.055006174395842
+  },
+  {
+   "model": "level + centre",
+   "n_runs": 24,
+   "n_corridors": 3,
+   "loco_mean_abs_err_pct": 18.546954785563305,
+   "loco_bias_pct": 10.905279406192765,
+   "coefs_per_fold": "[[0.347, -0.407], [-0.015, -0.023], [-0.238, 0.415]]",
+   "corridor1_mean_abs_pct": 23.88149956450215,
+   "corridor2_mean_abs_pct": 9.922570470607496,
+   "corridor3_mean_abs_pct": 21.836794321580268
+  }
+ ]
+}

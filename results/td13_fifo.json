@@ -1,0 +1,329 @@
+{
+ "note": "FIFO check of the calibrated expected-time tables (144 ten-minute grid points x streets). step = the simulated world's lookup (constant within a slot); linear = TD-Dijkstra's lookup.",
+ "section13_world_data_osm": {
+  "workday": {
+   "step": {
+    "interp": "step",
+    "pairs": 506592,
+    "violations": 56288,
+    "edges": 3518,
+    "edges_violating": 3518,
+    "worst_min": 0.8394442138853861,
+    "steepest_fall_per_grid_min": 0.8394442138853861
+   },
+   "linear": {
+    "interp": "linear",
+    "pairs": 506592,
+    "violations": 0,
+    "edges": 3518,
+    "edges_violating": 0,
+    "worst_min": 0.0,
+    "steepest_fall_per_grid_min": 0.8394442138853861
+   }
+  },
+  "weekend_holiday": {
+   "step": {
+    "interp": "step",
+    "pairs": 506592,
+    "violations": 56288,
+    "edges": 3518,
+    "edges_violating": 3518,
+    "worst_min": 0.8394442138853861,
+    "steepest_fall_per_grid_min": 0.8394442138853861
+   },
+   "linear": {
+    "interp": "linear",
+    "pairs": 506592,
+    "violations": 0,
+    "edges": 3518,
+    "edges_violating": 0,
+    "worst_min": 0.0,
+    "steepest_fall_per_grid_min": 0.8394442138853861
+   }
+  }
+ },
+ "published_params_data_osm": {
+  "clear/term/workday": {
+   "step": {
+    "interp": "step",
+    "pairs": 506592,
+    "violations": 56288,
+    "edges": 3518,
+    "edges_violating": 3518,
+    "worst_min": 0.9987885095883868,
+    "steepest_fall_per_grid_min": 0.9987885095883868
+   },
+   "linear": {
+    "interp": "linear",
+    "pairs": 506592,
+    "violations": 0,
+    "edges": 3518,
+    "edges_violating": 0,
+    "worst_min": 0.0,
+    "steepest_fall_per_grid_min": 0.9987885095883868
+   }
+  },
+  "clear/term/weekend_holiday": {
+   "step": {
+    "interp": "step",
+    "pairs": 506592,
+    "violations": 56288,
+    "edges": 3518,
+    "edges_violating": 3518,
+    "worst_min": 0.9987885095883868,
+    "steepest_fall_per_grid_min": 0.9987885095883868
+   },
+   "linear": {
+    "interp": "linear",
+    "pairs": 506592,
+    "violations": 0,
+    "edges": 3518,
+    "edges_violating": 0,
+    "worst_min": 0.0,
+    "steepest_fall_per_grid_min": 0.9987885095883868
+   }
+  },
+  "clear/break/workday": {
+   "step": {
+    "interp": "step",
+    "pairs": 506592,
+    "violations": 56288,
+    "edges": 3518,
+    "edges_violating": 3518,
+    "worst_min": 0.9987885095883868,
+    "steepest_fall_per_grid_min": 0.9987885095883868
+   },
+   "linear": {
+    "interp": "linear",
+    "pairs": 506592,
+    "violations": 0,
+    "edges": 3518,
+    "edges_violating": 0,
+    "worst_min": 0.0,
+    "steepest_fall_per_grid_min": 0.9987885095883868
+   }
+  },
+  "clear/break/weekend_holiday": {
+   "step": {
+    "interp": "step",
+    "pairs": 506592,
+    "violations": 56288,
+    "edges": 3518,
+    "edges_violating": 3518,
+    "worst_min": 0.9987885095883868,
+    "steepest_fall_per_grid_min": 0.9987885095883868
+   },
+   "linear": {
+    "interp": "linear",
+    "pairs": 506592,
+    "violations": 0,
+    "edges": 3518,
+    "edges_violating": 0,
+    "worst_min": 0.0,
+    "steepest_fall_per_grid_min": 0.9987885095883868
+   }
+  },
+  "snow/term/workday": {
+   "step": {
+    "interp": "step",
+    "pairs": 506592,
+    "violations": 56288,
+    "edges": 3518,
+    "edges_violating": 3518,
+    "worst_min": 1.061385284869793,
+    "steepest_fall_per_grid_min": 1.061385284869793
+   },
+   "linear": {
+    "interp": "linear",
+    "pairs": 506592,
+    "violations": 0,
+    "edges": 3518,
+    "edges_violating": 0,
+    "worst_min": 0.0,
+    "steepest_fall_per_grid_min": 1.061385284869793
+   }
+  },
+  "snow/term/weekend_holiday": {
+   "step": {
+    "interp": "step",
+    "pairs": 506592,
+    "violations": 56288,
+    "edges": 3518,
+    "edges_violating": 3518,
+    "worst_min": 1.061385284869793,
+    "steepest_fall_per_grid_min": 1.061385284869793
+   },
+   "linear": {
+    "interp": "linear",
+    "pairs": 506592,
+    "violations": 0,
+    "edges": 3518,
+    "edges_violating": 0,
+    "worst_min": 0.0,
+    "steepest_fall_per_grid_min": 1.061385284869793
+   }
+  },
+  "snow/break/workday": {
+   "step": {
+    "interp": "step",
+    "pairs": 506592,
+    "violations": 56288,
+    "edges": 3518,
+    "edges_violating": 3518,
+    "worst_min": 1.061385284869793,
+    "steepest_fall_per_grid_min": 1.061385284869793
+   },
+   "linear": {
+    "interp": "linear",
+    "pairs": 506592,
+    "violations": 0,
+    "edges": 3518,
+    "edges_violating": 0,
+    "worst_min": 0.0,
+    "steepest_fall_per_grid_min": 1.061385284869793
+   }
+  },
+  "snow/break/weekend_holiday": {
+   "step": {
+    "interp": "step",
+    "pairs": 506592,
+    "violations": 56288,
+    "edges": 3518,
+    "edges_violating": 3518,
+    "worst_min": 1.061385284869793,
+    "steepest_fall_per_grid_min": 1.061385284869793
+   },
+   "linear": {
+    "interp": "linear",
+    "pairs": 506592,
+    "violations": 0,
+    "edges": 3518,
+    "edges_violating": 0,
+    "worst_min": 0.0,
+    "steepest_fall_per_grid_min": 1.061385284869793
+   }
+  },
+  "rain/term/workday": {
+   "step": {
+    "interp": "step",
+    "pairs": 506592,
+    "violations": 56288,
+    "edges": 3518,
+    "edges_violating": 3518,
+    "worst_min": 0.9959587691115601,
+    "steepest_fall_per_grid_min": 0.9959587691115601
+   },
+   "linear": {
+    "interp": "linear",
+    "pairs": 506592,
+    "violations": 0,
+    "edges": 3518,
+    "edges_violating": 0,
+    "worst_min": 0.0,
+    "steepest_fall_per_grid_min": 0.9959587691115601
+   }
+  },
+  "rain/term/weekend_holiday": {
+   "step": {
+    "interp": "step",
+    "pairs": 506592,
+    "violations": 56288,
+    "edges": 3518,
+    "edges_violating": 3518,
+    "worst_min": 0.9959587691115601,
+    "steepest_fall_per_grid_min": 0.9959587691115601
+   },
+   "linear": {
+    "interp": "linear",
+    "pairs": 506592,
+    "violations": 0,
+    "edges": 3518,
+    "edges_violating": 0,
+    "worst_min": 0.0,
+    "steepest_fall_per_grid_min": 0.9959587691115601
+   }
+  },
+  "rain/break/workday": {
+   "step": {
+    "interp": "step",
+    "pairs": 506592,
+    "violations": 56288,
+    "edges": 3518,
+    "edges_violating": 3518,
+    "worst_min": 0.9959587691115601,
+    "steepest_fall_per_grid_min": 0.9959587691115601
+   },
+   "linear": {
+    "interp": "linear",
+    "pairs": 506592,
+    "violations": 0,
+    "edges": 3518,
+    "edges_violating": 0,
+    "worst_min": 0.0,
+    "steepest_fall_per_grid_min": 0.9959587691115601
+   }
+  },
+  "rain/break/weekend_holiday": {
+   "step": {
+    "interp": "step",
+    "pairs": 506592,
+    "violations": 56288,
+    "edges": 3518,
+    "edges_violating": 3518,
+    "worst_min": 0.9959587691115601,
+    "steepest_fall_per_grid_min": 0.9959587691115601
+   },
+   "linear": {
+    "interp": "linear",
+    "pairs": 506592,
+    "violations": 0,
+    "edges": 3518,
+    "edges_violating": 0,
+    "worst_min": 0.0,
+    "steepest_fall_per_grid_min": 0.9959587691115601
+   }
+  }
+ },
+ "published_params_data_ub_full": {
+  "clear/term/workday": {
+   "step": {
+    "interp": "step",
+    "pairs": 8946432,
+    "violations": 994048,
+    "edges": 62128,
+    "edges_violating": 62128,
+    "worst_min": 1.246291653125155,
+    "steepest_fall_per_grid_min": 1.246291653125155
+   },
+   "linear": {
+    "interp": "linear",
+    "pairs": 8946432,
+    "violations": 0,
+    "edges": 62128,
+    "edges_violating": 0,
+    "worst_min": 0.0,
+    "steepest_fall_per_grid_min": 1.246291653125155
+   }
+  },
+  "clear/term/weekend_holiday": {
+   "step": {
+    "interp": "step",
+    "pairs": 8946432,
+    "violations": 994048,
+    "edges": 62128,
+    "edges_violating": 62128,
+    "worst_min": 1.246291653125155,
+    "steepest_fall_per_grid_min": 1.246291653125155
+   },
+   "linear": {
+    "interp": "linear",
+    "pairs": 8946432,
+    "violations": 0,
+    "edges": 62128,
+    "edges_violating": 0,
+    "worst_min": 0.0,
+    "steepest_fall_per_grid_min": 1.246291653125155
+   }
+  }
+ }
+}

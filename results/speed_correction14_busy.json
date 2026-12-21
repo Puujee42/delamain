@@ -1,0 +1,30 @@
+{
+ "correction": "busy_peak_congestion",
+ "gamma": 0.2,
+ "classes": [
+  "primary",
+  "trunk"
+ ],
+ "min_congestion": 0.5,
+ "peak_windows": [
+  "07:00-09:30",
+  "17:00-19:30"
+ ],
+ "status": "rejected",
+ "fitted_on": "24 JICA2020 runs (REAL), data_ub_full, default v2 parameters (results/published_calibration.json), least squares on log(predicted/measured minutes), gamma grid -1..3 step 0.05",
+ "held_out": {
+  "protocol": "leave one corridor out (gamma refitted per fold)",
+  "fold_gammas": {
+   "1": 0.2,
+   "2": 0.35,
+   "3": 0.0
+  },
+  "n_runs": 24,
+  "v2_mean_abs_pct": 12.36,
+  "corrected_mean_abs_pct": 12.9,
+  "runs_closer": 6,
+  "of": 16,
+  "sign_test_two_sided_p": 0.454
+ },
+ "see": "ANALYSIS.md section 14"
+}

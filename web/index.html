@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UB Route Finder</title>
+<meta name="description" content="Fastest car routes in Ulaanbaatar with a Bayesian traffic model (A* search on OpenStreetMap roads).">
+<meta name="theme-color" content="#4f46e5">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Cpath d='M8 24 C12 10 20 22 24 8' stroke='white' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='8' cy='24' r='3' fill='%2334d399'/%3E%3Ccircle cx='24' cy='8' r='3' fill='%23f87171'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <header class="top">
+      <div class="brand">
+        <span class="logo" aria-hidden="true"></span>
+        <div>
+          <h1 data-i18n="title">Ulaanbaatar route finder</h1>
+          <p class="sub" data-i18n="subtitle">A* search · Bayesian traffic model · OpenStreetMap</p>
+        </div>
+      </div>
+      <button class="lang" id="lang" type="button" aria-label="Language">EN</button>
+    </header>
+
+    <form id="form" autocomplete="off">
+      <div class="ends">
+        <div class="field ac">
+          <label for="from"><span class="dot a"></span><span data-i18n="from">From</span></label>
+          <input id="from" type="text" required data-i18n-ph="fromPh" placeholder="Place name">
+          <ul class="sugg" role="listbox"></ul>
+        </div>
+        <button type="button" class="swap" id="swap" data-i18n-title="swap" title="Swap">⇅</button>
+        <div class="field ac">
+          <label for="to"><span class="dot b"></span><span data-i18n="to">To</span></label>
+          <input id="to" type="text" required data-i18n-ph="toPh" placeholder="Place name">
+          <ul class="sugg" role="listbox"></ul>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="depart" data-i18n="depart">Departure (Ulaanbaatar time)</label>
+        <div class="row">
+          <input id="depart" type="datetime-local" step="60">
+          <button type="button" class="ghost" id="now" data-i18n="now">Now</button>
+        </div>
+      </div>
+
+      <div class="field">
+        <span class="label" data-i18n="weather">Weather</span>
+        <div class="seg" id="weather" role="radiogroup">
+          <label><input type="radio" name="weather" value="" checked><span data-i18n="w_any">Unknown</span></label>
+          <label><input type="radio" name="weather" value="clear"><span data-i18n="w_clear">Clear</span></label>
+          <label><input type="radio" name="weather" value="snow"><span data-i18n="w_snow">Snow</span></label>
+          <label><input type="radio" name="weather" value="rain"><span data-i18n="w_rain">Rain</span></label>
+        </div>
+      </div>
+
+      <details class="adv">
+        <summary data-i18n="advanced">Override what the departure time implies</summary>
+        <div class="grid3">
+          <div class="field"><label for="time" data-i18n="tod">Time of day</label>
+            <select id="time"><option value="" data-i18n="auto">auto</option>
+              <option value="off_peak" data-i18n="off_peak">off-peak</option>
+              <option value="morning_peak" data-i18n="morning_peak">morning peak</option>
+              <option value="evening_peak" data-i18n="evening_peak">evening peak</option></select></div>
+          <div class="field"><label for="day" data-i18n="day">Day</label>
+            <select id="day"><option value="" data-i18n="auto">auto</option>
+              <option value="workday" data-i18n="workday">workday</option>
+              <option value="weekend_holiday" data-i18n="weekend_holiday">weekend / holiday</option></select></div>
+          <div class="field"><label for="school" data-i18n="school">School</label>
+            <select id="school"><option value="" data-i18n="auto">auto</option>
+              <option value="term" data-i18n="term">term</option>
+              <option value="break" data-i18n="break">break</option></select></div>
+        </div>
+      </details>
+
+      <button class="primary" id="go" type="submit"><span data-i18n="go">Find route</span></button>
+      <p class="err" id="err" role="alert" hidden></p>
+    </form>
+
+    <section id="result" hidden>
+      <div class="trip">
+        <div class="ends-sum"><span class="dot a"></span><b id="r-from"></b></div>
+        <div class="ends-sum"><span class="dot b"></span><b id="r-to"></b></div>
+        <div class="chips" id="r-chips"></div>
+      </div>
+
+      <div class="headline">
+        <div><span class="big" id="r-min"></span> <span data-i18n="min">min</span></div>
+        <div class="muted"><span id="r-km"></span> km · <span id="r-kmh"></span> km/h · <span data-i18n="expected">expected (Bayes)</span></div>
+      </div>
+
+      <h2 data-i18n="pc">Chance of traffic level</h2>
+      <div id="r-p" class="bars"></div>
+
+      <h2 data-i18n="modes">Routes by traffic level</h2>
+      <table class="modes">
+        <thead><tr><th></th><th data-i18n="min">min</th><th>km</th><th>km/h</th></tr></thead>
+        <tbody id="r-modes"></tbody>
+      </table>
+      <p class="muted small" id="r-mix"></p>
+
+      <a class="primary link" id="r-3d" target="_blank" rel="noopener"><span data-i18n="drive3d">Open the 3D drive</span> ↗</a>
+
+      <h2 data-i18n="streets">Streets on this route</h2>
+      <ol class="roads" id="r-roads"></ol>
+
+      <p class="note" data-i18n="assumed">The traffic probabilities are assumptions (no measured trips yet). Times are model estimates, not measurements.</p>
+    </section>
+
+    <footer class="foot">
+      <span data-i18n="legend">Street colour: expected congestion</span>
+      <span class="legend"><i></i><span data-i18n="free">free</span><span data-i18n="jam">jammed</span></span>
+      <span class="muted small">Map data © OpenStreetMap contributors (ODbL)</span>
+    </footer>
+  </aside>
+
+  <main class="mapwrap">
+    <div id="map" aria-label="Map"></div>
+    <div class="busy" id="busy" hidden><span class="spin"></span><span data-i18n="busy">Computing routes…</span></div>
+  </main>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1453 @@
+{
+ "overlay": "jica_bottlenecks",
+ "status": "unvalidated",
+ "note": "Section speeds JICA measured inside its 2020-09-17 runs (REAL). Applied as a speed CAP on the listed edges during the run window, workdays only. Not fitted, not generalised, not testable out of sample (ANALYSIS.md 14.7).",
+ "sections": [
+  {
+   "road": "Dilav Khutagt Jamsranjav street",
+   "dir": "east",
+   "lon_range": [
+    106.8,
+    107.0
+   ],
+   "measured_in_corridor": 1,
+   "window": [
+    "07:00",
+    "08:34"
+   ],
+   "kmh": 8.8,
+   "published_km": 2.8,
+   "date": "2020-09-17",
+   "day_type": "workday",
+   "source": "JICA Study Team, Basic study on strengthening Ulaanbaatar's road transport infrastructure, final report (Mongolian, 2022), Figures 3.45-3.46: section speeds within the GPS runs of 2020-09-17 (Thursday); https://openjicareport.jica.go.jp/pdf/12367595.pdf"
+  },
+  {
+   "road": "Dilav Khutagt Jamsranjav street",
+   "dir": "east",
+   "lon_range": [
+    106.8,
+    107.0
+   ],
+   "measured_in_corridor": 1,
+   "window": [
+    "17:00",
+    "18:07"
+   ],
+   "kmh": 7.6,
+   "published_km": 2.8,
+   "date": "2020-09-17",
+   "day_type": "workday",
+   "source": "JICA Study Team, Basic study on strengthening Ulaanbaatar's road transport infrastructure, final report (Mongolian, 2022), Figures 3.45-3.46: section speeds within the GPS runs of 2020-09-17 (Thursday); https://openjicareport.jica.go.jp/pdf/12367595.pdf"
+  },
+  {
+   "road": "Dilav Khutagt Jamsranjav street",
+   "dir": "west",
+   "lon_range": [
+    106.8,
+    107.0
+   ],
+   "measured_in_corridor": 1,
+   "window": [
+    "18:07",
+    "19:20"
+   ],
+   "kmh": 8.7,
+   "published_km": 3.2,
+   "date": "2020-09-17",
+   "day_type": "workday",
+   "source": "JICA Study Team, Basic study on strengthening Ulaanbaatar's road transport infrastructure, final report (Mongolian, 2022), Figures 3.45-3.46: section speeds within the GPS runs of 2020-09-17 (Thursday); https://openjicareport.jica.go.jp/pdf/12367595.pdf"
+  },
+  {
+   "road": "Peace Avenue",
+   "dir": "west",
+   "lon_range": [
+    106.917,
+    106.96
+   ],
+   "measured_in_corridor": 2,
+   "window": [
+    "07:00",
+    "08:07"
+   ],
+   "kmh": 6.2,
+   "published_km": 3.2,
+   "date": "2020-09-17",
+   "day_type": "workday",
+   "source": "JICA Study Team, Basic study on strengthening Ulaanbaatar's road transport infrastructure, final report (Mongolian, 2022), Figures 3.45-3.46: section speeds within the GPS runs of 2020-09-17 (Thursday); https://openjicareport.jica.go.jp/pdf/12367595.pdf"
+  },
+  {
+   "road": "Peace Avenue",
+   "dir": "west",
+   "lon_range": [
+    106.917,
+    106.96
+   ],
+   "measured_in_corridor": 2,
+   "window": [
+    "17:00",
+    "18:35"
+   ],
+   "kmh": 5.8,
+   "published_km": 3.2,
+   "date": "2020-09-17",
+   "day_type": "workday",
+   "source": "JICA Study Team, Basic study on strengthening Ulaanbaatar's road transport infrastructure, final report (Mongolian, 2022), Figures 3.45-3.46: section speeds within the GPS runs of 2020-09-17 (Thursday); https://openjicareport.jica.go.jp/pdf/12367595.pdf"
+  }
+ ],
+ "graphs": {
+  "data_ub_full": [
+   {
+    "edges": [
+     {
+      "src": "J12419",
+      "dst": "J12613",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.195,
+      "dist_centre_km": 3.18
+     },
+     {
+      "src": "J12221",
+      "dst": "J12419",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.231,
+      "dist_centre_km": 3.39
+     },
+     {
+      "src": "J12076",
+      "dst": "J12221",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.186,
+      "dist_centre_km": 3.6
+     },
+     {
+      "src": "J12020",
+      "dst": "J12076",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.083,
+      "dist_centre_km": 3.73
+     },
+     {
+      "src": "J11960",
+      "dst": "J12020",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.093,
+      "dist_centre_km": 3.82
+     },
+     {
+      "src": "J11811",
+      "dst": "J11960",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.171,
+      "dist_centre_km": 3.95
+     },
+     {
+      "src": "J11635",
+      "dst": "J11811",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.173,
+      "dist_centre_km": 4.12
+     },
+     {
+      "src": "J11248",
+      "dst": "J11635",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.429,
+      "dist_centre_km": 4.42
+     },
+     {
+      "src": "J11240",
+      "dst": "J11248",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.009,
+      "dist_centre_km": 4.63
+     },
+     {
+      "src": "J11211",
+      "dst": "J11240",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.024,
+      "dist_centre_km": 4.65
+     },
+     {
+      "src": "J11172",
+      "dst": "J11211",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.02,
+      "dist_centre_km": 4.67
+     }
+    ],
+    "mapped_km": 1.614,
+    "chains": 1,
+    "chain_starts": [
+     "J11172"
+    ],
+    "chain_ends": [
+     "J12613"
+    ],
+    "on_jica_routes": []
+   },
+   {
+    "edges": [
+     {
+      "src": "J12419",
+      "dst": "J12613",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.195,
+      "dist_centre_km": 3.18
+     },
+     {
+      "src": "J12221",
+      "dst": "J12419",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.231,
+      "dist_centre_km": 3.39
+     },
+     {
+      "src": "J12076",
+      "dst": "J12221",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.186,
+      "dist_centre_km": 3.6
+     },
+     {
+      "src": "J12020",
+      "dst": "J12076",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.083,
+      "dist_centre_km": 3.73
+     },
+     {
+      "src": "J11960",
+      "dst": "J12020",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.093,
+      "dist_centre_km": 3.82
+     },
+     {
+      "src": "J11811",
+      "dst": "J11960",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.171,
+      "dist_centre_km": 3.95
+     },
+     {
+      "src": "J11635",
+      "dst": "J11811",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.173,
+      "dist_centre_km": 4.12
+     },
+     {
+      "src": "J11248",
+      "dst": "J11635",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.429,
+      "dist_centre_km": 4.42
+     },
+     {
+      "src": "J11240",
+      "dst": "J11248",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.009,
+      "dist_centre_km": 4.63
+     },
+     {
+      "src": "J11211",
+      "dst": "J11240",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.024,
+      "dist_centre_km": 4.65
+     },
+     {
+      "src": "J11172",
+      "dst": "J11211",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.02,
+      "dist_centre_km": 4.67
+     }
+    ],
+    "mapped_km": 1.614,
+    "chains": 1,
+    "chain_starts": [
+     "J11172"
+    ],
+    "chain_ends": [
+     "J12613"
+    ],
+    "on_jica_routes": []
+   },
+   {
+    "edges": [
+     {
+      "src": "J12613",
+      "dst": "J12419",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.195,
+      "dist_centre_km": 3.18
+     },
+     {
+      "src": "J12419",
+      "dst": "J12221",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.231,
+      "dist_centre_km": 3.39
+     },
+     {
+      "src": "J12221",
+      "dst": "J12076",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.186,
+      "dist_centre_km": 3.6
+     },
+     {
+      "src": "J12076",
+      "dst": "J12020",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.083,
+      "dist_centre_km": 3.73
+     },
+     {
+      "src": "J12020",
+      "dst": "J11960",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.093,
+      "dist_centre_km": 3.82
+     },
+     {
+      "src": "J11960",
+      "dst": "J11811",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.171,
+      "dist_centre_km": 3.95
+     },
+     {
+      "src": "J11811",
+      "dst": "J11635",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.173,
+      "dist_centre_km": 4.12
+     },
+     {
+      "src": "J11635",
+      "dst": "J11248",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.429,
+      "dist_centre_km": 4.42
+     },
+     {
+      "src": "J11248",
+      "dst": "J11240",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.009,
+      "dist_centre_km": 4.63
+     },
+     {
+      "src": "J11240",
+      "dst": "J11211",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.024,
+      "dist_centre_km": 4.65
+     },
+     {
+      "src": "J11211",
+      "dst": "J11172",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.02,
+      "dist_centre_km": 4.67
+     }
+    ],
+    "mapped_km": 1.614,
+    "chains": 1,
+    "chain_starts": [
+     "J12613"
+    ],
+    "chain_ends": [
+     "J11172"
+    ],
+    "on_jica_routes": []
+   },
+   {
+    "edges": [
+     {
+      "src": "J19508",
+      "dst": "J19471",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.034,
+      "dist_centre_km": 1.89
+     },
+     {
+      "src": "J19471",
+      "dst": "J19461",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.012,
+      "dist_centre_km": 1.86
+     },
+     {
+      "src": "J19461",
+      "dst": "J19198",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.239,
+      "dist_centre_km": 1.74
+     },
+     {
+      "src": "J19198",
+      "dst": "J18762",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.301,
+      "dist_centre_km": 1.47
+     },
+     {
+      "src": "J18762",
+      "dst": "J18484",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.16,
+      "dist_centre_km": 1.24
+     },
+     {
+      "src": "J18484",
+      "dst": "J18064",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.244,
+      "dist_centre_km": 1.04
+     },
+     {
+      "src": "J18022",
+      "dst": "J17989",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.025,
+      "dist_centre_km": 0.87
+     },
+     {
+      "src": "J17989",
+      "dst": "J17829",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.134,
+      "dist_centre_km": 0.79
+     },
+     {
+      "src": "J17829",
+      "dst": "J17484",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.251,
+      "dist_centre_km": 0.6
+     },
+     {
+      "src": "J20276",
+      "dst": "J20169",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.141,
+      "dist_centre_km": 3.01
+     },
+     {
+      "src": "J20169",
+      "dst": "J20156",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.032,
+      "dist_centre_km": 2.92
+     },
+     {
+      "src": "J20156",
+      "dst": "J20149",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.008,
+      "dist_centre_km": 2.91
+     },
+     {
+      "src": "J20149",
+      "dst": "J20060",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.13,
+      "dist_centre_km": 2.84
+     },
+     {
+      "src": "J20060",
+      "dst": "J20001",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.101,
+      "dist_centre_km": 2.72
+     },
+     {
+      "src": "J20001",
+      "dst": "U16",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.052,
+      "dist_centre_km": 2.65
+     },
+     {
+      "src": "U16",
+      "dst": "B0107",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.058,
+      "dist_centre_km": 2.59
+     },
+     {
+      "src": "B0107",
+      "dst": "J19712",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.418,
+      "dist_centre_km": 2.36
+     },
+     {
+      "src": "J19712",
+      "dst": "J19685",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.036,
+      "dist_centre_km": 2.14
+     },
+     {
+      "src": "J19685",
+      "dst": "J19638",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.081,
+      "dist_centre_km": 2.08
+     },
+     {
+      "src": "J19638",
+      "dst": "J19621",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.023,
+      "dist_centre_km": 2.03
+     },
+     {
+      "src": "J19621",
+      "dst": "J19591",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.045,
+      "dist_centre_km": 2.0
+     },
+     {
+      "src": "J19591",
+      "dst": "J19529",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.062,
+      "dist_centre_km": 1.95
+     },
+     {
+      "src": "J19529",
+      "dst": "J19508",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.015,
+      "dist_centre_km": 1.91
+     },
+     {
+      "src": "J17023",
+      "dst": "J16981",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.029,
+      "dist_centre_km": 0.22
+     },
+     {
+      "src": "J16981",
+      "dst": "J16932",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.034,
+      "dist_centre_km": 0.21
+     },
+     {
+      "src": "J17484",
+      "dst": "J17087",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.296,
+      "dist_centre_km": 0.36
+     },
+     {
+      "src": "J17087",
+      "dst": "J17053",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.023,
+      "dist_centre_km": 0.25
+     },
+     {
+      "src": "J17053",
+      "dst": "J17023",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.022,
+      "dist_centre_km": 0.23
+     },
+     {
+      "src": "J16932",
+      "dst": "J16873",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.034,
+      "dist_centre_km": 0.2
+     },
+     {
+      "src": "J16873",
+      "dst": "J16802",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.049,
+      "dist_centre_km": 0.2
+     },
+     {
+      "src": "J16802",
+      "dst": "J16688",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.069,
+      "dist_centre_km": 0.21
+     }
+    ],
+    "mapped_km": 3.158,
+    "chains": 2,
+    "chain_starts": [
+     "J18022",
+     "J20276"
+    ],
+    "chain_ends": [
+     "J16688",
+     "J18064"
+    ],
+    "on_jica_routes": [
+     "c3 home",
+     "c3 out"
+    ]
+   },
+   {
+    "edges": [
+     {
+      "src": "J19508",
+      "dst": "J19471",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.034,
+      "dist_centre_km": 1.89
+     },
+     {
+      "src": "J19471",
+      "dst": "J19461",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.012,
+      "dist_centre_km": 1.86
+     },
+     {
+      "src": "J19461",
+      "dst": "J19198",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.239,
+      "dist_centre_km": 1.74
+     },
+     {
+      "src": "J19198",
+      "dst": "J18762",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.301,
+      "dist_centre_km": 1.47
+     },
+     {
+      "src": "J18762",
+      "dst": "J18484",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.16,
+      "dist_centre_km": 1.24
+     },
+     {
+      "src": "J18484",
+      "dst": "J18064",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.244,
+      "dist_centre_km": 1.04
+     },
+     {
+      "src": "J18022",
+      "dst": "J17989",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.025,
+      "dist_centre_km": 0.87
+     },
+     {
+      "src": "J17989",
+      "dst": "J17829",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.134,
+      "dist_centre_km": 0.79
+     },
+     {
+      "src": "J17829",
+      "dst": "J17484",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.251,
+      "dist_centre_km": 0.6
+     },
+     {
+      "src": "J20276",
+      "dst": "J20169",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.141,
+      "dist_centre_km": 3.01
+     },
+     {
+      "src": "J20169",
+      "dst": "J20156",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.032,
+      "dist_centre_km": 2.92
+     },
+     {
+      "src": "J20156",
+      "dst": "J20149",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.008,
+      "dist_centre_km": 2.91
+     },
+     {
+      "src": "J20149",
+      "dst": "J20060",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.13,
+      "dist_centre_km": 2.84
+     },
+     {
+      "src": "J20060",
+      "dst": "J20001",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.101,
+      "dist_centre_km": 2.72
+     },
+     {
+      "src": "J20001",
+      "dst": "U16",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.052,
+      "dist_centre_km": 2.65
+     },
+     {
+      "src": "U16",
+      "dst": "B0107",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.058,
+      "dist_centre_km": 2.59
+     },
+     {
+      "src": "B0107",
+      "dst": "J19712",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.418,
+      "dist_centre_km": 2.36
+     },
+     {
+      "src": "J19712",
+      "dst": "J19685",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.036,
+      "dist_centre_km": 2.14
+     },
+     {
+      "src": "J19685",
+      "dst": "J19638",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.081,
+      "dist_centre_km": 2.08
+     },
+     {
+      "src": "J19638",
+      "dst": "J19621",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.023,
+      "dist_centre_km": 2.03
+     },
+     {
+      "src": "J19621",
+      "dst": "J19591",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.045,
+      "dist_centre_km": 2.0
+     },
+     {
+      "src": "J19591",
+      "dst": "J19529",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.062,
+      "dist_centre_km": 1.95
+     },
+     {
+      "src": "J19529",
+      "dst": "J19508",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.015,
+      "dist_centre_km": 1.91
+     },
+     {
+      "src": "J17023",
+      "dst": "J16981",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.029,
+      "dist_centre_km": 0.22
+     },
+     {
+      "src": "J16981",
+      "dst": "J16932",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.034,
+      "dist_centre_km": 0.21
+     },
+     {
+      "src": "J17484",
+      "dst": "J17087",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.296,
+      "dist_centre_km": 0.36
+     },
+     {
+      "src": "J17087",
+      "dst": "J17053",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.023,
+      "dist_centre_km": 0.25
+     },
+     {
+      "src": "J17053",
+      "dst": "J17023",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.022,
+      "dist_centre_km": 0.23
+     },
+     {
+      "src": "J16932",
+      "dst": "J16873",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.034,
+      "dist_centre_km": 0.2
+     },
+     {
+      "src": "J16873",
+      "dst": "J16802",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.049,
+      "dist_centre_km": 0.2
+     },
+     {
+      "src": "J16802",
+      "dst": "J16688",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.069,
+      "dist_centre_km": 0.21
+     }
+    ],
+    "mapped_km": 3.158,
+    "chains": 2,
+    "chain_starts": [
+     "J18022",
+     "J20276"
+    ],
+    "chain_ends": [
+     "J16688",
+     "J18064"
+    ],
+    "on_jica_routes": [
+     "c3 home",
+     "c3 out"
+    ]
+   }
+  ],
+  "data_osm": [
+   {
+    "edges": [
+     {
+      "src": "N0487",
+      "dst": "N0637",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 1.566,
+      "dist_centre_km": 3.86
+     },
+     {
+      "src": "N0479",
+      "dst": "N0487",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.024,
+      "dist_centre_km": 4.65
+     },
+     {
+      "src": "N0456",
+      "dst": "N0479",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.02,
+      "dist_centre_km": 4.67
+     }
+    ],
+    "mapped_km": 1.61,
+    "chains": 1,
+    "chain_starts": [
+     "N0456"
+    ],
+    "chain_ends": [
+     "N0637"
+    ],
+    "on_jica_routes": []
+   },
+   {
+    "edges": [
+     {
+      "src": "N0487",
+      "dst": "N0637",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 1.566,
+      "dist_centre_km": 3.86
+     },
+     {
+      "src": "N0479",
+      "dst": "N0487",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.024,
+      "dist_centre_km": 4.65
+     },
+     {
+      "src": "N0456",
+      "dst": "N0479",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.02,
+      "dist_centre_km": 4.67
+     }
+    ],
+    "mapped_km": 1.61,
+    "chains": 1,
+    "chain_starts": [
+     "N0456"
+    ],
+    "chain_ends": [
+     "N0637"
+    ],
+    "on_jica_routes": []
+   },
+   {
+    "edges": [
+     {
+      "src": "N0637",
+      "dst": "N0487",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 1.566,
+      "dist_centre_km": 3.86
+     },
+     {
+      "src": "N0487",
+      "dst": "N0479",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.024,
+      "dist_centre_km": 4.65
+     },
+     {
+      "src": "N0479",
+      "dst": "N0456",
+      "road": "Dilav Khutagt Jamsranjav street",
+      "highway": "secondary",
+      "km": 0.02,
+      "dist_centre_km": 4.67
+     }
+    ],
+    "mapped_km": 1.61,
+    "chains": 1,
+    "chain_starts": [
+     "N0637"
+    ],
+    "chain_ends": [
+     "N0456"
+    ],
+    "on_jica_routes": []
+   },
+   {
+    "edges": [
+     {
+      "src": "N1574",
+      "dst": "N1569",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.034,
+      "dist_centre_km": 1.89
+     },
+     {
+      "src": "N1569",
+      "dst": "N1491",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.551,
+      "dist_centre_km": 1.59
+     },
+     {
+      "src": "N1491",
+      "dst": "N1427",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.404,
+      "dist_centre_km": 1.12
+     },
+     {
+      "src": "N1418",
+      "dst": "N1415",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.025,
+      "dist_centre_km": 0.87
+     },
+     {
+      "src": "N1415",
+      "dst": "N1323",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.384,
+      "dist_centre_km": 0.67
+     },
+     {
+      "src": "N1651",
+      "dst": "N1645",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.141,
+      "dist_centre_km": 3.01
+     },
+     {
+      "src": "N1645",
+      "dst": "N1642",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.032,
+      "dist_centre_km": 2.92
+     },
+     {
+      "src": "N1642",
+      "dst": "N1637",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.238,
+      "dist_centre_km": 2.79
+     },
+     {
+      "src": "N1637",
+      "dst": "N1633",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.052,
+      "dist_centre_km": 2.65
+     },
+     {
+      "src": "N1633",
+      "dst": "N1631",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.058,
+      "dist_centre_km": 2.59
+     },
+     {
+      "src": "N1631",
+      "dst": "N1618",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.418,
+      "dist_centre_km": 2.36
+     },
+     {
+      "src": "N1618",
+      "dst": "N1615",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.036,
+      "dist_centre_km": 2.14
+     },
+     {
+      "src": "N1615",
+      "dst": "N1603",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.148,
+      "dist_centre_km": 2.05
+     },
+     {
+      "src": "N1603",
+      "dst": "N1582",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.062,
+      "dist_centre_km": 1.95
+     },
+     {
+      "src": "N1582",
+      "dst": "N1574",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.015,
+      "dist_centre_km": 1.91
+     },
+     {
+      "src": "N1270",
+      "dst": "N1264",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.029,
+      "dist_centre_km": 0.22
+     },
+     {
+      "src": "N1264",
+      "dst": "N1255",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.034,
+      "dist_centre_km": 0.21
+     },
+     {
+      "src": "N1323",
+      "dst": "N1278",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.296,
+      "dist_centre_km": 0.36
+     },
+     {
+      "src": "N1278",
+      "dst": "N1273",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.023,
+      "dist_centre_km": 0.25
+     },
+     {
+      "src": "N1273",
+      "dst": "N1270",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.022,
+      "dist_centre_km": 0.23
+     },
+     {
+      "src": "N1255",
+      "dst": "N1239",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.034,
+      "dist_centre_km": 0.2
+     },
+     {
+      "src": "N1239",
+      "dst": "N1231",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.049,
+      "dist_centre_km": 0.2
+     },
+     {
+      "src": "N1231",
+      "dst": "N1208",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.069,
+      "dist_centre_km": 0.21
+     }
+    ],
+    "mapped_km": 3.154,
+    "chains": 2,
+    "chain_starts": [
+     "N1418",
+     "N1651"
+    ],
+    "chain_ends": [
+     "N1208",
+     "N1427"
+    ],
+    "on_jica_routes": [
+     "c3 home",
+     "c3 out"
+    ]
+   },
+   {
+    "edges": [
+     {
+      "src": "N1574",
+      "dst": "N1569",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.034,
+      "dist_centre_km": 1.89
+     },
+     {
+      "src": "N1569",
+      "dst": "N1491",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.551,
+      "dist_centre_km": 1.59
+     },
+     {
+      "src": "N1491",
+      "dst": "N1427",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.404,
+      "dist_centre_km": 1.12
+     },
+     {
+      "src": "N1418",
+      "dst": "N1415",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.025,
+      "dist_centre_km": 0.87
+     },
+     {
+      "src": "N1415",
+      "dst": "N1323",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.384,
+      "dist_centre_km": 0.67
+     },
+     {
+      "src": "N1651",
+      "dst": "N1645",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.141,
+      "dist_centre_km": 3.01
+     },
+     {
+      "src": "N1645",
+      "dst": "N1642",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.032,
+      "dist_centre_km": 2.92
+     },
+     {
+      "src": "N1642",
+      "dst": "N1637",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.238,
+      "dist_centre_km": 2.79
+     },
+     {
+      "src": "N1637",
+      "dst": "N1633",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.052,
+      "dist_centre_km": 2.65
+     },
+     {
+      "src": "N1633",
+      "dst": "N1631",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.058,
+      "dist_centre_km": 2.59
+     },
+     {
+      "src": "N1631",
+      "dst": "N1618",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.418,
+      "dist_centre_km": 2.36
+     },
+     {
+      "src": "N1618",
+      "dst": "N1615",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.036,
+      "dist_centre_km": 2.14
+     },
+     {
+      "src": "N1615",
+      "dst": "N1603",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.148,
+      "dist_centre_km": 2.05
+     },
+     {
+      "src": "N1603",
+      "dst": "N1582",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.062,
+      "dist_centre_km": 1.95
+     },
+     {
+      "src": "N1582",
+      "dst": "N1574",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.015,
+      "dist_centre_km": 1.91
+     },
+     {
+      "src": "N1270",
+      "dst": "N1264",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.029,
+      "dist_centre_km": 0.22
+     },
+     {
+      "src": "N1264",
+      "dst": "N1255",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.034,
+      "dist_centre_km": 0.21
+     },
+     {
+      "src": "N1323",
+      "dst": "N1278",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.296,
+      "dist_centre_km": 0.36
+     },
+     {
+      "src": "N1278",
+      "dst": "N1273",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.023,
+      "dist_centre_km": 0.25
+     },
+     {
+      "src": "N1273",
+      "dst": "N1270",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.022,
+      "dist_centre_km": 0.23
+     },
+     {
+      "src": "N1255",
+      "dst": "N1239",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.034,
+      "dist_centre_km": 0.2
+     },
+     {
+      "src": "N1239",
+      "dst": "N1231",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.049,
+      "dist_centre_km": 0.2
+     },
+     {
+      "src": "N1231",
+      "dst": "N1208",
+      "road": "Peace Avenue",
+      "highway": "trunk",
+      "km": 0.069,
+      "dist_centre_km": 0.21
+     }
+    ],
+    "mapped_km": 3.154,
+    "chains": 2,
+    "chain_starts": [
+     "N1418",
+     "N1651"
+    ],
+    "chain_ends": [
+     "N1208",
+     "N1427"
+    ],
+    "on_jica_routes": [
+     "c3 home",
+     "c3 out"
+    ]
+   }
+  ]
+ }
+}

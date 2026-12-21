@@ -1,0 +1,85 @@
+{
+ "note": "SYNTHETIC world (rl_router.World on data_osm, v2 calibration).",
+ "fifo_workday": {
+  "max_drop_min": 0.8394442138853861,
+  "share_edge_slots_with_drop": 0.11188811188811189
+ },
+ "fifo_weekend_holiday": {
+  "max_drop_min": 0.8394442138853861,
+  "share_edge_slots_with_drop": 0.1384090610924039
+ },
+ "dp_vs_dijkstra": [
+  {
+   "dest": "N1263",
+   "day": "workday",
+   "dp_iters": 126,
+   "dp_seconds": 34.8,
+   "n": 200,
+   "V_dp_minus_dijkstra_mean_pct": -0.005449474215303588,
+   "V_dp_minus_dijkstra_maxabs_pct": 0.7365800218075049,
+   "dp_route_minus_dijkstra_mean_pct": 0.0,
+   "dp_route_minus_dijkstra_min_pct": 0.0,
+   "dp_route_minus_dijkstra_max_pct": 0.0
+  },
+  {
+   "dest": "N1263",
+   "day": "weekend_holiday",
+   "dp_iters": 126,
+   "dp_seconds": 35.2,
+   "n": 200,
+   "V_dp_minus_dijkstra_mean_pct": -0.008330122828279395,
+   "V_dp_minus_dijkstra_maxabs_pct": 1.1963786715290115,
+   "dp_route_minus_dijkstra_mean_pct": 0.0,
+   "dp_route_minus_dijkstra_min_pct": 0.0,
+   "dp_route_minus_dijkstra_max_pct": 0.0
+  },
+  {
+   "dest": "N0933",
+   "day": "workday",
+   "dp_iters": 127,
+   "dp_seconds": 99.9,
+   "n": 200,
+   "V_dp_minus_dijkstra_mean_pct": 0.005845404266560404,
+   "V_dp_minus_dijkstra_maxabs_pct": 0.545367723763825,
+   "dp_route_minus_dijkstra_mean_pct": 0.0,
+   "dp_route_minus_dijkstra_min_pct": 0.0,
+   "dp_route_minus_dijkstra_max_pct": 0.0
+  },
+  {
+   "dest": "N0933",
+   "day": "weekend_holiday",
+   "dp_iters": 127,
+   "dp_seconds": 94.0,
+   "n": 200,
+   "V_dp_minus_dijkstra_mean_pct": 0.01408273681569045,
+   "V_dp_minus_dijkstra_maxabs_pct": 1.7179251459138722,
+   "dp_route_minus_dijkstra_mean_pct": 1.12123877366698e-05,
+   "dp_route_minus_dijkstra_min_pct": 0.0,
+   "dp_route_minus_dijkstra_max_pct": 0.00224247754733396
+  },
+  {
+   "dest": "N1288",
+   "day": "workday",
+   "dp_iters": 128,
+   "dp_seconds": 101.6,
+   "n": 200,
+   "V_dp_minus_dijkstra_mean_pct": -0.002274373852563114,
+   "V_dp_minus_dijkstra_maxabs_pct": 0.7268576013593087,
+   "dp_route_minus_dijkstra_mean_pct": 0.0,
+   "dp_route_minus_dijkstra_min_pct": 0.0,
+   "dp_route_minus_dijkstra_max_pct": 0.0
+  },
+  {
+   "dest": "N1288",
+   "day": "weekend_holiday",
+   "dp_iters": 128,
+   "dp_seconds": 97.2,
+   "n": 200,
+   "V_dp_minus_dijkstra_mean_pct": 0.010238697881715548,
+   "V_dp_minus_dijkstra_maxabs_pct": 1.1946390600788754,
+   "dp_route_minus_dijkstra_mean_pct": 0.0011434124959807553,
+   "dp_route_minus_dijkstra_min_pct": 0.0,
+   "dp_route_minus_dijkstra_max_pct": 0.22868249919615105
+  }
+ ]
+}

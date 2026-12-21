@@ -3,3 +3,6 @@ __pycache__/
 .pytest_cache/
 # scratch output of experiments / builds
 *.tmp
+# trained RL agents (239 MB, reproducible: python3 rl_experiments.py train / risk / sigma)
+results/rl13_agents/
+results/rl13_conv_*.npz

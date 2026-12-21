@@ -1,0 +1,6 @@
+street,direction,corridor,run,km_on_route,mean_dist_centre_km,measured_kmh,td_kmh,section_km,window_avg_kmh,window_bias_pct_time,bias_pct_time,model_congestion
+Dilav Khutagt Jamsranjav street,east,1,out 07:00-08:34,0.0,4.0126791105342,8.8,nan,1.614,17.126925080270382,-48.61891461102208,,
+Dilav Khutagt Jamsranjav street,east,1,out 17:00-18:07,0.0,4.0126791105342,7.6,nan,1.614,11.924156448207802,-36.263835240586104,,
+Dilav Khutagt Jamsranjav street,west,1,home 18:07-19:20,0.0,4.0126791105342,8.7,nan,1.614,12.71884480300692,-31.59756145508441,,
+Peace Avenue,west,2,out 07:00-08:07,0.0,1.5317719576386604,6.2,nan,3.157999999999999,16.384196502244855,-62.15865697685866,,
+Peace Avenue,west,2,out 17:00-18:35,0.0,1.5317719576386604,5.8,nan,3.157999999999999,14.120591244564363,-58.9252326652209,,

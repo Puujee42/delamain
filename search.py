@@ -8,10 +8,18 @@ cost="time" uses edge minutes with the admissible heuristic g.heuristic_time_min
 cost="dist" uses km with the straight-line distance. Both return (None, inf, n)
 if the goal cannot be reached.
 
+    td_dijkstra(g, start, goal, depart_min, table)  -> (path, edges, minutes, labels expanded)
+
+Time-dependent Dijkstra (ANALYSIS.md 13.13): every street is timed at the clock minute the car
+reaches it, from a table of expected minutes per street on a 10-minute grid (linear interpolation
+between grid points, wrapping at midnight). No U-turn unless the street is a dead end, no waiting.
+fifo_violations(table) checks whether that table is FIFO, which is what makes it exact.
+
     python3 search.py      # tests (PASS/FAIL, exit code)
 """
 import heapq
 import itertools
+import math
 
 from graph import Graph
 
@@ -88,6 +96,119 @@ def astar(g, start, goal, cost="time"):
                 parent[v] = u
                 heapq.heappush(pq, (nc + h(v), next(tie), nc, v))
     return None, float("inf"), expanded
+
+
+# ------------------------------ time-dependent Dijkstra ------------------------------
+# A time table is a list of n rows (n * grid_min = 1440); row k holds the expected minutes of every
+# edge of g.edges (same order). interp="linear": row k is the value at clock minute offset_min + k * grid_min
+# (offset 5 = the 10-minute slot centres, where ub_published / rl_router.World evaluate the calibration),
+# linear in between, and the last row joins the first across midnight. interp="step": row k holds for the
+# whole slot [k * grid_min, (k + 1) * grid_min), the convention of the simulated world of section 13.
+def td_lookup(table, minute, interp="linear", grid_min=10, offset_min=5.0):
+    """(row_a, row_b, w): edge e takes (1 - w) * row_a[e] + w * row_b[e] minutes when entered at `minute`."""
+    n = len(table)
+    if n * grid_min != 1440:
+        raise ValueError(f"table has {n} rows; need 1440 / grid_min = {1440 // grid_min}")
+    if interp == "step":
+        k = (int(math.floor(minute)) % 1440) // grid_min
+        return table[k], table[k], 0.0
+    if interp != "linear":
+        raise ValueError("interp must be 'linear' or 'step'")
+    x = ((minute - offset_min) % 1440) / grid_min
+    k = int(x)
+    return table[k % n], table[(k + 1) % n], x - k
+
+
+def td_edge_minutes(table, e, minute, interp="linear", grid_min=10, offset_min=5.0):
+    """Expected minutes of edge index e entered at clock `minute`."""
+    a, b, w = td_lookup(table, minute, interp, grid_min, offset_min)
+    return a[e] if w == 0.0 else (1 - w) * a[e] + w * b[e]
+
+
+def td_drive(edges, depart_min, table, interp="linear", grid_min=10, offset_min=5.0):
+    """Minutes of a fixed edge sequence, each street timed at the minute the car reaches it."""
+    m = float(depart_min)
+    for e in edges:
+        m += td_edge_minutes(table, e, m, interp, grid_min, offset_min)
+    return m - depart_min
+
+
+def _td_index(g):
+    """Edge index lists (cached on g; rebuilt if the edge list changes)."""
+    c = getattr(g, "_td_cache", None)
+    if c is None or c[0] is not g.edges or c[1] != len(g.edges):
+        src = [e["src"] for e in g.edges]
+        dst = [e["dst"] for e in g.edges]
+        out = {}
+        for i, s in enumerate(src):
+            out.setdefault(s, []).append(i)
+        c = (g.edges, len(g.edges), src, dst, out)
+        g._td_cache = c
+    return c[2], c[3], c[4]
+
+
+def td_dijkstra(g, start, goal, depart_min, table, interp="linear", grid_min=10, offset_min=5.0, no_uturn=True):
+    """Time-dependent Dijkstra (earliest arrival) leaving `start` at clock minute `depart_min`.
+
+    Each street costs its expected minutes at the clock minute the car ENTERS it (td_lookup). Labels
+    are (street just driven, arrival minute), so the turn rule is the one of rl_router.TDTable (the
+    exact reference of section 13): no U-turn back to the node the car came from unless it is the only
+    street out (dead end). No waiting. Exact when the table is FIFO (fifo_violations); on a non-FIFO
+    table it is still a valid route, but entering a street later could have been faster.
+    Returns (node path, edge indices, minutes, labels expanded); (None, None, inf, n) if unreachable."""
+    if start == goal:
+        return [start], [], 0.0, 0
+    src, dst, out = _td_index(g)
+    t0 = float(depart_min)
+    tie = itertools.count()
+    pq = [(t0, next(tie), -1)]                 # -1: at the start, no previous street
+    best, par, done, expanded = {}, {}, set(), 0
+    while pq:
+        t, _, s = heapq.heappop(pq)
+        if s in done:
+            continue
+        done.add(s)
+        expanded += 1
+        node = start if s < 0 else dst[s]
+        if node == goal:
+            edges = []
+            while s >= 0:
+                edges.append(s)
+                s = par[s]
+            edges.reverse()
+            return [start] + [dst[e] for e in edges], edges, t - t0, expanded
+        outs = out.get(node, [])
+        if no_uturn and s >= 0:
+            outs = [e for e in outs if dst[e] != src[s]] or outs
+        a, b, w = td_lookup(table, t, interp, grid_min, offset_min)
+        for e in outs:
+            nt = t + (a[e] if w == 0.0 else (1 - w) * a[e] + w * b[e])
+            if nt < best.get(e, math.inf):
+                best[e], par[e] = nt, s
+                heapq.heappush(pq, (nt, next(tie), e))
+    return None, None, math.inf, expanded
+
+
+def fifo_violations(table, interp="linear", grid_min=10):
+    """FIFO check: does entering a street later ever mean leaving it earlier?
+    linear: arrival t + tau(t) falls on a grid interval iff tau drops by more than grid_min minutes over it;
+    step: at every slot boundary where tau drops, a car entering just before leaves later than one entering
+    at the boundary, by the drop. Returns {pairs checked, violating (edge, interval) pairs, edges with any,
+    worst violation in minutes, steepest fall of a street's time over one grid interval}."""
+    n, E = len(table), len(table[0])
+    bad, worst, steepest, edges_bad = 0, 0.0, 0.0, set()
+    for k in range(n):
+        a, b = table[k], table[(k + 1) % n]
+        for e in range(E):
+            fall = a[e] - b[e]
+            steepest = max(steepest, fall)
+            drop = fall - (grid_min if interp == "linear" else 0.0)
+            if drop > 1e-12:
+                bad += 1
+                edges_bad.add(e)
+                worst = max(worst, drop)
+    return {"interp": interp, "pairs": n * E, "violations": bad, "edges": E, "edges_violating": len(edges_bad),
+            "worst_min": worst, "steepest_fall_per_grid_min": steepest}
 
 
 # ------------------------------ tests ------------------------------

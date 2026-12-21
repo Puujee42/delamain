@@ -1,0 +1,132 @@
+relation,kind,when,status,reason,via_node,forbidden_sequences
+4411814,no_u_turn,,ok,,N1711,N1705>N1711-N1711>N1704
+5315173,only_straight_on,,ok,,N1089,N1114>N1089-N1089>N1105
+5315180,only_straight_on,,ok,,N1133,N1105>N1133-N1133>N1114
+5315183,no_u_turn,,ok,,N1061,N1034>N1061-N1061>N1040
+5318059,no_right_turn,,ok,,N0894,N0900>N0894-N0894>N0897
+5318060,no_right_turn,,ok,,N0891,N0886>N0891-N0891>N0887
+5318061,no_right_turn,,ok,,N0891,N0887>N0891-N0891>N0895
+5318064,only_straight_on,,ok,only_* with no other exit: nothing to forbid,N0897,
+5318066,only_straight_on,,ok,,N0887,N0891>N0887-N0887>N0895;N0891>N0887-N0887>N0891
+5318067,only_straight_on,,ok,,N0935,N0926>N0935-N0935>N0932
+5318068,only_straight_on,,ok,,N0885,N0890>N0885-N0885>N0886
+5318069,no_u_turn,,ok,,N0894,N0886>N0891-N0891>N0894-N0894>N0890
+5318070,no_u_turn,,ok,,N0927,N0932>N0927-N0927>N0942
+5556281,no_u_turn,,fail,via node is not a graph node,,
+5556282,no_u_turn,,fail,via node is not a graph node,,
+5556283,no_u_turn,,fail,via node is not a graph node,,
+6390055,only_straight_on,,ok,,N1105,N1114>N1105-N1105>N1133;N1114>N1105-N1105>N1114
+6390056,only_straight_on,,ok,,N1114,N1105>N1114-N1114>N1089;N1105>N1114-N1114>N1105
+6390057,only_right_turn,,ok,,N1114,N1133>N1114-N1114>N1089;N1133>N1114-N1114>N1105
+6390058,only_right_turn,,ok,,N1105,N1089>N1105-N1105>N1133;N1089>N1105-N1105>N1114
+6415807,no_u_turn,,ok,,N0049,N0058>N0049-N0049>N0062
+9874126,no_left_turn,,ok,,N1163,N1186>N1163-N1163>N1183
+9874127,no_u_turn,,ok,,N1163,N1186>N1163-N1163>N1186
+9874161,no_u_turn,,ok,,N1183,N1163>N1183-N1183>N1163
+10607141,only_right_turn,,fail,via node is not a graph node,,
+10607142,only_right_turn,,fail,missing from/to/via member,,
+10607143,only_straight_on,,fail,via node is not a graph node,,
+10607144,only_straight_on,,fail,via node is not a graph node,,
+11594067,no_right_turn,,ok,,N1408,N1399>N1408-N1408>N1412
+11594069,no_right_turn,,ok,,N1375,N1369>N1375-N1375>N1378
+11594070,no_right_turn,,ok,,N1375,N1381>N1375-N1375>N1367
+11594071,no_left_turn,,ok,,N1393,N1388>N1393-N1393>N1383
+11594072,no_u_turn,,ok,,N1393,N1433>N1393-N1393>N1433
+13531865,no_left_turn,,ok,,N1047,N1092>N1047-N1047>N1112
+13532354,no_u_turn,,ok,,N1041,N1029>N1041-N1041>N1034
+13532355,no_left_turn,,fail,from way not in the graph (highway=service),,
+13532378,no_straight_on,,fail,from way not in the graph (highway=residential),,
+13532379,no_right_turn,,ok,,N1492,N1512>N1492-N1492>N1488
+13532380,no_right_turn,,ok,,N1380,N1398>N1380-N1380>N1386
+13532381,no_right_turn,,ok,,N1376,N1365>N1376-N1376>N1374
+13549240,no_left_turn,,fail,from way not in the graph (highway=residential),,
+13549241,no_left_turn,,fail,from way not in the graph (highway=service),,
+13549242,no_left_turn,,fail,from way not in the graph (highway=service),,
+13549243,no_left_turn,,fail,from way not in the graph (highway=service),,
+13549244,no_straight_on,,fail,from way not in the graph (highway=service),,
+13549245,no_left_turn,,fail,from way not in the graph (highway=service),,
+13549246,no_straight_on,,fail,from way not in the graph (highway=service),,
+13549247,no_left_turn,,fail,to way not in the graph (highway=service),,
+13549248,no_u_turn,,ok,,N0724,N0740>N0724-N0724>N0740
+13549249,no_u_turn,,ok,,N0720,N0724>N0720-N0720>N0724
+13549250,no_u_turn,,ok,,N0713,N0720>N0713-N0713>N0720
+13549251,no_u_turn,,ok,,N0709,N0710>N0709-N0709>N0710
+13549252,no_u_turn,,ok,,N0707,N0709>N0707-N0707>N0709
+13549253,no_left_turn,,fail,to way not in the graph (highway=service),,
+13549254,no_u_turn,,ok,,N0706,N0707>N0706-N0706>N0707
+13549255,no_left_turn,,fail,to way not in the graph (highway=service),,
+13549256,no_u_turn,,ok,,N0707,N0706>N0707-N0707>N0706
+13549257,no_u_turn,,ok,,N0706,N0703>N0706-N0706>N0703
+13549258,no_u_turn,,ok,,N0703,N0706>N0703-N0703>N0706
+13549259,no_left_turn,,fail,from way not in the graph (highway=service),,
+13549260,no_u_turn,,fail,from way not in the graph (highway=service),,
+13549261,no_u_turn,,ok,,N0703,N0702>N0703-N0703>N0702
+13549262,no_left_turn,,fail,to way not in the graph (highway=service),,
+13549263,no_u_turn,,ok,,N0702,N0703>N0702-N0702>N0703
+13549264,no_left_turn,,fail,to way not in the graph (highway=service),,
+13549265,no_u_turn,,ok,,N0702,N0695>N0702-N0702>N0695
+13549266,no_u_turn,,fail,from way not in the graph (highway=service),,
+13549782,no_left_turn,,fail,via node is not a graph node,,
+13549876,no_left_turn,,fail,from way not in the graph (highway=residential),,
+14107476,no_left_turn,,ok,,N1273,N1278>N1273-N1273>N1275
+14107498,no_left_turn,,ok,,N1199,N1178>N1199-N1199>N1200
+14108017,no_left_turn,,ok,,N1302,N1280>N1302-N1302>N1321
+14108018,no_u_turn,,ok,,N1302,N1280>N1302-N1302>N1280
+14108019,no_left_turn,,ok,,N1280,N1282>N1280-N1280>N1302
+14108020,no_left_turn,,ok,,N1280,N1302>N1280-N1280>N1197
+14108021,no_u_turn,,ok,,N1280,N1302>N1280-N1280>N1302
+14108022,no_u_turn,,ok,,N1280,N1279>N1280-N1280>N1279
+14108023,no_left_turn,,ok,,N1280,N1279>N1280-N1280>N1282
+14108024,no_left_turn,,ok,,N1280,N1197>N1280-N1280>N1279
+14108025,no_u_turn,,ok,,N1280,N1197>N1280-N1280>N1197
+14108026,no_straight_on,,ok,,N1280,N1197>N1280-N1280>N1282
+14108027,no_straight_on,,ok,,N1280,N1282>N1280-N1280>N1197
+14108030,no_left_turn,,ok,,N1186,N1197>N1186-N1186>N1163
+14108031,no_left_turn,,ok,,N1190,N1171>N1190-N1190>N1193
+14108032,no_left_turn,,ok,,N1186,N1187>N1186-N1186>N1197
+14108033,no_u_turn,,ok,,N1186,N1187>N1186-N1186>N1187
+14108061,no_left_turn,,ok,,N0873,N0861>N0873-N0873>N0872
+14108159,no_u_turn,,ok,,N1163,N1183>N1163-N1163>N1183
+14108160,no_u_turn,,ok,,N1163,N1159>N1163-N1163>N1159
+14108161,no_u_turn,,ok,,N1159,N1163>N1159-N1159>N1163
+14108162,no_left_turn,,fail,from way not in the graph (highway=residential),,
+14108163,no_left_turn,,fail,to way not in the graph (highway=residential),,
+14108164,no_u_turn,,ok,,N1159,N1136>N1159-N1159>N1136
+14108167,no_left_turn,,fail,to way not in the graph (highway=residential),,
+14108168,no_u_turn,,ok,,N1136,N1114>N1136-N1136>N1114
+14108169,no_left_turn,,fail,from way not in the graph (highway=residential),,
+14108170,no_u_turn,,ok,,N1105,N1081>N1105-N1105>N1081
+14108171,no_u_turn,,ok,,N1114,N1136>N1114-N1114>N1136
+14427931,no_left_turn,,ok,,N1316,N1346>N1316-N1316>N1313
+14454978,no_left_turn,,ok,,N0757,N0764>N0757-N0757>N0759
+14454979,no_left_turn,,ok,,N1275,N1259>N1275-N1275>N1273
+14552660,no_left_turn,,fail,from way not in the graph (highway=service),,
+14552661,no_u_turn,,fail,from way not in the graph (highway=service),,
+14893959,no_right_turn,,fail,from way only runs out of the via in the graph (oneway against the restriction: OSM inconsistency),,
+14893960,no_u_turn,,fail,from way only runs out of the via in the graph (oneway against the restriction: OSM inconsistency),,
+14893961,no_left_turn,,fail,from way only runs out of the via in the graph (oneway against the restriction: OSM inconsistency),,
+14893962,no_left_turn,,ok,,N1313,N1302>N1313-N1313>N1316
+14893963,no_u_turn,,ok,,N1313,N1302>N1313-N1313>N1302
+16671950,no_u_turn,,ok,,N1013,N1311>N1013-N1013>N1311
+16671952,no_u_turn,,fail,missing from/to/via member,,
+17790026,only_straight_on,"days [0, 1, 2, 3, 4, 5, 6] 480-1200",ok,,N0870,N0871>N0870-N0870>N0921;N0871>N0870-N0870>N0871
+17790031,no_left_turn,,ok,,N1309,N1265>N1309-N1309>N1288
+17790218,no_left_turn,,fail,from way not in the graph (highway=living_street),,
+17790219,no_left_turn,,fail,from way not in the graph (highway=living_street),,
+17790220,no_left_turn,,fail,from way not in the graph (highway=service),,
+17790221,no_right_turn,,fail,to way not in the graph (highway=service),,
+17790222,no_u_turn,,ok,,N1043,N1042>N1043-N1043>N1042
+17790223,no_left_turn,,fail,from way not in the graph (highway=residential),,
+18186884,no_right_turn,,ok,,N1199,N1193>N1199-N1199>N1209
+18206518,only_right_turn,,fail,via node is not a graph node,,
+19366609,no_u_turn,,ok,,N1670,N1671>N1670-N1670>N1671
+19366610,no_u_turn,,ok,,N1671,N1670>N1671-N1671>N1670
+19786586,only_straight_on,,ok,,N0674,N0675>N0674-N0674>N0676
+19786587,only_straight_on,,ok,,N0674,N0618>N0674-N0674>N0618
+19786588,only_straight_on,,ok,,N0676,N0674>N0676-N0676>N0675
+19786589,only_straight_on,,ok,,N0676,N0695>N0676-N0676>N0695
+19788069,only_right_turn,,fail,from way not in the graph (highway=unclassified),,
+19792135,only_straight_on,,ok,,N1462,N1431>N1462-N1462>N1430
+19792136,only_straight_on,,ok,,N1462,N1468>N1462-N1462>N1468
+19792144,only_straight_on,,ok,,N1366,N1363>N1366-N1366>N1374
+19792145,only_straight_on,,ok,,N1366,N1374>N1366-N1366>N1374

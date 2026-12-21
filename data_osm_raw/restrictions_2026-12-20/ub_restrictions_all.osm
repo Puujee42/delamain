@@ -1,0 +1,5012 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="Overpass API 0.7.62.11 87bfad18">
+<note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
+<meta osm_base="2026-12-20T12:51:58Z"/>
+
+  <relation id="4411814">
+    <member type="way" ref="81528759" role="from"/>
+    <member type="way" ref="81528762" role="to"/>
+    <member type="node" ref="950346744" role="via"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="5315173">
+    <member type="way" ref="27850179" role="from"/>
+    <member type="way" ref="108195280" role="to"/>
+    <member type="node" ref="1241687183" role="via"/>
+    <tag k="restriction" v="only_straight_on"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="5315180">
+    <member type="way" ref="108195321" role="from"/>
+    <member type="node" ref="947444035" role="via"/>
+    <member type="way" ref="391472239" role="to"/>
+    <tag k="restriction" v="only_straight_on"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="5315183">
+    <member type="way" ref="1010690227" role="from"/>
+    <member type="way" ref="103363138" role="to"/>
+    <member type="node" ref="281052169" role="via"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="5318059">
+    <member type="way" ref="81528773" role="from"/>
+    <member type="way" ref="356298474" role="to"/>
+    <member type="node" ref="1653176512" role="via"/>
+    <tag k="restriction" v="no_right_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="5318060">
+    <member type="way" ref="356298476" role="from"/>
+    <member type="way" ref="356298472" role="to"/>
+    <member type="node" ref="200778676" role="via"/>
+    <tag k="restriction" v="no_right_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="5318061">
+    <member type="way" ref="356298472" role="from"/>
+    <member type="way" ref="81528745" role="to"/>
+    <member type="node" ref="200778676" role="via"/>
+    <tag k="restriction" v="no_right_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="5318064">
+    <member type="way" ref="152498400" role="from"/>
+    <member type="node" ref="1653176508" role="via"/>
+    <member type="way" ref="1553860619" role="to"/>
+    <tag k="restriction" v="only_straight_on"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="5318066">
+    <member type="way" ref="356298472" role="from"/>
+    <member type="way" ref="356298467" role="to"/>
+    <member type="node" ref="1707027309" role="via"/>
+    <tag k="restriction" v="only_straight_on"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="5318067">
+    <member type="way" ref="386644347" role="from"/>
+    <member type="node" ref="2677043322" role="via"/>
+    <member type="way" ref="356298483" role="to"/>
+    <tag k="restriction" v="only_straight_on"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="5318068">
+    <member type="way" ref="356298469" role="from"/>
+    <member type="way" ref="134370647" role="to"/>
+    <member type="node" ref="950346736" role="via"/>
+    <tag k="restriction" v="only_straight_on"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="5318069">
+    <member type="way" ref="356298476" role="from"/>
+    <member type="way" ref="356298468" role="via"/>
+    <member type="way" ref="134370583" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="5318070">
+    <member type="way" ref="262059428" role="from"/>
+    <member type="way" ref="356298475" role="to"/>
+    <member type="node" ref="2498203595" role="via"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="5556281">
+    <member type="way" ref="198359941" role="from"/>
+    <member type="node" ref="2084990704" role="via"/>
+    <member type="way" ref="198359941" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="5556282">
+    <member type="way" ref="373734879" role="from"/>
+    <member type="node" ref="2084990704" role="via"/>
+    <member type="way" ref="373734879" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="5556283">
+    <member type="way" ref="153837903" role="from"/>
+    <member type="node" ref="3541230394" role="via"/>
+    <member type="way" ref="153837903" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="6390055">
+    <member type="way" ref="429481490" role="from"/>
+    <member type="way" ref="429481491" role="to"/>
+    <member type="node" ref="1241686928" role="via"/>
+    <tag k="restriction" v="only_straight_on"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="6390056">
+    <member type="way" ref="429481490" role="from"/>
+    <member type="way" ref="1057551117" role="to"/>
+    <member type="node" ref="305120895" role="via"/>
+    <tag k="restriction" v="only_straight_on"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="6390057">
+    <member type="way" ref="108195370" role="from"/>
+    <member type="way" ref="1057551117" role="to"/>
+    <member type="node" ref="305120895" role="via"/>
+    <tag k="restriction" v="only_right_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="6390058">
+    <member type="way" ref="108195290" role="from"/>
+    <member type="way" ref="429481491" role="to"/>
+    <member type="node" ref="1241686928" role="via"/>
+    <tag k="restriction" v="only_right_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="6415807">
+    <member type="way" ref="356036679" role="from"/>
+    <member type="node" ref="280739788" role="via"/>
+    <member type="way" ref="248862098" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="9874126">
+    <member type="way" ref="1057541187" role="from"/>
+    <member type="node" ref="480748221" role="via"/>
+    <member type="way" ref="108195362" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="9874127">
+    <member type="way" ref="1057541187" role="from"/>
+    <member type="node" ref="480748221" role="via"/>
+    <member type="way" ref="1057541187" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="9874161">
+    <member type="way" ref="108195362" role="from"/>
+    <member type="node" ref="2694332789" role="via"/>
+    <member type="way" ref="108195362" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="10607141">
+    <member type="node" ref="14099278897" role="via"/>
+    <member type="way" ref="764895911" role="from"/>
+    <member type="way" ref="824266448" role="to"/>
+    <tag k="restriction" v="only_right_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="10607142">
+    <member type="node" ref="4265397074" role="via"/>
+    <tag k="restriction" v="only_right_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="10607143">
+    <member type="node" ref="2194267600" role="via"/>
+    <member type="way" ref="209195930" role="from"/>
+    <member type="way" ref="427307858" role="to"/>
+    <tag k="restriction" v="only_straight_on"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="10607144">
+    <member type="node" ref="2194267600" role="via"/>
+    <member type="way" ref="764895910" role="from"/>
+    <member type="way" ref="764895911" role="to"/>
+    <tag k="restriction" v="only_straight_on"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="11594067">
+    <member type="way" ref="356036695" role="from"/>
+    <member type="node" ref="7885702107" role="via"/>
+    <member type="way" ref="845269143" role="to"/>
+    <tag k="restriction" v="no_right_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="11594069">
+    <member type="way" ref="108363962" role="from"/>
+    <member type="node" ref="1243618862" role="via"/>
+    <member type="way" ref="845269146" role="to"/>
+    <tag k="restriction" v="no_right_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="11594070">
+    <member type="way" ref="108363945" role="from"/>
+    <member type="node" ref="1243618862" role="via"/>
+    <member type="way" ref="845269147" role="to"/>
+    <tag k="restriction" v="no_right_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="11594071">
+    <member type="way" ref="375886818" role="from"/>
+    <member type="node" ref="1268520439" role="via"/>
+    <member type="way" ref="845230979" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="11594072">
+    <member type="way" ref="845230981" role="from"/>
+    <member type="node" ref="1268520439" role="via"/>
+    <member type="way" ref="845230981" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="13531865">
+    <member type="way" ref="108195283" role="from"/>
+    <member type="node" ref="6210968791" role="via"/>
+    <member type="way" ref="972722160" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="13532354">
+    <member type="way" ref="587346693" role="from"/>
+    <member type="node" ref="1241687174" role="via"/>
+    <member type="way" ref="558169237" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="13532355">
+    <member type="way" ref="598440207" role="from"/>
+    <member type="node" ref="1241687174" role="via"/>
+    <member type="way" ref="558169237" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="13532378">
+    <member type="way" ref="900933520" role="from"/>
+    <member type="node" ref="8369508646" role="via"/>
+    <member type="way" ref="88741346" role="to"/>
+    <tag k="restriction" v="no_straight_on"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="13532379">
+    <member type="way" ref="568982789" role="from"/>
+    <member type="node" ref="5472989220" role="via"/>
+    <member type="way" ref="159140161" role="to"/>
+    <tag k="restriction" v="no_right_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="13532380">
+    <member type="way" ref="159140222" role="from"/>
+    <member type="node" ref="5171766269" role="via"/>
+    <member type="way" ref="533013382" role="to"/>
+    <tag k="restriction" v="no_right_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="13532381">
+    <member type="node" ref="280742186" role="via"/>
+    <member type="way" ref="1543214530" role="to"/>
+    <member type="way" ref="1543214524" role="from"/>
+    <tag k="restriction" v="no_right_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="13549240">
+    <member type="way" ref="679851155" role="from"/>
+    <member type="node" ref="6365578842" role="via"/>
+    <member type="way" ref="859069910" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="13549241">
+    <member type="way" ref="108195295" role="from"/>
+    <member type="node" ref="1241687327" role="via"/>
+    <member type="way" ref="1012022546" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="13549242">
+    <member type="way" ref="108195295" role="from"/>
+    <member type="node" ref="1241686705" role="via"/>
+    <member type="way" ref="1012022547" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="13549243">
+    <member type="node" ref="6574744945" role="via"/>
+    <member type="way" ref="1012022548" role="to"/>
+    <member type="way" ref="1540074730" role="from"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="13549244">
+    <member type="node" ref="6574744945" role="via"/>
+    <member type="way" ref="859069909" role="to"/>
+    <member type="way" ref="1540074730" role="from"/>
+    <tag k="restriction" v="no_straight_on"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="13549245">
+    <member type="way" ref="859069909" role="from"/>
+    <member type="node" ref="6574744945" role="via"/>
+    <member type="way" ref="1012022547" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="13549246">
+    <member type="way" ref="859069909" role="from"/>
+    <member type="node" ref="6574744945" role="via"/>
+    <member type="way" ref="1540074730" role="to"/>
+    <tag k="restriction" v="no_straight_on"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="13549247">
+    <member type="way" ref="1012022548" role="from"/>
+    <member type="node" ref="6574744945" role="via"/>
+    <member type="way" ref="859069909" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="13549248">
+    <member type="way" ref="1012022548" role="from"/>
+    <member type="node" ref="6574744945" role="via"/>
+    <member type="way" ref="1012022548" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="13549249">
+    <member type="way" ref="1012022547" role="from"/>
+    <member type="node" ref="1241686705" role="via"/>
+    <member type="way" ref="1012022547" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="13549250">
+    <member type="way" ref="1012022546" role="from"/>
+    <member type="node" ref="1241687327" role="via"/>
+    <member type="way" ref="1012022546" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="13549251">
+    <member type="way" ref="859069910" role="from"/>
+    <member type="node" ref="6365578842" role="via"/>
+    <member type="way" ref="859069910" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="13549252">
+    <member type="way" ref="1012022549" role="from"/>
+    <member type="node" ref="6574782635" role="via"/>
+    <member type="way" ref="1012022549" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="13549253">
+    <member type="way" ref="1012022549" role="from"/>
+    <member type="node" ref="6574782635" role="via"/>
+    <member type="way" ref="700138270" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="13549254">
+    <member type="way" ref="1012022550" role="from"/>
+    <member type="node" ref="1255473498" role="via"/>
+    <member type="way" ref="1012022550" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="13549255">
+    <member type="way" ref="1012022550" role="from"/>
+    <member type="node" ref="1255473498" role="via"/>
+    <member type="way" ref="109743945" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="13549256">
+    <member type="way" ref="1012022550" role="from"/>
+    <member type="node" ref="6574782635" role="via"/>
+    <member type="way" ref="1012022550" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="13549257">
+    <member type="way" ref="1012022551" role="from"/>
+    <member type="node" ref="1255473498" role="via"/>
+    <member type="way" ref="1012022551" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="13549258">
+    <member type="way" ref="1012022551" role="from"/>
+    <member type="node" ref="1706888021" role="via"/>
+    <member type="way" ref="1012022551" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="13549259">
+    <member type="way" ref="158493283" role="from"/>
+    <member type="node" ref="1706888021" role="via"/>
+    <member type="way" ref="1012022551" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="13549260">
+    <member type="way" ref="158493283" role="from"/>
+    <member type="node" ref="1706888021" role="via"/>
+    <member type="way" ref="158493283" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="13549261">
+    <member type="way" ref="1012022552" role="from"/>
+    <member type="node" ref="1706888021" role="via"/>
+    <member type="way" ref="1012022552" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="13549262">
+    <member type="way" ref="1012022552" role="from"/>
+    <member type="node" ref="1706888021" role="via"/>
+    <member type="way" ref="158493283" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="13549263">
+    <member type="way" ref="1012022552" role="from"/>
+    <member type="node" ref="1255473556" role="via"/>
+    <member type="way" ref="1012022552" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="13549264">
+    <member type="way" ref="1012022552" role="from"/>
+    <member type="node" ref="1255473556" role="via"/>
+    <member type="way" ref="109743945" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="13549265">
+    <member type="way" ref="1012022553" role="from"/>
+    <member type="node" ref="1255473556" role="via"/>
+    <member type="way" ref="1012022553" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="13549266">
+    <member type="way" ref="109743945" role="from"/>
+    <member type="node" ref="1255473556" role="via"/>
+    <member type="way" ref="109743945" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="13549782">
+    <member type="way" ref="1012079666" role="from"/>
+    <member type="node" ref="3900858873" role="via"/>
+    <member type="way" ref="386734655" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="13549876">
+    <member type="way" ref="198490447" role="from"/>
+    <member type="node" ref="2086204740" role="via"/>
+    <member type="way" ref="1012087880" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14107476">
+    <member type="node" ref="1054352912" role="via"/>
+    <member type="way" ref="90810926" role="to"/>
+    <member type="way" ref="1537180298" role="from"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14107498">
+    <member type="way" ref="1527901566" role="from"/>
+    <member type="node" ref="1270396026" role="via"/>
+    <member type="way" ref="90810928" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14108017">
+    <member type="way" ref="1057540304" role="from"/>
+    <member type="node" ref="281051608" role="via"/>
+    <member type="way" ref="241658524" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14108018">
+    <member type="way" ref="1057540304" role="from"/>
+    <member type="node" ref="281051608" role="via"/>
+    <member type="way" ref="1057540304" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14108019">
+    <member type="way" ref="158632817" role="from"/>
+    <member type="node" ref="1055337888" role="via"/>
+    <member type="way" ref="1057540304" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14108020">
+    <member type="way" ref="1057540304" role="from"/>
+    <member type="node" ref="1055337888" role="via"/>
+    <member type="way" ref="109266195" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14108021">
+    <member type="way" ref="1057540304" role="from"/>
+    <member type="node" ref="1055337888" role="via"/>
+    <member type="way" ref="1057540304" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14108022">
+    <member type="way" ref="1057540305" role="from"/>
+    <member type="node" ref="1055337888" role="via"/>
+    <member type="way" ref="1057540305" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14108023">
+    <member type="way" ref="1057540305" role="from"/>
+    <member type="node" ref="1055337888" role="via"/>
+    <member type="way" ref="158632817" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14108024">
+    <member type="way" ref="109266195" role="from"/>
+    <member type="node" ref="1055337888" role="via"/>
+    <member type="way" ref="1057540305" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14108025">
+    <member type="way" ref="109266195" role="from"/>
+    <member type="node" ref="1055337888" role="via"/>
+    <member type="way" ref="109266195" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14108026">
+    <member type="way" ref="109266195" role="from"/>
+    <member type="node" ref="1055337888" role="via"/>
+    <member type="way" ref="158632817" role="to"/>
+    <tag k="restriction" v="no_straight_on"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14108027">
+    <member type="way" ref="158632817" role="from"/>
+    <member type="node" ref="1055337888" role="via"/>
+    <member type="way" ref="109266195" role="to"/>
+    <tag k="restriction" v="no_straight_on"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14108030">
+    <member type="way" ref="290782988" role="from"/>
+    <member type="node" ref="2942887935" role="via"/>
+    <member type="way" ref="1057541187" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14108031">
+    <member type="way" ref="290782998" role="from"/>
+    <member type="node" ref="1241687100" role="via"/>
+    <member type="way" ref="430348648" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14108032">
+    <member type="way" ref="27850242" role="from"/>
+    <member type="node" ref="2942887935" role="via"/>
+    <member type="way" ref="290782988" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14108033">
+    <member type="way" ref="27850242" role="from"/>
+    <member type="node" ref="2942887935" role="via"/>
+    <member type="way" ref="27850242" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14108061">
+    <member type="node" ref="305120738" role="via"/>
+    <member type="way" ref="50444351" role="to"/>
+    <member type="way" ref="1537675825" role="from"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14108159">
+    <member type="way" ref="108195362" role="from"/>
+    <member type="node" ref="480748221" role="via"/>
+    <member type="way" ref="108195362" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14108160">
+    <member type="way" ref="709842390" role="from"/>
+    <member type="node" ref="480748221" role="via"/>
+    <member type="way" ref="709842390" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14108161">
+    <member type="way" ref="709842390" role="from"/>
+    <member type="node" ref="1243619060" role="via"/>
+    <member type="way" ref="709842390" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14108162">
+    <member type="way" ref="983111148" role="from"/>
+    <member type="node" ref="1243619060" role="via"/>
+    <member type="way" ref="709842390" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14108163">
+    <member type="way" ref="709842392" role="from"/>
+    <member type="node" ref="1243619060" role="via"/>
+    <member type="way" ref="983111148" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14108164">
+    <member type="way" ref="709842392" role="from"/>
+    <member type="node" ref="1243619060" role="via"/>
+    <member type="way" ref="709842392" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14108167">
+    <member type="way" ref="1057551117" role="from"/>
+    <member type="node" ref="1243618914" role="via"/>
+    <member type="way" ref="108363948" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14108168">
+    <member type="way" ref="1057551117" role="from"/>
+    <member type="node" ref="1243618914" role="via"/>
+    <member type="way" ref="1057551117" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14108169">
+    <member type="way" ref="108363948" role="from"/>
+    <member type="node" ref="1243618914" role="via"/>
+    <member type="way" ref="709842392" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14108170">
+    <member type="way" ref="429481491" role="from"/>
+    <member type="node" ref="1241686928" role="via"/>
+    <member type="way" ref="429481491" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14108171">
+    <member type="way" ref="1057551117" role="from"/>
+    <member type="node" ref="305120895" role="via"/>
+    <member type="way" ref="1057551117" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14427931">
+    <member type="way" ref="1083915589" role="from"/>
+    <member type="node" ref="9932898497" role="via"/>
+    <member type="way" ref="27927003" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14454978">
+    <member type="way" ref="1085995761" role="from"/>
+    <member type="node" ref="1054352981" role="via"/>
+    <member type="way" ref="1085995762" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14454979">
+    <member type="node" ref="3911981611" role="via"/>
+    <member type="way" ref="90810926" role="to"/>
+    <member type="way" ref="1537180313" role="from"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14552660">
+    <member type="way" ref="905643461" role="from"/>
+    <member type="node" ref="6371938886" role="via"/>
+    <member type="way" ref="1092576136" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14552661">
+    <member type="way" ref="905643461" role="from"/>
+    <member type="node" ref="6371938886" role="via"/>
+    <member type="way" ref="905643461" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14893959">
+    <member type="way" ref="845230967" role="from"/>
+    <member type="node" ref="281051732" role="via"/>
+    <member type="way" ref="27927003" role="to"/>
+    <tag k="restriction" v="no_right_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14893960">
+    <member type="way" ref="845230967" role="to"/>
+    <member type="way" ref="845230967" role="from"/>
+    <member type="node" ref="281051732" role="via"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14893961">
+    <member type="way" ref="845230967" role="from"/>
+    <member type="node" ref="281051732" role="via"/>
+    <member type="way" ref="1010652040" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14893962">
+    <member type="way" ref="653875593" role="from"/>
+    <member type="node" ref="281051732" role="via"/>
+    <member type="way" ref="27927003" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="14893963">
+    <member type="way" ref="653875593" role="from"/>
+    <member type="node" ref="281051732" role="via"/>
+    <member type="way" ref="653875593" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="16671950">
+    <member type="way" ref="1189928686" role="from"/>
+    <member type="node" ref="11048905057" role="via"/>
+    <member type="way" ref="1189928686" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="16671952">
+    <member type="node" ref="5860485910" role="via"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="17790026">
+    <member type="way" ref="1298086759" role="to"/>
+    <member type="node" ref="3973275895" role="via"/>
+    <member type="way" ref="1516366549" role="from"/>
+    <tag k="restriction:conditional" v="only_straight_on @ (Mo-Su 08:00-20:00)"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="17790031">
+    <member type="way" ref="388104998" role="from"/>
+    <member type="node" ref="280742383" role="via"/>
+    <member type="way" ref="1192432091" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="17790218">
+    <member type="way" ref="158632811" role="from"/>
+    <member type="node" ref="1707947327" role="via"/>
+    <member type="way" ref="1298095086" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="17790219">
+    <member type="way" ref="81528746" role="from"/>
+    <member type="node" ref="551369581" role="via"/>
+    <member type="way" ref="1298095090" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="17790220">
+    <member type="way" ref="109382896" role="from"/>
+    <member type="node" ref="1252357030" role="via"/>
+    <member type="way" ref="1298095089" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="17790221">
+    <member type="way" ref="1298095092" role="from"/>
+    <member type="node" ref="1707027391" role="via"/>
+    <member type="way" ref="520128635" role="to"/>
+    <tag k="restriction" v="no_right_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="17790222">
+    <member type="way" ref="1298095092" role="from"/>
+    <member type="node" ref="1707027391" role="via"/>
+    <member type="way" ref="1298095092" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="17790223">
+    <member type="way" ref="161293771" role="from"/>
+    <member type="node" ref="1732841349" role="via"/>
+    <member type="way" ref="1298095092" role="to"/>
+    <tag k="restriction" v="no_left_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="18186884">
+    <member type="way" ref="1326469952" role="from"/>
+    <member type="node" ref="1270396026" role="via"/>
+    <member type="way" ref="1057499911" role="to"/>
+    <tag k="restriction" v="no_right_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="18206518">
+    <member type="way" ref="1327915931" role="from"/>
+    <member type="node" ref="8080736571" role="via"/>
+    <member type="way" ref="1327917562" role="to"/>
+    <tag k="restriction" v="only_right_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="19366609">
+    <member type="way" ref="1332752814" role="from"/>
+    <member type="node" ref="3496206420" role="via"/>
+    <member type="way" ref="1332752814" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="19366610">
+    <member type="way" ref="1332752814" role="from"/>
+    <member type="node" ref="12525528330" role="via"/>
+    <member type="way" ref="1332752814" role="to"/>
+    <tag k="restriction" v="no_u_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="19786586">
+    <member type="way" ref="1446968247" role="from"/>
+    <member type="node" ref="13276232965" role="via"/>
+    <member type="way" ref="157871447" role="to"/>
+    <tag k="restriction" v="only_straight_on"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="19786587">
+    <member type="way" ref="157871447" role="from"/>
+    <member type="node" ref="13276232965" role="via"/>
+    <member type="way" ref="1446968246" role="to"/>
+    <tag k="restriction" v="only_straight_on"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="19786588">
+    <member type="way" ref="1446968246" role="from"/>
+    <member type="node" ref="12021734928" role="via"/>
+    <member type="way" ref="1446968244" role="to"/>
+    <tag k="restriction" v="only_straight_on"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="19786589">
+    <member type="way" ref="1446968244" role="from"/>
+    <member type="node" ref="12021734928" role="via"/>
+    <member type="way" ref="1446968245" role="to"/>
+    <tag k="restriction" v="only_straight_on"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="19788069">
+    <member type="way" ref="1447092559" role="from"/>
+    <member type="node" ref="2371466427" role="via"/>
+    <member type="way" ref="1447092556" role="to"/>
+    <tag k="restriction" v="only_right_turn"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="19792135">
+    <member type="way" ref="908510349" role="from"/>
+    <member type="node" ref="5476898737" role="via"/>
+    <member type="way" ref="640061091" role="to"/>
+    <tag k="restriction" v="only_straight_on"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="19792136">
+    <member type="way" ref="640061091" role="from"/>
+    <member type="node" ref="5476898737" role="via"/>
+    <member type="way" ref="104431556" role="to"/>
+    <tag k="restriction" v="only_straight_on"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="19792144">
+    <member type="way" ref="523940224" role="from"/>
+    <member type="node" ref="5099654736" role="via"/>
+    <member type="way" ref="1447389731" role="to"/>
+    <tag k="restriction" v="only_straight_on"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <relation id="19792145">
+    <member type="way" ref="25744722" role="from"/>
+    <member type="node" ref="5099654736" role="via"/>
+    <member type="way" ref="1447389731" role="to"/>
+    <tag k="restriction" v="only_straight_on"/>
+    <tag k="type" v="restriction"/>
+  </relation>
+  <node id="8651145730" lat="48.0140819" lon="106.5212595"/>
+  <node id="8441408208" lat="48.0108158" lon="106.5270096"/>
+  <node id="8441408209" lat="48.0110596" lon="106.5265610"/>
+  <node id="294122503" lat="48.0097941" lon="106.5290487"/>
+  <node id="294122496" lat="48.0316816" lon="106.5088805"/>
+  <node id="8431686991" lat="48.0337312" lon="106.5081418"/>
+  <node id="294122495" lat="48.0391186" lon="106.5061061"/>
+  <node id="8435973668" lat="48.0385858" lon="106.5063274"/>
+  <node id="914277843" lat="48.0205533" lon="106.5130342"/>
+  <node id="914277844" lat="48.0191732" lon="106.5137215"/>
+  <node id="6570777650" lat="48.0198130" lon="106.5133148"/>
+  <node id="6570777651" lat="48.0173359" lon="106.5155935"/>
+  <node id="6570777652" lat="48.0180288" lon="106.5147307"/>
+  <node id="294122499" lat="48.0165633" lon="106.5168763"/>
+  <node id="2400009987" lat="48.0156979" lon="106.5184346"/>
+  <node id="294122498" lat="48.0223548" lon="106.5123691"/>
+  <node id="8356979656" lat="48.0240013" lon="106.5117257"/>
+  <node id="14133517969" lat="48.0249960" lon="106.5113361"/>
+  <node id="14133517970" lat="48.0299978" lon="106.5094820"/>
+  <node id="12351217605" lat="48.0413183" lon="106.5052401"/>
+  <node id="12351217608" lat="48.0415620" lon="106.5050114"/>
+  <node id="12351217621" lat="48.0414385" lon="106.5051545"/>
+  <node id="243836463" lat="47.8767913" lon="106.6125248"/>
+  <node id="2194191704" lat="47.8768093" lon="106.6119520"/>
+  <node id="2194191706" lat="47.8769176" lon="106.6138771"/>
+  <node id="6218845187" lat="47.8771851" lon="106.6097255"/>
+  <node id="14099278808" lat="47.8769116" lon="106.6116741"/>
+  <node id="14099278809" lat="47.8770744" lon="106.6105825"/>
+  <node id="14099278810" lat="47.8770249" lon="106.6105020"/>
+  <node id="14099278811" lat="47.8768936" lon="106.6112839"/>
+  <node id="14099278815" lat="47.8772453" lon="106.6097389"/>
+  <node id="14099278816" lat="47.8769557" lon="106.6112986"/>
+  <node id="14099278817" lat="47.8768945" lon="106.6120215"/>
+  <node id="14099278818" lat="47.8769161" lon="106.6125941"/>
+  <node id="14099278835" lat="47.8769854" lon="106.6131574"/>
+  <node id="14099278836" lat="47.8771185" lon="106.6139553"/>
+  <node id="2194191716" lat="47.8782164" lon="106.6048658"/>
+  <node id="5209000373" lat="47.8776927" lon="106.6072921"/>
+  <node id="6218845186" lat="47.8786224" lon="106.6033351"/>
+  <node id="7695853748" lat="47.8787187" lon="106.6031380"/>
+  <node id="14099242086" lat="47.8784875" lon="106.6039883"/>
+  <node id="14099242087" lat="47.8786665" lon="106.6033620"/>
+  <node id="14099242088" lat="47.8784291" lon="106.6039762"/>
+  <node id="14099278813" lat="47.8782776" lon="106.6048832"/>
+  <node id="14099278814" lat="47.8777639" lon="106.6072968"/>
+  <node id="243836464" lat="47.8771279" lon="106.6146143">
+    <tag k="barrier" v="toll_booth"/>
+    <tag k="bicycle" v="no"/>
+    <tag k="foot" v="no"/>
+    <tag k="horse" v="no"/>
+    <tag k="motor_vehicle" v="yes"/>
+  </node>
+  <node id="14099278837" lat="47.8772786" lon="106.6145119">
+    <tag k="barrier" v="toll_booth"/>
+    <tag k="bicycle" v="no"/>
+    <tag k="foot" v="no"/>
+    <tag k="horse" v="no"/>
+    <tag k="motor_vehicle" v="yes"/>
+  </node>
+  <node id="243836465" lat="47.8784012" lon="106.6173725"/>
+  <node id="2194191713" lat="47.8777309" lon="106.6161935"/>
+  <node id="2194191720" lat="47.8792634" lon="106.6191183"/>
+  <node id="2194191721" lat="47.8796276" lon="106.6204334"/>
+  <node id="6218845188" lat="47.8787619" lon="106.6180296"/>
+  <node id="6218845189" lat="47.8789786" lon="106.6184695"/>
+  <node id="6218845190" lat="47.8794545" lon="106.6197168"/>
+  <node id="14099278832" lat="47.8775539" lon="106.6158409"/>
+  <node id="14099278833" lat="47.8779298" lon="106.6165678"/>
+  <node id="14099278834" lat="47.8773515" lon="106.6153876"/>
+  <node id="14099278838" lat="47.8775404" lon="106.6153930"/>
+  <node id="14099278839" lat="47.8777356" lon="106.6159147"/>
+  <node id="14099278840" lat="47.8779856" lon="106.6165142"/>
+  <node id="14099278841" lat="47.8783328" lon="106.6171150"/>
+  <node id="14099278842" lat="47.8784911" lon="106.6173872"/>
+  <node id="14099278843" lat="47.8788410" lon="106.6180256"/>
+  <node id="14099278844" lat="47.8791388" lon="106.6186304"/>
+  <node id="14099278845" lat="47.8793151" lon="106.6190663"/>
+  <node id="14099278846" lat="47.8795111" lon="106.6196980"/>
+  <node id="14099278847" lat="47.8796847" lon="106.6203980"/>
+  <node id="243836466" lat="47.8801472" lon="106.6232159"/>
+  <node id="6218845191" lat="47.8800301" lon="106.6224432"/>
+  <node id="6218845192" lat="47.8799257" lon="106.6218451"/>
+  <node id="8445429410" lat="47.8805744" lon="106.6265759"/>
+  <node id="14099278824" lat="47.8806259" lon="106.6264716"/>
+  <node id="14099278848" lat="47.8799789" lon="106.6217914"/>
+  <node id="14099278849" lat="47.8800868" lon="106.6224016"/>
+  <node id="14099278865" lat="47.8802010" lon="106.6231949"/>
+  <node id="243836467" lat="47.8812705" lon="106.6314614"/>
+  <node id="2194191736" lat="47.8816554" lon="106.6327925"/>
+  <node id="6218845193" lat="47.8809197" lon="106.6292078"/>
+  <node id="6218845195" lat="47.8814000" lon="106.6320509"/>
+  <node id="6218845196" lat="47.8818677" lon="106.6333008"/>
+  <node id="6545874328" lat="47.8815123" lon="106.6323952"/>
+  <node id="13851097977" lat="47.8813462" lon="106.6317971"/>
+  <node id="13851097982" lat="47.8811428" lon="106.6308477"/>
+  <node id="14099278827" lat="47.8816995" lon="106.6327295"/>
+  <node id="14099278828" lat="47.8813145" lon="106.6313656"/>
+  <node id="14099278829" lat="47.8813894" lon="106.6317045"/>
+  <node id="14099278830" lat="47.8812422" lon="106.6309905"/>
+  <node id="14099278831" lat="47.8809754" lon="106.6291876"/>
+  <node id="14099278866" lat="47.8807893" lon="106.6277312"/>
+  <node id="14099278867" lat="47.8811927" lon="106.6307265"/>
+  <node id="14099278868" lat="47.8815295" lon="106.6322467"/>
+  <node id="14099278869" lat="47.8817984" lon="106.6329662"/>
+  <node id="14099278870" lat="47.8819536" lon="106.6333001"/>
+  <node id="200775939" lat="47.8833581" lon="106.6355629"/>
+  <node id="2194191739" lat="47.8825750" lon="106.6345157"/>
+  <node id="6218845197" lat="47.8820925" lon="106.6337299"/>
+  <node id="6218845198" lat="47.8823192" lon="106.6341242"/>
+  <node id="11601084174" lat="47.8829699" lon="106.6350583"/>
+  <node id="11601084179" lat="47.8837418" lon="106.6360693"/>
+  <node id="14099278853" lat="47.8837868" lon="106.6360103"/>
+  <node id="14099278854" lat="47.8830148" lon="106.6349952"/>
+  <node id="14099278871" lat="47.8822041" lon="106.6337836"/>
+  <node id="14099278872" lat="47.8824847" lon="106.6342429"/>
+  <node id="14099278873" lat="47.8827221" lon="106.6345802"/>
+  <node id="6218845199" lat="47.8851397" lon="106.6379142"/>
+  <node id="6545874162" lat="47.8849284" lon="106.6376353"/>
+  <node id="6545874168" lat="47.8864684" lon="106.6396922"/>
+  <node id="6545874170" lat="47.8860662" lon="106.6391540"/>
+  <node id="6545874177" lat="47.8854727" lon="106.6383597"/>
+  <node id="6545874215" lat="47.8843829" lon="106.6369154"/>
+  <node id="8236458013" lat="47.8848912" lon="106.6375866"/>
+  <node id="11601084184" lat="47.8841305" lon="106.6365823"/>
+  <node id="14099278850" lat="47.8844414" lon="106.6368859"/>
+  <node id="14099278851" lat="47.8841512" lon="106.6365005"/>
+  <node id="14099278876" lat="47.8860824" lon="106.6390507"/>
+  <node id="14099278877" lat="47.8855375" lon="106.6383356"/>
+  <node id="14099278878" lat="47.8868629" lon="106.6400935"/>
+  <node id="2194191832" lat="47.9098542" lon="106.6344802"/>
+  <node id="2383144839" lat="47.9088032" lon="106.6359424"/>
+  <node id="2383144896" lat="47.9081797" lon="106.6367733"/>
+  <node id="2383144911" lat="47.9088731" lon="106.6358654"/>
+  <node id="8458975086" lat="47.9063189" lon="106.6392548"/>
+  <node id="4361369366" lat="47.9198379" lon="106.6261171"/>
+  <node id="8309623921" lat="47.9212281" lon="106.6250343"/>
+  <node id="12600360649" lat="47.9210615" lon="106.6251641"/>
+  <node id="200776402" lat="47.9163730" lon="106.6287531"/>
+  <node id="4107924815" lat="47.9125168" lon="106.6316978"/>
+  <node id="8331403641" lat="47.9149648" lon="106.6298005"/>
+  <node id="8358479794" lat="47.9107654" lon="106.6333386"/>
+  <node id="8418039269" lat="47.9105463" lon="106.6336014"/>
+  <node id="8454298772" lat="47.9118660" lon="106.6322473"/>
+  <node id="13828064001" lat="47.9164322" lon="106.6287114"/>
+  <node id="13828064008" lat="47.9165451" lon="106.6286318"/>
+  <node id="4107924825" lat="47.9168884" lon="106.6283696"/>
+  <node id="13827962500" lat="47.9173609" lon="106.6280113"/>
+  <node id="2194191864" lat="47.9282483" lon="106.6202246"/>
+  <node id="2444436286" lat="47.9292400" lon="106.6198968"/>
+  <node id="11593180185" lat="47.9278361" lon="106.6204193"/>
+  <node id="12296374628" lat="47.9296933" lon="106.6197675"/>
+  <node id="243836165" lat="47.9268708" lon="106.6208163"/>
+  <node id="3279694688" lat="47.9247965" lon="106.6223254"/>
+  <node id="3279694689" lat="47.9259461" lon="106.6210873"/>
+  <node id="3279694690" lat="47.9275310" lon="106.6205531"/>
+  <node id="11593172156" lat="47.9262377" lon="106.6209786"/>
+  <node id="11593172168" lat="47.9274275" lon="106.6206097"/>
+  <node id="11593180170" lat="47.9270896" lon="106.6207611"/>
+  <node id="12351543141" lat="47.9253277" lon="106.6218771"/>
+  <node id="12351543142" lat="47.9256971" lon="106.6213703"/>
+  <node id="914277812" lat="47.9301556" lon="106.6196834"/>
+  <node id="2194191872" lat="47.9345850" lon="106.6192248"/>
+  <node id="8011005700" lat="47.9306936" lon="106.6196262"/>
+  <node id="200775941" lat="47.8888611" lon="106.6442241"/>
+  <node id="2194191743" lat="47.8869096" lon="106.6402826"/>
+  <node id="2194191745" lat="47.8876451" lon="106.6414685"/>
+  <node id="6218845200" lat="47.8873287" lon="106.6409156"/>
+  <node id="6218845201" lat="47.8879843" lon="106.6422178"/>
+  <node id="6545874183" lat="47.8894280" lon="106.6455284"/>
+  <node id="14099278879" lat="47.8871111" lon="106.6404596"/>
+  <node id="14099278880" lat="47.8874348" lon="106.6409907"/>
+  <node id="14099278881" lat="47.8877640" lon="106.6416009"/>
+  <node id="14099278882" lat="47.8882487" lon="106.6426483"/>
+  <node id="14099278883" lat="47.8894388" lon="106.6454064"/>
+  <node id="14099278884" lat="47.8896739" lon="106.6459318"/>
+  <node id="2383144849" lat="47.8908505" lon="106.6488084"/>
+  <node id="6545874147" lat="47.8916076" lon="106.6505662"/>
+  <node id="6545874262" lat="47.8914411" lon="106.6501882"/>
+  <node id="6545874365" lat="47.8905485" lon="106.6481220"/>
+  <node id="8455279962" lat="47.8925101" lon="106.6526924"/>
+  <node id="14099278891" lat="47.8924589" lon="106.6523878"/>
+  <node id="14099278892" lat="47.8922857" lon="106.6519932"/>
+  <node id="14099278893" lat="47.8921420" lon="106.6516611"/>
+  <node id="14099278894" lat="47.8916400" lon="106.6505025"/>
+  <node id="14099278895" lat="47.8905599" lon="106.6480129"/>
+  <node id="243836468" lat="47.8932193" lon="106.6543424"/>
+  <node id="2194267604" lat="47.8936920" lon="106.6554385"/>
+  <node id="6546018812" lat="47.8936152" lon="106.6552603"/>
+  <node id="6546018815" lat="47.8937776" lon="106.6556369"/>
+  <node id="14099278886" lat="47.8955713" lon="106.6597876"/>
+  <node id="14099278888" lat="47.8938540" lon="106.6556289"/>
+  <node id="6546038327" lat="47.8960048" lon="106.6607855"/>
+  <node id="6577626535" lat="47.8967543" lon="106.6625381"/>
+  <node id="8455276676" lat="47.8969370" lon="106.6629666"/>
+  <node id="914277818" lat="47.9014065" lon="106.6462208"/>
+  <node id="1317293515" lat="47.9019431" lon="106.6452004">
+    <tag k="crossing:barrier" v="yes"/>
+    <tag k="crossing:bell" v="yes"/>
+    <tag k="crossing:light" v="yes"/>
+    <tag k="railway" v="level_crossing"/>
+  </node>
+  <node id="2383144943" lat="47.9025127" lon="106.6443426"/>
+  <node id="2383144946" lat="47.9031516" lon="106.6434652"/>
+  <node id="13851146553" lat="47.9027103" lon="106.6440494"/>
+  <node id="200776405" lat="47.8994920" lon="106.6514598"/>
+  <node id="914277819" lat="47.9005403" lon="106.6481473"/>
+  <node id="2444436281" lat="47.9000320" lon="106.6495673"/>
+  <node id="8455334508" lat="47.8993288" lon="106.6521036"/>
+  <node id="8455334511" lat="47.8996447" lon="106.6508645"/>
+  <node id="13827962815" lat="47.8993793" lon="106.6518657"/>
+  <node id="8461381613" lat="47.9046123" lon="106.6415292"/>
+  <node id="8461381616" lat="47.9035674" lon="106.6429105"/>
+  <node id="914277820" lat="47.8986646" lon="106.6568611"/>
+  <node id="2194191757" lat="47.8989482" lon="106.6541208"/>
+  <node id="6546018813" lat="47.8987838" lon="106.6553125"/>
+  <node id="12296374629" lat="47.8986102" lon="106.6593305"/>
+  <node id="12296374630" lat="47.8986290" lon="106.6580481"/>
+  <node id="243836471" lat="47.8971739" lon="106.6634833"/>
+  <node id="2194267600" lat="47.8987232" lon="106.6660789"/>
+  <node id="4265397063" lat="47.8986621" lon="106.6663884"/>
+  <node id="4265397064" lat="47.8979079" lon="106.6650459"/>
+  <node id="4265397067" lat="47.8989710" lon="106.6662983"/>
+  <node id="4265397068" lat="47.8985191" lon="106.6659914"/>
+  <node id="4265397074" lat="47.8988519" lon="106.6650529"/>
+  <node id="4265397075" lat="47.8988248" lon="106.6658088"/>
+  <node id="5214810957" lat="47.8988547" lon="106.6661594"/>
+  <node id="7144982469" lat="47.8988695" lon="106.6654357"/>
+  <node id="12351396253" lat="47.8988609" lon="106.6656860"/>
+  <node id="14099278885" lat="47.8981115" lon="106.6655114"/>
+  <node id="14099278896" lat="47.8975213" lon="106.6643093"/>
+  <node id="14099278897" lat="47.8979924" lon="106.6653812"/>
+  <node id="14099278899" lat="47.8983264" lon="106.6658655"/>
+  <node id="14099278900" lat="47.8982473" lon="106.6657716"/>
+  <node id="14099278901" lat="47.8984271" lon="106.6659674"/>
+  <node id="4265397073" lat="47.8986602" lon="106.6666324"/>
+  <node id="5214810958" lat="47.8990554" lon="106.6664787"/>
+  <node id="8010507510" lat="47.9665565" lon="106.5875564"/>
+  <node id="8387707381" lat="47.9747498" lon="106.5777256"/>
+  <node id="12031627971" lat="47.9728353" lon="106.5800214"/>
+  <node id="914277803" lat="47.9696052" lon="106.5838946"/>
+  <node id="12031627972" lat="47.9816632" lon="106.5693076"/>
+  <node id="914277802" lat="47.9870234" lon="106.5629521"/>
+  <node id="2444436291" lat="47.9828430" lon="106.5679127"/>
+  <node id="2444436289" lat="47.9466631" lon="106.6137419"/>
+  <node id="2444436290" lat="47.9476045" lon="106.6119485"/>
+  <node id="8417840102" lat="47.9469606" lon="106.6130154"/>
+  <node id="10959534258" lat="47.9468054" lon="106.6133993"/>
+  <node id="10959534261" lat="47.9473066" lon="106.6123213"/>
+  <node id="10959534263" lat="47.9470730" lon="106.6127828"/>
+  <node id="10959534264" lat="47.9478955" lon="106.6116572"/>
+  <node id="10959534265" lat="47.9482738" lon="106.6114407"/>
+  <node id="10959534266" lat="47.9485765" lon="106.6113311"/>
+  <node id="10959534267" lat="47.9488027" lon="106.6112855"/>
+  <node id="10959534268" lat="47.9491227" lon="106.6112565"/>
+  <node id="253017391" lat="47.9615769" lon="106.5936479"/>
+  <node id="8011323020" lat="47.9624540" lon="106.5924258"/>
+  <node id="12031627976" lat="47.9612686" lon="106.5942555"/>
+  <node id="253017392" lat="47.9604819" lon="106.5966899"/>
+  <node id="253017393" lat="47.9597873" lon="106.6007401"/>
+  <node id="2444454473" lat="47.9609787" lon="106.5949284"/>
+  <node id="8530021611" lat="47.9600487" lon="106.5992832"/>
+  <node id="12031627975" lat="47.9607375" lon="106.5956745"/>
+  <node id="914277805" lat="47.9545247" lon="106.6081115"/>
+  <node id="914277807" lat="47.9516940" lon="106.6102040"/>
+  <node id="2444454470" lat="47.9527804" lon="106.6088523"/>
+  <node id="2444454471" lat="47.9556255" lon="106.6074847"/>
+  <node id="5734613947" lat="47.9549436" lon="106.6079231"/>
+  <node id="5734613953" lat="47.9506527" lon="106.6110031"/>
+  <node id="5734613954" lat="47.9512424" lon="106.6106610"/>
+  <node id="5734613955" lat="47.9523758" lon="106.6092714"/>
+  <node id="5734613956" lat="47.9530360" lon="106.6086775"/>
+  <node id="8442413510" lat="47.9526428" lon="106.6089914"/>
+  <node id="10959534270" lat="47.9501036" lon="106.6112208"/>
+  <node id="10959534272" lat="47.9521168" lon="106.6096267"/>
+  <node id="10959534273" lat="47.9535157" lon="106.6084666"/>
+  <node id="914277804" lat="47.9569354" lon="106.6061456"/>
+  <node id="2444454472" lat="47.9594965" lon="106.6020400"/>
+  <node id="8642014842" lat="47.9593186" lon="106.6025822"/>
+  <node id="8642014876" lat="47.9563817" lon="106.6067406"/>
+  <node id="8642014881" lat="47.9585944" lon="106.6040970"/>
+  <node id="12031627973" lat="47.9590018" lon="106.6033126"/>
+  <node id="12031627974" lat="47.9580963" lon="106.6048396"/>
+  <node id="914277811" lat="47.9365883" lon="106.6189713"/>
+  <node id="2444436287" lat="47.9388820" lon="106.6183858"/>
+  <node id="5763667853" lat="47.9385033" lon="106.6185200"/>
+  <node id="8363674546" lat="47.9401934" lon="106.6178560"/>
+  <node id="8417843844" lat="47.9409736" lon="106.6175146"/>
+  <node id="12296374627" lat="47.9379823" lon="106.6186750"/>
+  <node id="243836159" lat="47.9462984" lon="106.6144538"/>
+  <node id="243836160" lat="47.9450551" lon="106.6156896"/>
+  <node id="10959534277" lat="47.9453813" lon="106.6154741"/>
+  <node id="10959534281" lat="47.9431938" lon="106.6165284"/>
+  <node id="12351396252" lat="47.9458453" lon="106.6150453"/>
+  <node id="253017390" lat="47.9628294" lon="106.5919488"/>
+  <node id="294122516" lat="48.0016573" lon="106.5434295"/>
+  <node id="2368731419" lat="47.9989040" lon="106.5482346"/>
+  <node id="3135603586" lat="47.9992986" lon="106.5475853"/>
+  <node id="3135603631" lat="48.0004360" lon="106.5455851"/>
+  <node id="253017428" lat="47.9922854" lon="106.5565977"/>
+  <node id="2444436292" lat="47.9896063" lon="106.5598104"/>
+  <node id="8344505430" lat="47.9909194" lon="106.5582411"/>
+  <node id="2368731230" lat="47.9984417" lon="106.5489493"/>
+  <node id="3135603557" lat="47.9986946" lon="106.5485732"/>
+  <node id="8441573144" lat="47.9973666" lon="106.5504158"/>
+  <node id="9279839256" lat="47.9970416" lon="106.5508377"/>
+  <node id="9279839262" lat="47.9965724" lon="106.5513901"/>
+  <node id="12031628017" lat="47.9980013" lon="106.5495416"/>
+  <node id="1204976084" lat="48.0038795" lon="106.5394748">
+    <tag k="crossing:barrier" v="double_half"/>
+    <tag k="crossing:light" v="yes"/>
+    <tag k="crossing:saltire" v="yes"/>
+    <tag k="railway" v="level_crossing"/>
+    <tag k="supervised" v="yes"/>
+  </node>
+  <node id="1754035219" lat="48.0044115" lon="106.5385429"/>
+  <node id="5763667976" lat="48.0037177" lon="106.5397620"/>
+  <node id="6610760696" lat="48.0021623" lon="106.5425389"/>
+  <node id="701857889" lat="47.8560657" lon="106.7640209">
+    <tag k="bus" v="yes"/>
+    <tag k="name" v="Буянт ухаа-1"/>
+    <tag k="public_transport" v="stop_position"/>
+  </node>
+  <node id="6371938886" lat="47.8560326" lon="106.7631518"/>
+  <node id="8410388264" lat="47.8560518" lon="106.7636187"/>
+  <node id="8410388273" lat="47.8561152" lon="106.7631438">
+    <tag k="access" v="private"/>
+    <tag k="barrier" v="lift_gate"/>
+  </node>
+  <node id="9721286723" lat="47.8561034" lon="106.7631449">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="962232318" lat="47.8561576" lon="106.7681756"/>
+  <node id="5607698081" lat="47.8561022" lon="106.7652819"/>
+  <node id="8410388404" lat="47.8561303" lon="106.7667502"/>
+  <node id="13136249807" lat="47.8560900" lon="106.7647773">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="13276231542" lat="47.8561085" lon="106.7656099">
+    <tag k="bus" v="yes"/>
+    <tag k="name" v="Буянт ухаа-1"/>
+    <tag k="public_transport" v="stop_position"/>
+  </node>
+  <node id="280739788" lat="47.8568457" lon="106.7833563"/>
+  <node id="2555820082" lat="47.8569320" lon="106.7838777"/>
+  <node id="8404786319" lat="47.8570735" lon="106.7837808"/>
+  <node id="2555820084" lat="47.8570735" lon="106.7843646"/>
+  <node id="2555820098" lat="47.8573841" lon="106.7854423"/>
+  <node id="2555820117" lat="47.8576639" lon="106.7863508"/>
+  <node id="8337334371" lat="47.8574186" lon="106.7849612"/>
+  <node id="12600324315" lat="47.8575483" lon="106.7854026"/>
+  <node id="12600324316" lat="47.8574069" lon="106.7855189"/>
+  <node id="12600324320" lat="47.8575124" lon="106.7852768"/>
+  <node id="12600324321" lat="47.8573615" lon="106.7853640"/>
+  <node id="1270395969" lat="47.8577571" lon="106.7860716"/>
+  <node id="2555820111" lat="47.8578713" lon="106.7871089"/>
+  <node id="2555820170" lat="47.8580460" lon="106.7870894"/>
+  <node id="1701121331" lat="47.9023906" lon="106.8753567"/>
+  <node id="1701121336" lat="47.9035519" lon="106.8751741"/>
+  <node id="1701121338" lat="47.9014340" lon="106.8759626"/>
+  <node id="1701121342" lat="47.9026954" lon="106.8753031"/>
+  <node id="1701121343" lat="47.9030757" lon="106.8752199"/>
+  <node id="1701121349" lat="47.9017375" lon="106.8756542"/>
+  <node id="1701121350" lat="47.9020782" lon="106.8754570"/>
+  <node id="6365634223" lat="47.9021483" lon="106.8754255"/>
+  <node id="11393228780" lat="47.9029019" lon="106.8752579"/>
+  <node id="12229814885" lat="47.9015840" lon="106.8757923"/>
+  <node id="12229814886" lat="47.9019079" lon="106.8755368"/>
+  <node id="1241687327" lat="47.8969170" lon="106.8870138"/>
+  <node id="1255473498" lat="47.8965256" lon="106.8858965"/>
+  <node id="1255473516" lat="47.8961231" lon="106.8853964"/>
+  <node id="1255473530" lat="47.8963368" lon="106.8859568"/>
+  <node id="1255473556" lat="47.8962145" lon="106.8849987"/>
+  <node id="1706888003" lat="47.8969357" lon="106.8834024"/>
+  <node id="1706888016" lat="47.8966014" lon="106.8843717"/>
+  <node id="1706888021" lat="47.8962543" lon="106.8851131"/>
+  <node id="1706888040" lat="47.8964713" lon="106.8847750"/>
+  <node id="2775316296" lat="47.8961290" lon="106.8851582"/>
+  <node id="2775316313" lat="47.8964205" lon="106.8859712"/>
+  <node id="5817131249" lat="47.8956405" lon="106.8833017"/>
+  <node id="6365578842" lat="47.8967014" lon="106.8864085"/>
+  <node id="6365579349" lat="47.8969229" lon="106.8862440"/>
+  <node id="6574782634" lat="47.8960674" lon="106.8864383"/>
+  <node id="6574782635" lat="47.8965868" lon="106.8860711"/>
+  <node id="8887428487" lat="47.8969977" lon="106.8833494"/>
+  <node id="8887428488" lat="47.8969738" lon="106.8833617"/>
+  <node id="8887428489" lat="47.8969536" lon="106.8833759"/>
+  <node id="8887428490" lat="47.8969176" lon="106.8834415"/>
+  <node id="11121215323" lat="47.8959730" lon="106.8842544">
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals" v="signal"/>
+  </node>
+  <node id="11590929375" lat="47.8960993" lon="106.8852954"/>
+  <node id="11590929376" lat="47.8961055" lon="106.8852380"/>
+  <node id="12038653261" lat="47.8969014" lon="106.8827377"/>
+  <node id="13957753809" lat="47.8963780" lon="106.8859782"/>
+  <node id="13999323062" lat="47.8967342" lon="106.8865079"/>
+  <node id="14022679744" lat="47.8968050" lon="106.8863270">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="14022679746" lat="47.8968787" lon="106.8862760">
+    <tag k="barrier" v="lift_gate"/>
+  </node>
+  <node id="1701121340" lat="47.9011247" lon="106.8764052"/>
+  <node id="1701121341" lat="47.8994944" lon="106.8789788"/>
+  <node id="4388964039" lat="47.8985048" lon="106.8802156"/>
+  <node id="6365620510" lat="47.9010860" lon="106.8764666"/>
+  <node id="6582193570" lat="47.9003816" lon="106.8776045"/>
+  <node id="6582193576" lat="47.9000030" lon="106.8782215"/>
+  <node id="6582195820" lat="47.9013143" lon="106.8761218"/>
+  <node id="12021734927" lat="47.8988447" lon="106.8795658"/>
+  <node id="12021734928" lat="47.8982885" lon="106.8804767"/>
+  <node id="13276232965" lat="47.8985751" lon="106.8800199"/>
+  <node id="13276232966" lat="47.8984266" lon="106.8803326"/>
+  <node id="13276232967" lat="47.8984617" lon="106.8801382"/>
+  <node id="13276232968" lat="47.8983775" lon="106.8802710"/>
+  <node id="13276232969" lat="47.8989677" lon="106.8794059"/>
+  <node id="13276232970" lat="47.8990902" lon="106.8792924"/>
+  <node id="13276232971" lat="47.8995944" lon="106.8788721"/>
+  <node id="13276232972" lat="47.8997164" lon="106.8787009"/>
+  <node id="1241686705" lat="47.8971422" lon="106.8876790"/>
+  <node id="1241686745" lat="47.8971395" lon="106.8870364"/>
+  <node id="1241686849" lat="47.8972715" lon="106.8874078"/>
+  <node id="1706888013" lat="47.8972339" lon="106.8835632"/>
+  <node id="1706888036" lat="47.8970580" lon="106.8833408"/>
+  <node id="1706888042" lat="47.8971419" lon="106.8834076"/>
+  <node id="1706888252" lat="47.8972847" lon="106.8837529"/>
+  <node id="1706888261" lat="47.8972475" lon="106.8839104"/>
+  <node id="2775316351" lat="47.8970162" lon="106.8880442"/>
+  <node id="6574744945" lat="47.8972316" lon="106.8879321"/>
+  <node id="6574744963" lat="47.8974564" lon="106.8878136"/>
+  <node id="8007909976" lat="47.8973946" lon="106.8884217"/>
+  <node id="8305695350" lat="47.8971062" lon="106.8879765"/>
+  <node id="8887428476" lat="47.8972636" lon="106.8836349"/>
+  <node id="8887428477" lat="47.8972771" lon="106.8836842"/>
+  <node id="8887428478" lat="47.8972827" lon="106.8837177"/>
+  <node id="8887428479" lat="47.8972821" lon="106.8837883"/>
+  <node id="8887428480" lat="47.8972755" lon="106.8838281"/>
+  <node id="8887428481" lat="47.8972651" lon="106.8838684"/>
+  <node id="8887428482" lat="47.8971597" lon="106.8834327"/>
+  <node id="8887428483" lat="47.8971231" lon="106.8833853"/>
+  <node id="8887428484" lat="47.8971030" lon="106.8833670"/>
+  <node id="8887428485" lat="47.8970817" lon="106.8833517"/>
+  <node id="8887428486" lat="47.8970277" lon="106.8833406"/>
+  <node id="8887428491" lat="47.8972270" lon="106.8839373"/>
+  <node id="12038653264" lat="47.8970732" lon="106.8833478"/>
+  <node id="14022679734" lat="47.8973229" lon="106.8878880">
+    <tag k="crossing:markings" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="14022679735" lat="47.8970353" lon="106.8870258">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="14022679736" lat="47.8972097" lon="106.8875375">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="1423579028" lat="47.8979536" lon="106.8901004"/>
+  <node id="1706888170" lat="47.8980951" lon="106.8905300">
+    <tag k="bench" v="yes"/>
+    <tag k="bin" v="yes"/>
+    <tag k="bus" v="yes"/>
+    <tag k="highway" v="bus_stop"/>
+    <tag k="public_transport" v="platform"/>
+    <tag k="shelter" v="yes"/>
+  </node>
+  <node id="200777167" lat="47.9148899" lon="106.8911077">
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="1054352981" lat="47.9149972" lon="106.8911029">
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="name" v="Дөрвөн зам"/>
+  </node>
+  <node id="1054353105" lat="47.9150003" lon="106.8912970">
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="305120738" lat="47.9154807" lon="106.8985952"/>
+  <node id="1054352960" lat="47.9155821" lon="106.8985908"/>
+  <node id="4290727918" lat="47.9154709" lon="106.8984592">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="14006225981" lat="47.9154037" lon="106.8976620"/>
+  <node id="200778676" lat="47.9214248" lon="106.9003317">
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals" v="signal"/>
+  </node>
+  <node id="305119856" lat="47.9186584" lon="106.8983307">
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="950346736" lat="47.9217660" lon="106.8998716"/>
+  <node id="950346783" lat="47.9217436" lon="106.9008726"/>
+  <node id="950346856" lat="47.9218294" lon="106.9009498"/>
+  <node id="950346932" lat="47.9216250" lon="106.9010804"/>
+  <node id="950347195" lat="47.9211689" lon="106.8998373"/>
+  <node id="1477522782" lat="47.9215830" lon="106.9001793">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="1653176496" lat="47.9215795" lon="106.9006869"/>
+  <node id="1653176502" lat="47.9216719" lon="106.9012836"/>
+  <node id="1653176504" lat="47.9217274" lon="106.9011245"/>
+  <node id="1653176508" lat="47.9218836" lon="106.9009843"/>
+  <node id="1653176509" lat="47.9217014" lon="106.9011834"/>
+  <node id="1653176512" lat="47.9215642" lon="106.9005650">
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals" v="signal"/>
+  </node>
+  <node id="1653176526" lat="47.9216603" lon="106.9013772"/>
+  <node id="1707027309" lat="47.9212667" lon="106.9000967"/>
+  <node id="2496989315" lat="47.9214507" lon="106.9008483">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="2496989328" lat="47.9217659" lon="106.9010701">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="2496989330" lat="47.9217801" lon="106.9022022">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="2500811154" lat="47.9228620" lon="106.8990778"/>
+  <node id="2500811160" lat="47.9231466" lon="106.8988374"/>
+  <node id="3617523255" lat="47.9214694" lon="106.9001376"/>
+  <node id="3617523257" lat="47.9215494" lon="106.9003412"/>
+  <node id="3617523261" lat="47.9216330" lon="106.8999523"/>
+  <node id="3617523263" lat="47.9216438" lon="106.9007405"/>
+  <node id="3617523264" lat="47.9216570" lon="106.9000278"/>
+  <node id="3617523265" lat="47.9216849" lon="106.9012324"/>
+  <node id="3617523268" lat="47.9218083" lon="106.9010262"/>
+  <node id="3617523270" lat="47.9218595" lon="106.9009925"/>
+  <node id="3973275895" lat="47.9187437" lon="106.8984148"/>
+  <node id="3973275896" lat="47.9189643" lon="106.8985630"/>
+  <node id="6236417353" lat="47.9216134" lon="106.9000974"/>
+  <node id="8049208694" lat="47.9214717" lon="106.9013972"/>
+  <node id="11477340188" lat="47.9214623" lon="106.9011783"/>
+  <node id="12367709084" lat="47.9216980" lon="106.9008149">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="12367709087" lat="47.9215973" lon="106.9008405">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="12367709091" lat="47.9213345" lon="106.9001981">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="12367709093" lat="47.9214953" lon="106.9001083">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="13845388840" lat="47.9191050" lon="106.8985545"/>
+  <node id="13845388841" lat="47.9195750" lon="106.8988281"/>
+  <node id="13845388842" lat="47.9201637" lon="106.8991868"/>
+  <node id="13845388843" lat="47.9207933" lon="106.8995630"/>
+  <node id="13845388844" lat="47.9209933" lon="106.8996884"/>
+  <node id="14137260703" lat="47.9221158" lon="106.9010590"/>
+  <node id="14137260704" lat="47.9219765" lon="106.9010228"/>
+  <node id="14137260705" lat="47.9222515" lon="106.9010778"/>
+  <node id="14137260706" lat="47.9223593" lon="106.9010458"/>
+  <node id="750022388" lat="47.9246451" lon="106.8968833"/>
+  <node id="750022422" lat="47.9254538" lon="106.8969179"/>
+  <node id="1653181948" lat="47.9236043" lon="106.8983624"/>
+  <node id="1664667451" lat="47.9294509" lon="106.9017355"/>
+  <node id="1664667455" lat="47.9295405" lon="106.9018429"/>
+  <node id="2084990196" lat="47.9237840" lon="106.8981503"/>
+  <node id="2442759303" lat="47.9240182" lon="106.8978276"/>
+  <node id="3539077140" lat="47.9294835" lon="106.9017811"/>
+  <node id="4265853627" lat="47.9251984" lon="106.8960580"/>
+  <node id="4265853632" lat="47.9247904" lon="106.8966392"/>
+  <node id="4290728374" lat="47.9254018" lon="106.8967677"/>
+  <node id="6540676396" lat="47.9248917" lon="106.8964949"/>
+  <node id="6540676401" lat="47.9253652" lon="106.8966399"/>
+  <node id="9542883123" lat="47.9234145" lon="106.8985855"/>
+  <node id="10206859658" lat="47.9241703" lon="106.8976165"/>
+  <node id="10206859659" lat="47.9269315" lon="106.9018324"/>
+  <node id="10206859667" lat="47.9266486" lon="106.9007951"/>
+  <node id="10206859674" lat="47.9264675" lon="106.9002074"/>
+  <node id="10206859680" lat="47.9263371" lon="106.8997843"/>
+  <node id="10206859681" lat="47.9260133" lon="106.8987336"/>
+  <node id="10206859692" lat="47.9257704" lon="106.8979452"/>
+  <node id="12247643863" lat="47.9251203" lon="106.8961693">
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="12247643864" lat="47.9252554" lon="106.8962570">
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="12248076372" lat="47.9260229" lon="106.8987687">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="2084990584" lat="47.9306303" lon="106.9006445"/>
+  <node id="2084990594" lat="47.9307516" lon="106.9008289"/>
+  <node id="2084990650" lat="47.9312533" lon="106.9014532"/>
+  <node id="2084990704" lat="47.9317392" lon="106.9019785"/>
+  <node id="3596723925" lat="47.9308274" lon="106.9008841"/>
+  <node id="8693509000" lat="47.9325900" lon="106.9022786"/>
+  <node id="5860485910" lat="47.8907215" lon="106.9095700"/>
+  <node id="11048905048" lat="47.8923054" lon="106.9145058"/>
+  <node id="11048905050" lat="47.8923070" lon="106.9129598"/>
+  <node id="11048905051" lat="47.8920417" lon="106.9121451"/>
+  <node id="11048905052" lat="47.8917947" lon="106.9116856"/>
+  <node id="11048905053" lat="47.8913558" lon="106.9109753"/>
+  <node id="11048905054" lat="47.8909740" lon="106.9103342"/>
+  <node id="11048905055" lat="47.8909128" lon="106.9101764"/>
+  <node id="11048905056" lat="47.8909033" lon="106.9098156"/>
+  <node id="11048905057" lat="47.8909532" lon="106.9094775"/>
+  <node id="11048905058" lat="47.8909350" lon="106.9095838">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing:markings" v="zebra"/>
+    <tag k="crossing:signals" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="11170866121" lat="47.8922010" lon="106.9125149"/>
+  <node id="12090582957" lat="47.8908903" lon="106.9100075"/>
+  <node id="13808041027" lat="47.8922703" lon="106.9127341"/>
+  <node id="11048905041" lat="47.8925908" lon="106.9213768"/>
+  <node id="11048905042" lat="47.8925848" lon="106.9212178">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="11048905043" lat="47.8925550" lon="106.9205017"/>
+  <node id="11048905044" lat="47.8924896" lon="106.9194790"/>
+  <node id="11048905045" lat="47.8924158" lon="106.9185338"/>
+  <node id="11048905046" lat="47.8923825" lon="106.9175356"/>
+  <node id="11048905047" lat="47.8923795" lon="106.9165222"/>
+  <node id="14019796690" lat="47.8924058" lon="106.9182338">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="11048905039" lat="47.8927071" lon="106.9233023"/>
+  <node id="11048905040" lat="47.8926717" lon="106.9225027"/>
+  <node id="305121022" lat="47.9022075" lon="106.9105651"/>
+  <node id="1193607643" lat="47.9023485" lon="106.9105086"/>
+  <node id="1241687174" lat="47.9025575" lon="106.9110862"/>
+  <node id="5382334381" lat="47.9025397" lon="106.9110488"/>
+  <node id="5382334382" lat="47.9025309" lon="106.9110100"/>
+  <node id="5382334383" lat="47.9025259" lon="106.9109261"/>
+  <node id="5382334389" lat="47.9026564" lon="106.9107745"/>
+  <node id="5695726159" lat="47.9025180" lon="106.9112366"/>
+  <node id="5695726160" lat="47.9025301" lon="106.9111568"/>
+  <node id="5862390134" lat="47.9025886" lon="106.9107895"/>
+  <node id="5862390135" lat="47.9025555" lon="106.9108362"/>
+  <node id="5862390136" lat="47.9025398" lon="106.9108806"/>
+  <node id="5862390137" lat="47.9025256" lon="106.9109671"/>
+  <node id="5862390150" lat="47.9025422" lon="106.9128541"/>
+  <node id="5862390151" lat="47.9025556" lon="106.9128673"/>
+  <node id="5862390152" lat="47.9025744" lon="106.9129060"/>
+  <node id="5862390153" lat="47.9024779" lon="106.9127874"/>
+  <node id="5862390154" lat="47.9024836" lon="106.9128051"/>
+  <node id="5862390155" lat="47.9025022" lon="106.9128329"/>
+  <node id="5862390156" lat="47.9025141" lon="106.9128415"/>
+  <node id="5862390157" lat="47.9024919" lon="106.9128205"/>
+  <node id="5862390158" lat="47.9025270" lon="106.9128460"/>
+  <node id="5862390159" lat="47.9025666" lon="106.9128850"/>
+  <node id="5862390160" lat="47.9024749" lon="106.9127682"/>
+  <node id="9397052959" lat="47.9025767" lon="106.9129295"/>
+  <node id="9397052960" lat="47.9025771" lon="106.9131684"/>
+  <node id="10005876343" lat="47.9022825" lon="106.9106768">
+    <tag k="crossing:signals" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="10005876344" lat="47.9025712" lon="106.9108141">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="10005876346" lat="47.9025254" lon="106.9111876">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="11510077242" lat="47.9024615" lon="106.9109572"/>
+  <node id="281052169" lat="47.9063007" lon="106.9123423"/>
+  <node id="281052171" lat="47.9061171" lon="106.9139530"/>
+  <node id="281052349" lat="47.9064009" lon="106.9126853"/>
+  <node id="281052350" lat="47.9059768" lon="106.9141964"/>
+  <node id="281052351" lat="47.9056691" lon="106.9143266"/>
+  <node id="305769946" lat="47.9081409" lon="106.9116093">
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="305770221" lat="47.9092601" lon="106.9136736"/>
+  <node id="950346853" lat="47.9082440" lon="106.9116640">
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="1193607630" lat="47.9054675" lon="106.9120404"/>
+  <node id="1193607641" lat="47.9035653" lon="106.9110522"/>
+  <node id="1204976152" lat="47.9084490" lon="106.9117894"/>
+  <node id="1241686750" lat="47.9046363" lon="106.9115315"/>
+  <node id="1241686930" lat="47.9046550" lon="106.9115399"/>
+  <node id="1241686972" lat="47.9064953" lon="106.9118266"/>
+  <node id="1241687411" lat="47.9039106" lon="106.9112071"/>
+  <node id="1241687495" lat="47.9054836" lon="106.9119104"/>
+  <node id="1251077567" lat="47.9099675" lon="106.9127201"/>
+  <node id="1251077711" lat="47.9057807" lon="106.9143861"/>
+  <node id="1251077738" lat="47.9091137" lon="106.9121989"/>
+  <node id="1251077933" lat="47.9094647" lon="106.9124154"/>
+  <node id="1270395970" lat="47.9065046" lon="106.9121642"/>
+  <node id="2699995788" lat="47.9097304" lon="106.9125764"/>
+  <node id="5194484770" lat="47.9062142" lon="106.9135847"/>
+  <node id="5862390132" lat="47.9061735" lon="106.9123551"/>
+  <node id="5862390133" lat="47.9061933" lon="106.9122344"/>
+  <node id="6210968584" lat="47.9064704" lon="106.9116656"/>
+  <node id="6210968786" lat="47.9065079" lon="106.9119671"/>
+  <node id="6210968787" lat="47.9065104" lon="106.9120410"/>
+  <node id="6210968788" lat="47.9065046" lon="106.9119002"/>
+  <node id="6210968789" lat="47.9064848" lon="106.9117488"/>
+  <node id="6210968791" lat="47.9063893" lon="106.9114974"/>
+  <node id="6210968796" lat="47.9061739" lon="106.9137524"/>
+  <node id="6210968797" lat="47.9061526" lon="106.9138347"/>
+  <node id="6210968798" lat="47.9061930" lon="106.9136716"/>
+  <node id="6210968799" lat="47.9060508" lon="106.9140850"/>
+  <node id="6210968800" lat="47.9060782" lon="106.9140344"/>
+  <node id="6210968801" lat="47.9060134" lon="106.9141463"/>
+  <node id="6210968802" lat="47.9058785" lon="106.9143003"/>
+  <node id="6210968803" lat="47.9059310" lon="106.9142500"/>
+  <node id="6210968808" lat="47.9058378" lon="106.9143414"/>
+  <node id="9002741753" lat="47.9064036" lon="106.9119125"/>
+  <node id="9002741754" lat="47.9063833" lon="106.9116622"/>
+  <node id="9002741755" lat="47.9063987" lon="106.9117947"/>
+  <node id="9002741756" lat="47.9064070" lon="106.9120366"/>
+  <node id="9002741757" lat="47.9064018" lon="106.9121151"/>
+  <node id="9002741758" lat="47.9063855" lon="106.9122351"/>
+  <node id="9002741759" lat="47.9060734" lon="106.9137332"/>
+  <node id="9002741760" lat="47.9060325" lon="106.9138511"/>
+  <node id="9002741761" lat="47.9059685" lon="106.9139832"/>
+  <node id="9002741762" lat="47.9058881" lon="106.9140893"/>
+  <node id="9002741763" lat="47.9057924" lon="106.9142076"/>
+  <node id="9002741764" lat="47.9057336" lon="106.9142740"/>
+  <node id="10006016924" lat="47.9083440" lon="106.9117251">
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="12811675811" lat="47.9062915" lon="106.9126864"/>
+  <node id="13807739999" lat="47.9046609" lon="106.9116775"/>
+  <node id="13807749804" lat="47.9041253" lon="106.9114366"/>
+  <node id="13853085450" lat="47.9088318" lon="106.9120252"/>
+  <node id="14127966608" lat="47.9046775" lon="106.9142340"/>
+  <node id="14127966609" lat="47.9048079" lon="106.9143467"/>
+  <node id="14127966610" lat="47.9049176" lon="106.9144258"/>
+  <node id="14127966611" lat="47.9050713" lon="106.9144955"/>
+  <node id="14127966612" lat="47.9051855" lon="106.9145291"/>
+  <node id="14127966613" lat="47.9053122" lon="106.9145344"/>
+  <node id="14127966614" lat="47.9054489" lon="106.9145210"/>
+  <node id="14127966615" lat="47.9055927" lon="106.9144821"/>
+  <node id="14127966616" lat="47.9057011" lon="106.9144327"/>
+  <node id="14127966617" lat="47.9045603" lon="106.9140949"/>
+  <node id="14255924025" lat="47.9096087" lon="106.9125026"/>
+  <node id="1241686840" lat="47.9032899" lon="106.9278587"/>
+  <node id="1241687289" lat="47.9032721" lon="106.9279983"/>
+  <node id="1243618999" lat="47.9032845" lon="106.9281394"/>
+  <node id="1772212185" lat="47.9033183" lon="106.9282537"/>
+  <node id="7885702088" lat="47.9030449" lon="106.9283823"/>
+  <node id="7885702107" lat="47.9033374" lon="106.9282984">
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals" v="signal"/>
+  </node>
+  <node id="9932910359" lat="47.9032959" lon="106.9281779">
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="9932910360" lat="47.9031915" lon="106.9283344">
+    <tag k="button_operated" v="no"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="crossing:signals" v="yes"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="traffic_signals:sound" v="no"/>
+    <tag k="traffic_signals:vibration" v="no"/>
+  </node>
+  <node id="1193607640" lat="47.9044678" lon="106.9266897"/>
+  <node id="1227024133" lat="47.9043220" lon="106.9269962"/>
+  <node id="1243618862" lat="47.9046051" lon="106.9268775"/>
+  <node id="1243618917" lat="47.9044630" lon="106.9269159"/>
+  <node id="1243618950" lat="47.9045307" lon="106.9268038"/>
+  <node id="1243619115" lat="47.9047429" lon="106.9266571"/>
+  <node id="1243619134" lat="47.9047297" lon="106.9269900"/>
+  <node id="1243619169" lat="47.9048031" lon="106.9271444"/>
+  <node id="1243619201" lat="47.9047216" lon="106.9267426"/>
+  <node id="1268520363" lat="47.9046700" lon="106.9268236"/>
+  <node id="1268520439" lat="47.9067913" lon="106.9275979"/>
+  <node id="6124466225" lat="47.9082826" lon="106.9262597"/>
+  <node id="6484694471" lat="47.9067556" lon="106.9272998"/>
+  <node id="7984462174" lat="47.9068704" lon="106.9273204"/>
+  <node id="7984492197" lat="47.9068290" lon="106.9274120"/>
+  <node id="9043521115" lat="47.9067902" lon="106.9274375"/>
+  <node id="9214384907" lat="47.9082939" lon="106.9256781"/>
+  <node id="9324463945" lat="47.9091945" lon="106.9252218"/>
+  <node id="9324463947" lat="47.9085303" lon="106.9256721"/>
+  <node id="9932900439" lat="47.9092680" lon="106.9254395"/>
+  <node id="9932900440" lat="47.9090994" lon="106.9255675"/>
+  <node id="9932900444" lat="47.9090276" lon="106.9253495"/>
+  <node id="9932900445" lat="47.9096392" lon="106.9251881"/>
+  <node id="9932910799" lat="47.9067825" lon="106.9277742"/>
+  <node id="12229841049" lat="47.9083957" lon="106.9256974"/>
+  <node id="12229841059" lat="47.9084865" lon="106.9256803">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="12229841060" lat="47.9084969" lon="106.9259737">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="12229841087" lat="47.9069547" lon="106.9271781"/>
+  <node id="12229841096" lat="47.9067906" lon="106.9274859">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="12229841097" lat="47.9068155" lon="106.9274788">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="12229841100" lat="47.9083349" lon="106.9260670"/>
+  <node id="12357595083" lat="47.9084339" lon="106.9260218"/>
+  <node id="12378342773" lat="47.9089679" lon="106.9256627"/>
+  <node id="5862396498" lat="47.9024256" lon="106.9286005"/>
+  <node id="3792265702" lat="47.9068140" lon="106.9303142"/>
+  <node id="3792265703" lat="47.9074982" lon="106.9303029"/>
+  <node id="5862396460" lat="47.9067501" lon="106.9285462"/>
+  <node id="9932910373" lat="47.9068124" lon="106.9302539">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="9932921665" lat="47.9068382" lon="106.9303137"/>
+  <node id="11328669713" lat="47.9074276" lon="106.9303041"/>
+  <node id="11601608024" lat="47.9067785" lon="106.9294061"/>
+  <node id="2468908663" lat="47.9084931" lon="106.9416070"/>
+  <node id="2468908664" lat="47.9081023" lon="106.9415928"/>
+  <node id="3900858870" lat="47.9090057" lon="106.9410391"/>
+  <node id="3900858871" lat="47.9089661" lon="106.9410606"/>
+  <node id="3900858872" lat="47.9089517" lon="106.9412108"/>
+  <node id="3900858873" lat="47.9089645" lon="106.9415987"/>
+  <node id="3900861683" lat="47.9098267" lon="106.9409698"/>
+  <node id="3900861689" lat="47.9091891" lon="106.9410174"/>
+  <node id="9078359255" lat="47.9095666" lon="106.9409754"/>
+  <node id="9078359256" lat="47.9099854" lon="106.9410499"/>
+  <node id="9266052774" lat="47.9101043" lon="106.9410770"/>
+  <node id="9337255042" lat="47.9081718" lon="106.9415969">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="10690938721" lat="47.9088031" lon="106.9416027"/>
+  <node id="11680790116" lat="47.9081981" lon="106.9415992"/>
+  <node id="11680790130" lat="47.9083435" lon="106.9416023"/>
+  <node id="13380507114" lat="47.9082404" lon="106.9415990"/>
+  <node id="13826401152" lat="47.9084479" lon="106.9416056"/>
+  <node id="305120894" lat="47.9101245" lon="106.9153057"/>
+  <node id="305120895" lat="47.9107906" lon="106.9143564">
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="crossing:signals" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="480748221" lat="47.9131918" lon="106.9151615">
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="restriction" v="no_right_turn"/>
+    <tag k="traffic_signals" v="signal"/>
+    <tag k="traffic_signals:direction" v="both"/>
+  </node>
+  <node id="621116815" lat="47.9106431" lon="106.9131835"/>
+  <node id="621116817" lat="47.9107330" lon="106.9136611"/>
+  <node id="947444035" lat="47.9105509" lon="106.9146250"/>
+  <node id="1241686779" lat="47.9106816" lon="106.9140699">
+    <tag k="crossing" v="marked"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="1241686886" lat="47.9105458" lon="106.9144845">
+    <tag k="crossing" v="marked"/>
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="1241686928" lat="47.9104624" lon="106.9142130"/>
+  <node id="1241687140" lat="47.9106092" lon="106.9145164">
+    <tag k="crossing" v="marked"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="1241687183" lat="47.9106896" lon="106.9139080"/>
+  <node id="1241687491" lat="47.9106399" lon="106.9140507">
+    <tag k="crossing" v="marked"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="1243618892" lat="47.9128686" lon="106.9132028"/>
+  <node id="1243618914" lat="47.9116076" lon="106.9147058"/>
+  <node id="1243619060" lat="47.9130233" lon="106.9151117"/>
+  <node id="1243619066" lat="47.9115020" lon="106.9131518"/>
+  <node id="1251077603" lat="47.9103716" lon="106.9129666"/>
+  <node id="1251077639" lat="47.9102647" lon="106.9128966"/>
+  <node id="1251077783" lat="47.9116215" lon="106.9145380">
+    <tag k="crossing" v="unmarked"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="crossing:markings" v="no"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="tactile_paving" v="no"/>
+  </node>
+  <node id="1252356877" lat="47.9115169" lon="106.9134116"/>
+  <node id="1252356900" lat="47.9106121" lon="106.9140965"/>
+  <node id="1252356933" lat="47.9107048" lon="106.9141599"/>
+  <node id="1252357000" lat="47.9107249" lon="106.9133103"/>
+  <node id="1252357037" lat="47.9107513" lon="106.9134418"/>
+  <node id="1255473507" lat="47.9131332" lon="106.9131695"/>
+  <node id="1731587932" lat="47.9107544" lon="106.9135080"/>
+  <node id="1731587992" lat="47.9119845" lon="106.9148202"/>
+  <node id="2541224746" lat="47.9105167" lon="106.9143714"/>
+  <node id="2541224750" lat="47.9105679" lon="106.9141371"/>
+  <node id="2541224755" lat="47.9106743" lon="106.9144429"/>
+  <node id="2541224761" lat="47.9107387" lon="106.9142325"/>
+  <node id="2942887681" lat="47.9130088" lon="106.9149335">
+    <tag k="crossing" v="unmarked"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="crossing:markings" v="no"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="tactile_paving" v="no"/>
+  </node>
+  <node id="3946861544" lat="47.9102927" lon="106.9152576"/>
+  <node id="3946861546" lat="47.9104384" lon="106.9150993"/>
+  <node id="4296330934" lat="47.9113833" lon="106.9146210"/>
+  <node id="4296330935" lat="47.9137522" lon="106.9153233">
+    <tag k="crossing" v="marked"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="tactile_paving" v="no"/>
+  </node>
+  <node id="8047231634" lat="47.9131961" lon="106.9153198">
+    <tag k="button_operated" v="no"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="crossing:signals" v="yes"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="tactile_paving" v="no"/>
+    <tag k="traffic_signals:sound" v="no"/>
+    <tag k="traffic_signals:vibration" v="no"/>
+  </node>
+  <node id="8995108307" lat="47.9136679" lon="106.9152985">
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals" v="pedestrian_crossing"/>
+    <tag k="traffic_signals:direction" v="backward"/>
+  </node>
+  <node id="8995108308" lat="47.9138332" lon="106.9153471">
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals" v="signal"/>
+    <tag k="traffic_signals:direction" v="forward"/>
+  </node>
+  <node id="9090216781" lat="47.9131234" lon="106.9131719"/>
+  <node id="11382849262" lat="47.9128790" lon="106.9133107"/>
+  <node id="11416752889" lat="47.9129956" lon="106.9146970"/>
+  <node id="11416752898" lat="47.9132011" lon="106.9153893"/>
+  <node id="11597365004" lat="47.9116163" lon="106.9143893"/>
+  <node id="11640648496" lat="47.9105471" lon="106.9146410"/>
+  <node id="11715715876" lat="47.9139508" lon="106.9153837"/>
+  <node id="12071971985" lat="47.9105890" lon="106.9131372"/>
+  <node id="13098901035" lat="47.9116125" lon="106.9142793"/>
+  <node id="13098901043" lat="47.9129720" lon="106.9142760"/>
+  <node id="14366302089" lat="47.9105541" lon="106.9131073"/>
+  <node id="281051925" lat="47.9218989" lon="106.9060692"/>
+  <node id="363410761" lat="47.9219493" lon="106.9066627"/>
+  <node id="950346763" lat="47.9219763" lon="106.9076631">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="950346785" lat="47.9221783" lon="106.9068710">
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="crossing:signals" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="950346870" lat="47.9221994" lon="106.9079018"/>
+  <node id="950347072" lat="47.9219816" lon="106.9079089"/>
+  <node id="1204976158" lat="47.9216781" lon="106.9037584"/>
+  <node id="1204976215" lat="47.9220888" lon="106.9054902"/>
+  <node id="1204976257" lat="47.9219314" lon="106.9037184"/>
+  <node id="1707027312" lat="47.9218322" lon="106.9026721"/>
+  <node id="1897728625" lat="47.9215748" lon="106.9026340"/>
+  <node id="2447741700" lat="47.9217033" lon="106.9040303"/>
+  <node id="2447741703" lat="47.9217911" lon="106.9048736"/>
+  <node id="2496989318" lat="47.9215489" lon="106.9023450">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="2496989335" lat="47.9219637" lon="106.9068934">
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="crossing:signals" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="2496989348" lat="47.9221947" lon="106.9076515">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="2498087314" lat="47.9222175" lon="106.9088388"/>
+  <node id="2521956070" lat="47.9221901" lon="106.9073050"/>
+  <node id="3617523269" lat="47.9218558" lon="106.9054423">
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="crossing:signals" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="3617523280" lat="47.9220810" lon="106.9054021">
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="crossing:signals" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="3948989657" lat="47.9221596" lon="106.9065850"/>
+  <node id="6872256184" lat="47.9219500" lon="106.9039105"/>
+  <node id="9157264489" lat="47.9221904" lon="106.9073296"/>
+  <node id="551369575" lat="47.9180832" lon="106.9099100"/>
+  <node id="551369581" lat="47.9182266" lon="106.9117102"/>
+  <node id="750022358" lat="47.9186026" lon="106.9116379"/>
+  <node id="950346927" lat="47.9180572" lon="106.9117464"/>
+  <node id="1252356888" lat="47.9187734" lon="106.9118698"/>
+  <node id="1252357030" lat="47.9187493" lon="106.9116145"/>
+  <node id="1270395992" lat="47.9172022" lon="106.9112640"/>
+  <node id="1396114302" lat="47.9219988" lon="106.9098865"/>
+  <node id="1707027391" lat="47.9215238" lon="106.9110938"/>
+  <node id="1707027459" lat="47.9214748" lon="106.9104542"/>
+  <node id="1707947327" lat="47.9173662" lon="106.9118660"/>
+  <node id="1732841349" lat="47.9215619" lon="106.9110878"/>
+  <node id="1732841379" lat="47.9211120" lon="106.9117920"/>
+  <node id="1732841417" lat="47.9215634" lon="106.9117035"/>
+  <node id="1868250514" lat="47.9215048" lon="106.9108042"/>
+  <node id="2495799132" lat="47.9211537" lon="106.9133762"/>
+  <node id="2496989340" lat="47.9219971" lon="106.9097703">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="2496989350" lat="47.9222322" lon="106.9097703">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="2498065861" lat="47.9173306" lon="106.9114059"/>
+  <node id="2498065862" lat="47.9173407" lon="106.9115959">
+    <tag k="crossing:island" v="no"/>
+    <tag k="crossing:markings" v="no"/>
+    <tag k="crossing:signals" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="2498065873" lat="47.9182062" lon="106.9114422">
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="crossing:signals" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="2498065877" lat="47.9187837" lon="106.9120162"/>
+  <node id="2498065878" lat="47.9188323" lon="106.9125754"/>
+  <node id="2498087309" lat="47.9220095" lon="106.9106966">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="2498087315" lat="47.9222360" lon="106.9106755">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="2498110355" lat="47.9211466" lon="106.9128338"/>
+  <node id="2916130737" lat="47.9173057" lon="106.9113262"/>
+  <node id="2916130738" lat="47.9172832" lon="106.9112873"/>
+  <node id="3973275909" lat="47.9215752" lon="106.9113436"/>
+  <node id="3973275910" lat="47.9215816" lon="106.9116580"/>
+  <node id="6236425319" lat="47.9221308" lon="106.9109509">
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals" v="signal"/>
+  </node>
+  <node id="9298575128" lat="47.9211047" lon="106.9118570"/>
+  <node id="9313497473" lat="47.9214945" lon="106.9105698"/>
+  <node id="10609583268" lat="47.9213802" lon="106.9117322"/>
+  <node id="281051608" lat="47.9140818" lon="106.9218262">
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals" v="signal"/>
+  </node>
+  <node id="623713900" lat="47.9155494" lon="106.9169671"/>
+  <node id="623713910" lat="47.9155263" lon="106.9158343"/>
+  <node id="1055337888" lat="47.9162302" lon="106.9202815"/>
+  <node id="1241686762" lat="47.9157752" lon="106.9154775"/>
+  <node id="1241686844" lat="47.9164361" lon="106.9161341"/>
+  <node id="1241687100" lat="47.9158687" lon="106.9159506"/>
+  <node id="1245746484" lat="47.9166192" lon="106.9167090">
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="1251352656" lat="47.9142851" lon="106.9154799"/>
+  <node id="1264935125" lat="47.9148569" lon="106.9156357"/>
+  <node id="1707947183" lat="47.9154330" lon="106.9162184"/>
+  <node id="2498049475" lat="47.9151320" lon="106.9210955"/>
+  <node id="2498049503" lat="47.9153290" lon="106.9209636"/>
+  <node id="2498049527" lat="47.9162236" lon="106.9205419"/>
+  <node id="2521595937" lat="47.9154486" lon="106.9163480"/>
+  <node id="2694332789" lat="47.9132249" lon="106.9157224"/>
+  <node id="2942887935" lat="47.9154186" lon="106.9158012"/>
+  <node id="2942887940" lat="47.9154098" lon="106.9158691"/>
+  <node id="2942887944" lat="47.9154049" lon="106.9159370"/>
+  <node id="2942887945" lat="47.9154059" lon="106.9159958">
+    <tag k="crossing" v="marked"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="3612052564" lat="47.9138803" lon="106.9219819"/>
+  <node id="3904550651" lat="47.9162014" lon="106.9201326">
+    <tag k="crossing:island" v="no"/>
+    <tag k="crossing:signals" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="3952791650" lat="47.9166420" lon="106.9164532"/>
+  <node id="3980900522" lat="47.9158693" lon="106.9184084"/>
+  <node id="4265873087" lat="47.9156304" lon="106.9173237"/>
+  <node id="6514199912" lat="47.9166279" lon="106.9165662"/>
+  <node id="8420678188" lat="47.9163951" lon="106.9161191">
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="8995115031" lat="47.9142555" lon="106.9217054">
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="8995115033" lat="47.9139503" lon="106.9219278">
+    <tag k="button_operated" v="no"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="traffic_signals:sound" v="no"/>
+    <tag k="traffic_signals:vibration" v="no"/>
+  </node>
+  <node id="10275131587" lat="47.9156875" lon="106.9175828"/>
+  <node id="10275131596" lat="47.9160242" lon="106.9191356"/>
+  <node id="12115397014" lat="47.9149598" lon="106.9212217"/>
+  <node id="13200695303" lat="47.9146822" lon="106.9214085"/>
+  <node id="14041532300" lat="47.9159142" lon="106.9185966"/>
+  <node id="281051732" lat="47.9120087" lon="106.9233477">
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="1054352817" lat="47.9144745" lon="106.9251480"/>
+  <node id="1653005018" lat="47.9147219" lon="106.9271668"/>
+  <node id="1707947092" lat="47.9143116" lon="106.9238517"/>
+  <node id="1707947372" lat="47.9130405" lon="106.9226108"/>
+  <node id="2498049310" lat="47.9140775" lon="106.9222049"/>
+  <node id="2498049344" lat="47.9143694" lon="106.9242764"/>
+  <node id="6127650869" lat="47.9116761" lon="106.9233969"/>
+  <node id="6127650872" lat="47.9118640" lon="106.9233897"/>
+  <node id="7885702091" lat="47.9112358" lon="106.9238335"/>
+  <node id="8995092983" lat="47.9140622" lon="106.9219981"/>
+  <node id="8995092994" lat="47.9140656" lon="106.9220448">
+    <tag k="button_operated" v="no"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="traffic_signals:sound" v="no"/>
+    <tag k="traffic_signals:vibration" v="no"/>
+  </node>
+  <node id="9427235364" lat="47.9119327" lon="106.9233029"/>
+  <node id="9932898497" lat="47.9120632" lon="106.9236860"/>
+  <node id="10006064451" lat="47.9121156" lon="106.9232755">
+    <tag k="crossing" v="marked"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="11107038387" lat="47.9127447" lon="106.9228234"/>
+  <node id="11596817233" lat="47.9129496" lon="106.9226761"/>
+  <node id="12115397023" lat="47.9145820" lon="106.9260251"/>
+  <node id="12115397030" lat="47.9145725" lon="106.9259480"/>
+  <node id="12115397035" lat="47.9144942" lon="106.9253090"/>
+  <node id="12229841031" lat="47.9119117" lon="106.9235594"/>
+  <node id="12229841032" lat="47.9120026" lon="106.9235866">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="12229859706" lat="47.9120444" lon="106.9235652">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="13200691294" lat="47.9146514" lon="106.9265913"/>
+  <node id="13231380427" lat="47.9146726" lon="106.9267640"/>
+  <node id="13843013280" lat="47.9118028" lon="106.9233361"/>
+  <node id="13843013281" lat="47.9119744" lon="106.9233133"/>
+  <node id="13843031640" lat="47.9119803" lon="106.9235634"/>
+  <node id="13843031641" lat="47.9119520" lon="106.9235513"/>
+  <node id="14014249274" lat="47.9131667" lon="106.9225163">
+    <tag k="bus" v="yes"/>
+    <tag k="public_transport" v="stop_position"/>
+  </node>
+  <node id="1054352912" lat="47.9171997" lon="106.9197487">
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="1270396026" lat="47.9166892" lon="106.9162294">
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="2499084182" lat="47.9223817" lon="106.9203436"/>
+  <node id="2499240111" lat="47.9168442" lon="106.9200739"/>
+  <node id="2513512815" lat="47.9168456" lon="106.9162735">
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="3911981611" lat="47.9171210" lon="106.9198606">
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="3952791652" lat="47.9167433" lon="106.9159509"/>
+  <node id="4296330976" lat="47.9169512" lon="106.9187434"/>
+  <node id="7266415033" lat="47.9224813" lon="106.9216777"/>
+  <node id="8420542699" lat="47.9170748" lon="106.9195073">
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="8420678184" lat="47.9167550" lon="106.9156501">
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="tactile_paving" v="no"/>
+  </node>
+  <node id="8995093054" lat="47.9170240" lon="106.9199748">
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="8995093057" lat="47.9172319" lon="106.9200508">
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="10786491810" lat="47.9224645" lon="106.9214660"/>
+  <node id="14002450298" lat="47.9169757" lon="106.9200343"/>
+  <node id="14002450300" lat="47.9222803" lon="106.9191076"/>
+  <node id="280742383" lat="47.9225730" lon="106.9229064">
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="1204976237" lat="47.9227630" lon="106.9228612">
+    <tag k="button_operated" v="no"/>
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="crossing:signals" v="yes"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="traffic_signals:sound" v="no"/>
+    <tag k="traffic_signals:vibration" v="no"/>
+  </node>
+  <node id="2499012907" lat="47.9225520" lon="106.9226233">
+    <tag k="button_operated" v="no"/>
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="crossing:signals" v="yes"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="traffic_signals:sound" v="no"/>
+    <tag k="traffic_signals:vibration" v="no"/>
+  </node>
+  <node id="3912758529" lat="47.9225401" lon="106.9224644"/>
+  <node id="2086224554" lat="47.9274877" lon="106.9036405"/>
+  <node id="2086224559" lat="47.9280388" lon="106.9052968"/>
+  <node id="2498203595" lat="47.9270896" lon="106.9036991"/>
+  <node id="2531768655" lat="47.9279752" lon="106.9052285"/>
+  <node id="2677043322" lat="47.9277046" lon="106.9043810"/>
+  <node id="3617523292" lat="47.9272434" lon="106.9039806"/>
+  <node id="3617523594" lat="47.9273154" lon="106.9039914"/>
+  <node id="13533679509" lat="47.9278527" lon="106.9048826"/>
+  <node id="200777982" lat="47.9259831" lon="106.9147847">
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="4290728381" lat="47.9260003" lon="106.9150408"/>
+  <node id="1664667499" lat="47.9301851" lon="106.9024558"/>
+  <node id="1664667527" lat="47.9311968" lon="106.9033768"/>
+  <node id="2084990819" lat="47.9334450" lon="106.9025928"/>
+  <node id="3541230393" lat="47.9312642" lon="106.9034339"/>
+  <node id="3541230394" lat="47.9312808" lon="106.9034741"/>
+  <node id="305773904" lat="47.9262190" lon="106.9177125">
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="319634912" lat="47.9254191" lon="106.9208675"/>
+  <node id="1652995415" lat="47.9258510" lon="106.9200639"/>
+  <node id="2498100450" lat="47.9261362" lon="106.9166910"/>
+  <node id="2498171444" lat="47.9262083" lon="106.9175612">
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="2498171446" lat="47.9262362" lon="106.9179334">
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="2498171448" lat="47.9263075" lon="106.9187680"/>
+  <node id="2498182659" lat="47.9260577" lon="106.9157492"/>
+  <node id="2499019812" lat="47.9250592" lon="106.9215201"/>
+  <node id="2513512581" lat="47.9262726" lon="106.9191732"/>
+  <node id="2513556396" lat="47.9262995" lon="106.9189783"/>
+  <node id="3952791767" lat="47.9261658" lon="106.9194936"/>
+  <node id="9981960757" lat="47.9261616" lon="106.9169978"/>
+  <node id="9981966955" lat="47.9261850" lon="106.9172798"/>
+  <node id="11968993703" lat="47.9261303" lon="106.9166197"/>
+  <node id="13830326564" lat="47.9255286" lon="106.9206637"/>
+  <node id="1204976113" lat="47.9242872" lon="106.9225695"/>
+  <node id="3667241352" lat="47.9246481" lon="106.9222517"/>
+  <node id="3891698048" lat="47.9235996" lon="106.9227019"/>
+  <node id="3952791761" lat="47.9241578" lon="106.9226059"/>
+  <node id="3952791762" lat="47.9244127" lon="106.9224953"/>
+  <node id="3952791763" lat="47.9245369" lon="106.9223962"/>
+  <node id="5099654734" lat="47.9297543" lon="106.9268990"/>
+  <node id="5099654735" lat="47.9294748" lon="106.9266933"/>
+  <node id="5099654736" lat="47.9291867" lon="106.9266348"/>
+  <node id="5099654739" lat="47.9296374" lon="106.9265366">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="5099654740" lat="47.9295740" lon="106.9265780"/>
+  <node id="5099654741" lat="47.9294337" lon="106.9266072"/>
+  <node id="5099654742" lat="47.9293314" lon="106.9266201"/>
+  <node id="5171766270" lat="47.9293518" lon="106.9266620"/>
+  <node id="5171766272" lat="47.9296789" lon="106.9268256">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="5171766273" lat="47.9295855" lon="106.9267505"/>
+  <node id="11596616556" lat="47.9290478" lon="106.9266571"/>
+  <node id="280742186" lat="47.9298156" lon="106.9269708"/>
+  <node id="2086204738" lat="47.9313461" lon="106.9229343"/>
+  <node id="2086204740" lat="47.9313924" lon="106.9273801"/>
+  <node id="2086204747" lat="47.9314923" lon="106.9247205"/>
+  <node id="2086204920" lat="47.9348036" lon="106.9272735"/>
+  <node id="2086204945" lat="47.9349812" lon="106.9271612"/>
+  <node id="2086204963" lat="47.9351350" lon="106.9270435"/>
+  <node id="2086204972" lat="47.9354219" lon="106.9267789"/>
+  <node id="2086205032" lat="47.9356614" lon="106.9264892"/>
+  <node id="2086205059" lat="47.9359808" lon="106.9259557"/>
+  <node id="2086205100" lat="47.9362114" lon="106.9253884"/>
+  <node id="2087765348" lat="47.9358166" lon="106.9262633"/>
+  <node id="2480164773" lat="47.9314482" lon="106.9259123"/>
+  <node id="2480164779" lat="47.9314422" lon="106.9239657"/>
+  <node id="2480164885" lat="47.9327642" lon="106.9274789"/>
+  <node id="2490654921" lat="47.9313913" lon="106.9273629">
+    <tag k="amenity" v="parking"/>
+    <tag k="name" v="Зогсоол"/>
+    <tag k="parking" v="surface"/>
+  </node>
+  <node id="2531768712" lat="47.9299591" lon="106.9281593"/>
+  <node id="3896135675" lat="47.9332570" lon="106.9275175"/>
+  <node id="3900324890" lat="47.9339390" lon="106.9275432"/>
+  <node id="3908852629" lat="47.9314473" lon="106.9252947"/>
+  <node id="3908856947" lat="47.9313974" lon="106.9271839"/>
+  <node id="3913973412" lat="47.9303304" lon="106.9272902"/>
+  <node id="4511162564" lat="47.9314293" lon="106.9256093"/>
+  <node id="5171766260" lat="47.9300168" lon="106.9271716"/>
+  <node id="5171766261" lat="47.9300977" lon="106.9272226"/>
+  <node id="5171766262" lat="47.9301714" lon="106.9272495"/>
+  <node id="5171766263" lat="47.9299554" lon="106.9278453"/>
+  <node id="5171766268" lat="47.9299431" lon="106.9274372"/>
+  <node id="5171766269" lat="47.9299224" lon="106.9270930"/>
+  <node id="6236483691" lat="47.9345333" lon="106.9274137"/>
+  <node id="6236483692" lat="47.9341830" lon="106.9275073"/>
+  <node id="8613936983" lat="47.9361049" lon="106.9256659"/>
+  <node id="8613936984" lat="47.9359029" lon="106.9261126"/>
+  <node id="8613936985" lat="47.9352805" lon="106.9269158"/>
+  <node id="8613936986" lat="47.9345954" lon="106.9273819"/>
+  <node id="8679930266" lat="47.9362729" lon="106.9252099"/>
+  <node id="9337344114" lat="47.9324694" lon="106.9274577"/>
+  <node id="9337361918" lat="47.9314434" lon="106.9260327"/>
+  <node id="9337377348" lat="47.9314822" lon="106.9249541"/>
+  <node id="11591124220" lat="47.9318609" lon="106.9274139"/>
+  <node id="11591126758" lat="47.9331642" lon="106.9275102"/>
+  <node id="11677322495" lat="47.9314674" lon="106.9273855"/>
+  <node id="12272542452" lat="47.9348780" lon="106.9272264"/>
+  <node id="13022146389" lat="47.9326228" lon="106.9274687"/>
+  <node id="13022182465" lat="47.9361944" lon="106.9254326"/>
+  <node id="13830290898" lat="47.9325278" lon="106.9274619"/>
+  <node id="13830335801" lat="47.9323875" lon="106.9274518"/>
+  <node id="13830335805" lat="47.9321394" lon="106.9274339"/>
+  <node id="13830335806" lat="47.9322679" lon="106.9274432"/>
+  <node id="14041343135" lat="47.9297850" lon="106.9266057">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="3900858869" lat="47.9101782" lon="106.9410790"/>
+  <node id="1204976291" lat="47.9230644" lon="106.9301668"/>
+  <node id="8844570732" lat="47.9231842" lon="106.9312057"/>
+  <node id="724919561" lat="47.9296722" lon="106.9314366"/>
+  <node id="1712420661" lat="47.9296123" lon="106.9349135"/>
+  <node id="2087765343" lat="47.9296849" lon="106.9313437"/>
+  <node id="5476898737" lat="47.9233646" lon="106.9323909"/>
+  <node id="6030011272" lat="47.9232966" lon="106.9301501"/>
+  <node id="6403492796" lat="47.9233827" lon="106.9326537"/>
+  <node id="8435794831" lat="47.9233281" lon="106.9312668"/>
+  <node id="8844570729" lat="47.9232661" lon="106.9317984"/>
+  <node id="9934201972" lat="47.9297329" lon="106.9348526"/>
+  <node id="9934347336" lat="47.9296357" lon="106.9349018"/>
+  <node id="2488976497" lat="47.9288075" lon="106.9361717"/>
+  <node id="2531768685" lat="47.9291162" lon="106.9352970">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="3952791775" lat="47.9293305" lon="106.9351202"/>
+  <node id="5472989220" lat="47.9290087" lon="106.9353853"/>
+  <node id="5472991321" lat="47.9287833" lon="106.9362776"/>
+  <node id="5472991322" lat="47.9286068" lon="106.9370101"/>
+  <node id="5472991324" lat="47.9278824" lon="106.9396606"/>
+  <node id="2095214800" lat="47.9307543" lon="106.9342968"/>
+  <node id="2095214804" lat="47.9311768" lon="106.9340787"/>
+  <node id="2095214806" lat="47.9316337" lon="106.9338083"/>
+  <node id="2095214809" lat="47.9322257" lon="106.9335080"/>
+  <node id="2095214814" lat="47.9329252" lon="106.9331405"/>
+  <node id="2095214817" lat="47.9333204" lon="106.9329385"/>
+  <node id="2095214822" lat="47.9345741" lon="106.9322511"/>
+  <node id="2095214829" lat="47.9360209" lon="106.9315076"/>
+  <node id="2095214831" lat="47.9362634" lon="106.9313902"/>
+  <node id="2371480007" lat="47.9360957" lon="106.9314775"/>
+  <node id="2488968589" lat="47.9301987" lon="106.9346213"/>
+  <node id="2489077899" lat="47.9304374" lon="106.9344815"/>
+  <node id="2528890226" lat="47.9343794" lon="106.9323553"/>
+  <node id="2531768710" lat="47.9299592" lon="106.9287412"/>
+  <node id="2624472726" lat="47.9298328" lon="106.9302541"/>
+  <node id="2624478421" lat="47.9299253" lon="106.9294424"/>
+  <node id="3570300551" lat="47.9337239" lon="106.9327271"/>
+  <node id="4524232087" lat="47.9346981" lon="106.9321931"/>
+  <node id="4524232393" lat="47.9349877" lon="106.9320366"/>
+  <node id="5351330522" lat="47.9299510" lon="106.9291292">
+    <tag k="maxheight" v="4.5"/>
+  </node>
+  <node id="8973039098" lat="47.9361622" lon="106.9314387"/>
+  <node id="8973129328" lat="47.9338549" lon="106.9326461"/>
+  <node id="9934069883" lat="47.9306097" lon="106.9343811"/>
+  <node id="9934295160" lat="47.9304978" lon="106.9344463"/>
+  <node id="9934302403" lat="47.9298414" lon="106.9347994"/>
+  <node id="13830405374" lat="47.9301196" lon="106.9346607"/>
+  <node id="13830405380" lat="47.9298779" lon="106.9347812"/>
+  <node id="724896976" lat="47.9374856" lon="106.9217236"/>
+  <node id="2086205219" lat="47.9376635" lon="106.9212002"/>
+  <node id="2086205318" lat="47.9387292" lon="106.9181298"/>
+  <node id="2086205333" lat="47.9390542" lon="106.9171644"/>
+  <node id="2087765396" lat="47.9377938" lon="106.9208264"/>
+  <node id="2087765413" lat="47.9381816" lon="106.9197757"/>
+  <node id="2087765434" lat="47.9384976" lon="106.9188578"/>
+  <node id="6236574717" lat="47.9392655" lon="106.9166266"/>
+  <node id="7416998159" lat="47.9381282" lon="106.9199309"/>
+  <node id="8583507176" lat="47.9374536" lon="106.9218197"/>
+  <node id="11716249108" lat="47.9384206" lon="106.9190816"/>
+  <node id="12181381803" lat="47.9384323" lon="106.9190476"/>
+  <node id="2086205133" lat="47.9365579" lon="106.9243829"/>
+  <node id="2087765367" lat="47.9370424" lon="106.9230170"/>
+  <node id="11648489433" lat="47.9372024" lon="106.9225510"/>
+  <node id="1712420498" lat="47.9419426" lon="106.9322011"/>
+  <node id="1712420599" lat="47.9415930" lon="106.9320648"/>
+  <node id="1712420623" lat="47.9427892" lon="106.9328881"/>
+  <node id="1712421332" lat="47.9365349" lon="106.9313057"/>
+  <node id="1712421478" lat="47.9368323" lon="106.9312938"/>
+  <node id="2095214837" lat="47.9372127" lon="106.9313292"/>
+  <node id="2095214852" lat="47.9392997" lon="106.9316992"/>
+  <node id="2095214864" lat="47.9399113" lon="106.9317777"/>
+  <node id="2095214869" lat="47.9401173" lon="106.9318123"/>
+  <node id="2095214879" lat="47.9405771" lon="106.9318839"/>
+  <node id="2095214896" lat="47.9410670" lon="106.9319714"/>
+  <node id="2095214910" lat="47.9414750" lon="106.9320469"/>
+  <node id="2095214916" lat="47.9417654" lon="106.9321159"/>
+  <node id="2371491837" lat="47.9418663" lon="106.9321644"/>
+  <node id="2371491857" lat="47.9399700" lon="106.9317870"/>
+  <node id="2371491916" lat="47.9411843" lon="106.9319953"/>
+  <node id="2371491966" lat="47.9411091" lon="106.9319800"/>
+  <node id="2495737116" lat="47.9374001" lon="106.9313694"/>
+  <node id="3158413215" lat="47.9425220" lon="106.9326670"/>
+  <node id="3198342660" lat="47.9384534" lon="106.9315523"/>
+  <node id="3198342995" lat="47.9391389" lon="106.9316713"/>
+  <node id="8598012604" lat="47.9383034" lon="106.9315263"/>
+  <node id="8973039097" lat="47.9363857" lon="106.9313482"/>
+  <node id="12272542435" lat="47.9380636" lon="106.9314847"/>
+  <node id="12272542437" lat="47.9377569" lon="106.9314314"/>
+  <node id="12272542445" lat="47.9364525" lon="106.9313231"/>
+  <node id="1712420638" lat="47.9480614" lon="106.9318919"/>
+  <node id="1712420653" lat="47.9433420" lon="106.9331368"/>
+  <node id="1712420779" lat="47.9439220" lon="106.9332032"/>
+  <node id="1712420882" lat="47.9466775" lon="106.9324558"/>
+  <node id="1712421368" lat="47.9484956" lon="106.9319440"/>
+  <node id="1712421536" lat="47.9459305" lon="106.9328239"/>
+  <node id="1712421630" lat="47.9475108" lon="106.9320464"/>
+  <node id="2095214938" lat="47.9429701" lon="106.9330205"/>
+  <node id="2095214944" lat="47.9431728" lon="106.9330918"/>
+  <node id="2095214965" lat="47.9435319" lon="106.9331561"/>
+  <node id="2095215004" lat="47.9442550" lon="106.9332202"/>
+  <node id="2095215013" lat="47.9445211" lon="106.9331846"/>
+  <node id="2095215017" lat="47.9447816" lon="106.9331160"/>
+  <node id="2095215036" lat="47.9456129" lon="106.9329155"/>
+  <node id="2095215054" lat="47.9462123" lon="106.9327082"/>
+  <node id="2095215096" lat="47.9473541" lon="106.9321212"/>
+  <node id="2095215113" lat="47.9477956" lon="106.9319358"/>
+  <node id="2095215117" lat="47.9479262" lon="106.9319058"/>
+  <node id="2095215131" lat="47.9484311" lon="106.9319248"/>
+  <node id="2095215190" lat="47.9487312" lon="106.9320287"/>
+  <node id="2371491987" lat="47.9491597" lon="106.9322069"/>
+  <node id="3158413227" lat="47.9442729" lon="106.9332213"/>
+  <node id="3158413239" lat="47.9449149" lon="106.9330814"/>
+  <node id="3186049058" lat="47.9470901" lon="106.9322414"/>
+  <node id="3189612109" lat="47.9457358" lon="106.9328796"/>
+  <node id="3189612131" lat="47.9462727" lon="106.9326782"/>
+  <node id="3189612151" lat="47.9469023" lon="106.9323431"/>
+  <node id="3189612271" lat="47.9476190" lon="106.9319966"/>
+  <node id="3189612294" lat="47.9490176" lon="106.9321416"/>
+  <node id="9686492901" lat="47.9483077" lon="106.9319004"/>
+  <node id="9686492902" lat="47.9481553" lon="106.9318907"/>
+  <node id="9686492903" lat="47.9482278" lon="106.9318910"/>
+  <node id="9686492904" lat="47.9483653" lon="106.9319106"/>
+  <node id="8257562613" lat="47.9495732" lon="106.9323957"/>
+  <node id="8978663630" lat="47.9494610" lon="106.9323478"/>
+  <node id="3496206420" lat="47.9077933" lon="106.9637021"/>
+  <node id="12525528330" lat="47.9078897" lon="106.9637069"/>
+  <node id="1030079571" lat="47.9161643" lon="106.9664583"/>
+  <node id="8369508646" lat="47.9164057" lon="106.9665021"/>
+  <node id="8369508647" lat="47.9166106" lon="106.9665250"/>
+  <node id="9324699289" lat="47.9162870" lon="106.9664806">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="10006043096" lat="47.9165180" lon="106.9665147">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="crossing:markings" v="no"/>
+    <tag k="crossing:signals" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="950346721" lat="47.9157091" lon="106.9741762"/>
+  <node id="3250273761" lat="47.9155893" lon="106.9740706"/>
+  <node id="3250273767" lat="47.9158382" lon="106.9743659"/>
+  <node id="3250273772" lat="47.9159308" lon="106.9741388"/>
+  <node id="3250273773" lat="47.9159547" lon="106.9737898"/>
+  <node id="8566973265" lat="47.9157772" lon="106.9742643"/>
+  <node id="8566973268" lat="47.9158089" lon="106.9743124"/>
+  <node id="8566973269" lat="47.9157432" lon="106.9742185"/>
+  <node id="8566973270" lat="47.9156510" lon="106.9741207"/>
+  <node id="8566973271" lat="47.9156806" lon="106.9741476"/>
+  <node id="950346744" lat="47.9159187" lon="106.9746186"/>
+  <node id="8566973264" lat="47.9158787" lon="106.9744751"/>
+  <node id="8566973266" lat="47.9158594" lon="106.9744191"/>
+  <node id="8566973267" lat="47.9158945" lon="106.9745411"/>
+  <node id="2371466427" lat="47.9124291" lon="106.9848609"/>
+  <node id="3062408020" lat="47.9124171" lon="106.9845477"/>
+  <node id="8144694952" lat="47.9125853" lon="106.9847865">
+    <tag k="crossing:island" v="no"/>
+    <tag k="crossing:markings" v="no"/>
+    <tag k="crossing:signals" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="13925342714" lat="47.9124971" lon="106.9848282"/>
+  <node id="3674938037" lat="47.8704847" lon="107.1106683"/>
+  <node id="9325911747" lat="47.8696945" lon="107.1117081"/>
+  <node id="8080736579" lat="47.8772734" lon="107.0973487"/>
+  <node id="8080736580" lat="47.8769915" lon="107.0977803"/>
+  <node id="8080736581" lat="47.8769404" lon="107.0978257"/>
+  <node id="12285863494" lat="47.8769044" lon="107.0978213"/>
+  <node id="12517429473" lat="47.8768567" lon="107.0977803"/>
+  <node id="12517429474" lat="47.8769683" lon="107.0978124"/>
+  <node id="8080736571" lat="47.8790679" lon="107.0987523"/>
+  <node id="8080736572" lat="47.8788459" lon="107.0983539"/>
+  <node id="8080736573" lat="47.8786571" lon="107.0977865"/>
+  <node id="8080736574" lat="47.8785771" lon="107.0976519"/>
+  <node id="8080736575" lat="47.8783633" lon="107.0974282"/>
+  <node id="8080736576" lat="47.8779968" lon="107.0969423"/>
+  <node id="8080736577" lat="47.8777122" lon="107.0965935"/>
+  <node id="8080736578" lat="47.8775158" lon="107.0969255"/>
+  <node id="8080736588" lat="47.8781509" lon="107.0971492"/>
+  <node id="8080736639" lat="47.8777465" lon="107.0966153"/>
+  <node id="8699976599" lat="47.8776848" lon="107.0966179"/>
+  <node id="10006187027" lat="47.8790297" lon="107.0986896">
+    <tag k="crossing:island" v="no"/>
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="crossing:signals" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="804743292" lat="47.8759158" lon="107.1036272"/>
+  <node id="1268520217" lat="47.8768409" lon="107.1023162"/>
+  <node id="8083270168" lat="47.8769874" lon="107.1021087"/>
+  <node id="9325911744" lat="47.8763105" lon="107.1030885"/>
+  <node id="9325911745" lat="47.8744786" lon="107.1054825"/>
+  <node id="8083270150" lat="47.8738802" lon="107.1062642"/>
+  <node id="12319473415" lat="47.8727660" lon="107.1077035"/>
+  <node id="12319473416" lat="47.8711086" lon="107.1098394"/>
+  <node id="8078445945" lat="47.8787117" lon="107.0993283"/>
+  <node id="11170746802" lat="47.8780596" lon="107.1004037"/>
+  <node id="11170746805" lat="47.8775504" lon="107.1012285"/>
+  <node id="280743457" lat="47.8680690" lon="107.1139066"/>
+  <node id="8084767123" lat="47.8688964" lon="107.1127736"/>
+  <node id="8084767146" lat="47.8659837" lon="107.1169829"/>
+  <node id="8084807547" lat="47.8653878" lon="107.1178754"/>
+  <way id="209195930">
+    <nd ref="12351217608"/>
+    <nd ref="12351217621"/>
+    <nd ref="12351217605"/>
+    <nd ref="294122495"/>
+    <nd ref="8435973668"/>
+    <nd ref="8431686991"/>
+    <nd ref="294122496"/>
+    <nd ref="14133517970"/>
+    <nd ref="14133517969"/>
+    <nd ref="8356979656"/>
+    <nd ref="294122498"/>
+    <nd ref="914277843"/>
+    <nd ref="6570777650"/>
+    <nd ref="914277844"/>
+    <nd ref="6570777652"/>
+    <nd ref="6570777651"/>
+    <nd ref="294122499"/>
+    <nd ref="2400009987"/>
+    <nd ref="8651145730"/>
+    <nd ref="8441408209"/>
+    <nd ref="8441408208"/>
+    <nd ref="294122503"/>
+    <nd ref="1754035219"/>
+    <nd ref="1204976084"/>
+    <nd ref="5763667976"/>
+    <nd ref="6610760696"/>
+    <nd ref="294122516"/>
+    <nd ref="3135603631"/>
+    <nd ref="3135603586"/>
+    <nd ref="2368731419"/>
+    <nd ref="3135603557"/>
+    <nd ref="2368731230"/>
+    <nd ref="12031628017"/>
+    <nd ref="8441573144"/>
+    <nd ref="9279839256"/>
+    <nd ref="9279839262"/>
+    <nd ref="253017428"/>
+    <nd ref="8344505430"/>
+    <nd ref="2444436292"/>
+    <nd ref="914277802"/>
+    <nd ref="2444436291"/>
+    <nd ref="12031627972"/>
+    <nd ref="8387707381"/>
+    <nd ref="12031627971"/>
+    <nd ref="914277803"/>
+    <nd ref="8010507510"/>
+    <nd ref="253017390"/>
+    <nd ref="8011323020"/>
+    <nd ref="253017391"/>
+    <nd ref="12031627976"/>
+    <nd ref="2444454473"/>
+    <nd ref="12031627975"/>
+    <nd ref="253017392"/>
+    <nd ref="8530021611"/>
+    <nd ref="253017393"/>
+    <nd ref="2444454472"/>
+    <nd ref="8642014842"/>
+    <nd ref="12031627973"/>
+    <nd ref="8642014881"/>
+    <nd ref="12031627974"/>
+    <nd ref="914277804"/>
+    <nd ref="8642014876"/>
+    <nd ref="2444454471"/>
+    <nd ref="5734613947"/>
+    <nd ref="914277805"/>
+    <nd ref="10959534273"/>
+    <nd ref="5734613956"/>
+    <nd ref="2444454470"/>
+    <nd ref="8442413510"/>
+    <nd ref="5734613955"/>
+    <nd ref="10959534272"/>
+    <nd ref="914277807"/>
+    <nd ref="5734613954"/>
+    <nd ref="5734613953"/>
+    <nd ref="10959534270"/>
+    <nd ref="10959534268"/>
+    <nd ref="10959534267"/>
+    <nd ref="10959534266"/>
+    <nd ref="10959534265"/>
+    <nd ref="10959534264"/>
+    <nd ref="2444436290"/>
+    <nd ref="10959534261"/>
+    <nd ref="10959534263"/>
+    <nd ref="8417840102"/>
+    <nd ref="10959534258"/>
+    <nd ref="2444436289"/>
+    <nd ref="243836159"/>
+    <nd ref="12351396252"/>
+    <nd ref="10959534277"/>
+    <nd ref="243836160"/>
+    <nd ref="10959534281"/>
+    <nd ref="8417843844"/>
+    <nd ref="8363674546"/>
+    <nd ref="2444436287"/>
+    <nd ref="5763667853"/>
+    <nd ref="12296374627"/>
+    <nd ref="914277811"/>
+    <nd ref="2194191872"/>
+    <nd ref="8011005700"/>
+    <nd ref="914277812"/>
+    <nd ref="12296374628"/>
+    <nd ref="2444436286"/>
+    <nd ref="2194191864"/>
+    <nd ref="11593180185"/>
+    <nd ref="3279694690"/>
+    <nd ref="11593172168"/>
+    <nd ref="11593180170"/>
+    <nd ref="243836165"/>
+    <nd ref="11593172156"/>
+    <nd ref="3279694689"/>
+    <nd ref="12351543142"/>
+    <nd ref="12351543141"/>
+    <nd ref="3279694688"/>
+    <nd ref="8309623921"/>
+    <nd ref="12600360649"/>
+    <nd ref="4361369366"/>
+    <nd ref="13827962500"/>
+    <nd ref="4107924825"/>
+    <nd ref="13828064008"/>
+    <nd ref="13828064001"/>
+    <nd ref="200776402"/>
+    <nd ref="8331403641"/>
+    <nd ref="4107924815"/>
+    <nd ref="8454298772"/>
+    <nd ref="8358479794"/>
+    <nd ref="8418039269"/>
+    <nd ref="2194191832"/>
+    <nd ref="2383144911"/>
+    <nd ref="2383144839"/>
+    <nd ref="2383144896"/>
+    <nd ref="8458975086"/>
+    <nd ref="8461381613"/>
+    <nd ref="8461381616"/>
+    <nd ref="2383144946"/>
+    <nd ref="13851146553"/>
+    <nd ref="2383144943"/>
+    <nd ref="1317293515"/>
+    <nd ref="914277818"/>
+    <nd ref="914277819"/>
+    <nd ref="2444436281"/>
+    <nd ref="8455334511"/>
+    <nd ref="200776405"/>
+    <nd ref="13827962815"/>
+    <nd ref="8455334508"/>
+    <nd ref="2194191757"/>
+    <nd ref="6546018813"/>
+    <nd ref="914277820"/>
+    <nd ref="12296374630"/>
+    <nd ref="12296374629"/>
+    <nd ref="4265397074"/>
+    <nd ref="7144982469"/>
+    <nd ref="12351396253"/>
+    <nd ref="4265397075"/>
+    <nd ref="2194267600"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="int_ref" v="AH3"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Улаанбаатар - Дархан"/>
+    <tag k="name:en" v="Ulaanbaatar - Darkhan"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="ref" v="A0401"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="764895911">
+    <nd ref="2194267600"/>
+    <nd ref="4265397068"/>
+    <nd ref="14099278901"/>
+    <nd ref="14099278899"/>
+    <nd ref="14099278900"/>
+    <nd ref="14099278885"/>
+    <nd ref="4265397064"/>
+    <nd ref="14099278888"/>
+    <nd ref="14099278891"/>
+    <nd ref="14099278892"/>
+    <nd ref="14099278893"/>
+    <nd ref="14099278894"/>
+    <nd ref="14099278895"/>
+    <nd ref="14099278884"/>
+    <nd ref="14099278883"/>
+    <nd ref="14099278882"/>
+    <nd ref="14099278881"/>
+    <nd ref="14099278880"/>
+    <nd ref="14099278879"/>
+    <nd ref="14099278878"/>
+    <nd ref="14099278876"/>
+    <nd ref="14099278877"/>
+    <nd ref="14099278850"/>
+    <nd ref="14099278851"/>
+    <nd ref="14099278853"/>
+    <nd ref="14099278854"/>
+    <nd ref="14099278873"/>
+    <nd ref="14099278872"/>
+    <nd ref="14099278871"/>
+    <nd ref="14099278870"/>
+    <nd ref="14099278869"/>
+    <nd ref="14099278827"/>
+    <nd ref="14099278868"/>
+    <nd ref="14099278829"/>
+    <nd ref="14099278828"/>
+    <nd ref="14099278830"/>
+    <nd ref="14099278867"/>
+    <nd ref="14099278831"/>
+    <nd ref="14099278866"/>
+    <nd ref="14099278824"/>
+    <nd ref="14099278865"/>
+    <nd ref="14099278849"/>
+    <nd ref="14099278848"/>
+    <nd ref="14099278847"/>
+    <nd ref="14099278846"/>
+    <nd ref="14099278845"/>
+    <nd ref="14099278844"/>
+    <nd ref="14099278843"/>
+    <nd ref="14099278842"/>
+    <nd ref="14099278841"/>
+    <nd ref="14099278840"/>
+    <nd ref="14099278839"/>
+    <nd ref="14099278838"/>
+    <nd ref="14099278837"/>
+    <nd ref="14099278836"/>
+    <nd ref="14099278835"/>
+    <nd ref="14099278818"/>
+    <nd ref="14099278817"/>
+    <nd ref="14099278808"/>
+    <nd ref="14099278816"/>
+    <nd ref="14099278809"/>
+    <nd ref="14099278815"/>
+    <nd ref="14099278814"/>
+    <nd ref="14099278813"/>
+    <nd ref="14099242086"/>
+    <nd ref="14099242087"/>
+    <nd ref="7695853748"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lanes" v="1"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="УБ - Лүн"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="ref" v="A0301"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="824266448">
+    <nd ref="7695853748"/>
+    <nd ref="6218845186"/>
+    <nd ref="14099242088"/>
+    <nd ref="2194191716"/>
+    <nd ref="5209000373"/>
+    <nd ref="6218845187"/>
+    <nd ref="14099278810"/>
+    <nd ref="14099278811"/>
+    <nd ref="2194191704"/>
+    <nd ref="243836463"/>
+    <nd ref="2194191706"/>
+    <nd ref="243836464"/>
+    <nd ref="14099278834"/>
+    <nd ref="14099278832"/>
+    <nd ref="2194191713"/>
+    <nd ref="14099278833"/>
+    <nd ref="243836465"/>
+    <nd ref="6218845188"/>
+    <nd ref="6218845189"/>
+    <nd ref="2194191720"/>
+    <nd ref="6218845190"/>
+    <nd ref="2194191721"/>
+    <nd ref="6218845192"/>
+    <nd ref="6218845191"/>
+    <nd ref="243836466"/>
+    <nd ref="8445429410"/>
+    <nd ref="6218845193"/>
+    <nd ref="13851097982"/>
+    <nd ref="243836467"/>
+    <nd ref="13851097977"/>
+    <nd ref="6218845195"/>
+    <nd ref="6545874328"/>
+    <nd ref="2194191736"/>
+    <nd ref="6218845196"/>
+    <nd ref="6218845197"/>
+    <nd ref="6218845198"/>
+    <nd ref="2194191739"/>
+    <nd ref="11601084174"/>
+    <nd ref="200775939"/>
+    <nd ref="11601084179"/>
+    <nd ref="11601084184"/>
+    <nd ref="6545874215"/>
+    <nd ref="8236458013"/>
+    <nd ref="6545874162"/>
+    <nd ref="6218845199"/>
+    <nd ref="6545874177"/>
+    <nd ref="6545874170"/>
+    <nd ref="6545874168"/>
+    <nd ref="2194191743"/>
+    <nd ref="6218845200"/>
+    <nd ref="2194191745"/>
+    <nd ref="6218845201"/>
+    <nd ref="200775941"/>
+    <nd ref="6545874183"/>
+    <nd ref="6545874365"/>
+    <nd ref="2383144849"/>
+    <nd ref="6545874262"/>
+    <nd ref="6545874147"/>
+    <nd ref="8455279962"/>
+    <nd ref="243836468"/>
+    <nd ref="6546018812"/>
+    <nd ref="2194267604"/>
+    <nd ref="6546018815"/>
+    <nd ref="14099278886"/>
+    <nd ref="6546038327"/>
+    <nd ref="6577626535"/>
+    <nd ref="8455276676"/>
+    <nd ref="243836471"/>
+    <nd ref="14099278896"/>
+    <nd ref="14099278897"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="80"/>
+    <tag k="name" v="УБ - Лүн"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="ref" v="A0301"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="427307858">
+    <nd ref="2194267600"/>
+    <nd ref="4265397063"/>
+    <nd ref="4265397073"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="int_ref" v="AH3"/>
+    <tag k="lanes" v="1"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Улаанбаатар - Дархан"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="ref" v="A0401"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="764895910">
+    <nd ref="5214810958"/>
+    <nd ref="4265397067"/>
+    <nd ref="5214810957"/>
+    <nd ref="2194267600"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lanes" v="1"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="УБ - Лүн"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="ref" v="A0301"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1092576136">
+    <nd ref="6371938886"/>
+    <nd ref="8410388264"/>
+    <nd ref="701857889"/>
+    <nd ref="13136249807"/>
+    <nd ref="5607698081"/>
+    <nd ref="13276231542"/>
+    <nd ref="8410388404"/>
+    <nd ref="962232318"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lanes:backward" v="2"/>
+    <tag k="lanes:forward" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Морингийн зам"/>
+    <tag k="name:zh" v="莫日根路"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="905643461">
+    <nd ref="8410388273"/>
+    <nd ref="9721286723"/>
+    <nd ref="6371938886"/>
+    <tag k="highway" v="service"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="248862098">
+    <nd ref="280739788"/>
+    <nd ref="2555820082"/>
+    <nd ref="2555820084"/>
+    <nd ref="12600324321"/>
+    <nd ref="2555820098"/>
+    <nd ref="12600324316"/>
+    <nd ref="2555820117"/>
+    <nd ref="2555820111"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Наадамчдын зам"/>
+    <tag k="name:zh" v="那达慕路"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="356036679">
+    <nd ref="2555820170"/>
+    <nd ref="1270395969"/>
+    <nd ref="12600324315"/>
+    <nd ref="12600324320"/>
+    <nd ref="8337334371"/>
+    <nd ref="8404786319"/>
+    <nd ref="280739788"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Наадамчдын зам"/>
+    <tag k="name:zh" v="那达慕路"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="157871447">
+    <nd ref="13276232965"/>
+    <nd ref="12021734927"/>
+    <nd ref="13276232969"/>
+    <nd ref="13276232970"/>
+    <nd ref="1701121341"/>
+    <nd ref="13276232971"/>
+    <nd ref="13276232972"/>
+    <nd ref="6582193576"/>
+    <nd ref="6582193570"/>
+    <nd ref="6365620510"/>
+    <nd ref="1701121340"/>
+    <nd ref="6582195820"/>
+    <nd ref="1701121338"/>
+    <nd ref="12229814885"/>
+    <nd ref="1701121349"/>
+    <nd ref="12229814886"/>
+    <nd ref="1701121350"/>
+    <nd ref="6365634223"/>
+    <nd ref="1701121331"/>
+    <nd ref="1701121342"/>
+    <nd ref="11393228780"/>
+    <nd ref="1701121343"/>
+    <nd ref="1701121336"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="4"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Ноолуурын гудамж"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="108195295">
+    <nd ref="1241686705"/>
+    <nd ref="14022679736"/>
+    <nd ref="1241686849"/>
+    <nd ref="1241686745"/>
+    <nd ref="14022679735"/>
+    <nd ref="1241687327"/>
+    <tag k="covered" v="yes"/>
+    <tag k="highway" v="service"/>
+  </way>
+  <way id="158493283">
+    <nd ref="1706888021"/>
+    <nd ref="1706888040"/>
+    <nd ref="8887428491"/>
+    <nd ref="1706888261"/>
+    <nd ref="8887428481"/>
+    <nd ref="8887428480"/>
+    <nd ref="8887428479"/>
+    <nd ref="1706888252"/>
+    <nd ref="8887428478"/>
+    <nd ref="8887428477"/>
+    <nd ref="8887428476"/>
+    <nd ref="1706888013"/>
+    <nd ref="8887428482"/>
+    <nd ref="1706888042"/>
+    <nd ref="8887428483"/>
+    <nd ref="8887428484"/>
+    <nd ref="8887428485"/>
+    <nd ref="12038653264"/>
+    <nd ref="1706888036"/>
+    <nd ref="8887428486"/>
+    <nd ref="8887428487"/>
+    <nd ref="8887428488"/>
+    <nd ref="8887428489"/>
+    <nd ref="1706888003"/>
+    <nd ref="8887428490"/>
+    <nd ref="1706888016"/>
+    <nd ref="1706888040"/>
+    <tag k="highway" v="service"/>
+    <tag k="service" v="driveway"/>
+  </way>
+  <way id="1012022546">
+    <nd ref="1241687327"/>
+    <nd ref="1241686705"/>
+    <tag k="bicycle" v="yes"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lanes:backward" v="2"/>
+    <tag k="lanes:forward" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="motor_vehicle" v="yes"/>
+    <tag k="name" v="Чингисийн өргөн чөлөө"/>
+    <tag k="name:zh" v="成吉思大道"/>
+    <tag k="oneway" v="no"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="sidewalk" v="both"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1446968244">
+    <nd ref="11121215323"/>
+    <nd ref="12038653261"/>
+    <nd ref="12021734928"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="4"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Ноолуурын гудамж"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="109743945">
+    <nd ref="1255473498"/>
+    <nd ref="2775316313"/>
+    <nd ref="13957753809"/>
+    <nd ref="1255473530"/>
+    <nd ref="1255473516"/>
+    <nd ref="11590929375"/>
+    <nd ref="11590929376"/>
+    <nd ref="2775316296"/>
+    <nd ref="1255473556"/>
+    <tag k="highway" v="service"/>
+  </way>
+  <way id="679851155">
+    <nd ref="6365578842"/>
+    <nd ref="14022679744"/>
+    <nd ref="14022679746"/>
+    <nd ref="6365579349"/>
+    <tag k="highway" v="residential"/>
+  </way>
+  <way id="700138270">
+    <nd ref="6574782635"/>
+    <nd ref="6574782634"/>
+    <tag k="highway" v="service"/>
+  </way>
+  <way id="859069910">
+    <nd ref="6365578842"/>
+    <nd ref="13999323062"/>
+    <tag k="bicycle" v="yes"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lanes:backward" v="2"/>
+    <tag k="lanes:forward" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="motor_vehicle" v="yes"/>
+    <tag k="name" v="Чингисийн өргөн чөлөө"/>
+    <tag k="name:zh" v="成吉思大道"/>
+    <tag k="oneway" v="no"/>
+    <tag k="sidewalk" v="both"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1012022549">
+    <nd ref="6574782635"/>
+    <nd ref="6365578842"/>
+    <tag k="bicycle" v="yes"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lanes:backward" v="2"/>
+    <tag k="lanes:forward" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="motor_vehicle" v="yes"/>
+    <tag k="name" v="Чингисийн өргөн чөлөө"/>
+    <tag k="name:zh" v="成吉思大道"/>
+    <tag k="oneway" v="no"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="sidewalk" v="both"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1012022550">
+    <nd ref="1255473498"/>
+    <nd ref="6574782635"/>
+    <tag k="bicycle" v="yes"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lanes:backward" v="2"/>
+    <tag k="lanes:forward" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="motor_vehicle" v="yes"/>
+    <tag k="name" v="Чингисийн өргөн чөлөө"/>
+    <tag k="name:zh" v="成吉思大道"/>
+    <tag k="oneway" v="no"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="sidewalk" v="both"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1012022551">
+    <nd ref="1706888021"/>
+    <nd ref="1255473498"/>
+    <tag k="bicycle" v="yes"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lanes:backward" v="2"/>
+    <tag k="lanes:forward" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="motor_vehicle" v="yes"/>
+    <tag k="name" v="Чингисийн өргөн чөлөө"/>
+    <tag k="name:zh" v="成吉思大道"/>
+    <tag k="oneway" v="no"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="sidewalk" v="both"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1012022552">
+    <nd ref="1255473556"/>
+    <nd ref="1706888021"/>
+    <tag k="bicycle" v="yes"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lanes:backward" v="2"/>
+    <tag k="lanes:forward" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="motor_vehicle" v="yes"/>
+    <tag k="name" v="Чингисийн өргөн чөлөө"/>
+    <tag k="name:zh" v="成吉思大道"/>
+    <tag k="oneway" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1012022553">
+    <nd ref="5817131249"/>
+    <nd ref="11121215323"/>
+    <nd ref="1255473556"/>
+    <tag k="bicycle" v="yes"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lanes:backward" v="2"/>
+    <tag k="lanes:forward" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="motor_vehicle" v="yes"/>
+    <tag k="name" v="Чингисийн өргөн чөлөө"/>
+    <tag k="name:zh" v="成吉思大道"/>
+    <tag k="oneway" v="no"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1446968245">
+    <nd ref="12021734928"/>
+    <nd ref="13276232966"/>
+    <nd ref="4388964039"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Ноолуурын гудамж"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1446968246">
+    <nd ref="13276232965"/>
+    <nd ref="13276232967"/>
+    <nd ref="13276232968"/>
+    <nd ref="12021734928"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="oneway" v="yes"/>
+  </way>
+  <way id="1446968247">
+    <nd ref="4388964039"/>
+    <nd ref="13276232965"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Ноолуурын гудамж"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="859069909">
+    <nd ref="6574744945"/>
+    <nd ref="8305695350"/>
+    <nd ref="2775316351"/>
+    <tag k="highway" v="service"/>
+  </way>
+  <way id="1012022547">
+    <nd ref="1241686705"/>
+    <nd ref="6574744945"/>
+    <tag k="bicycle" v="yes"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lanes:backward" v="2"/>
+    <tag k="lanes:forward" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="motor_vehicle" v="yes"/>
+    <tag k="name" v="Чингисийн өргөн чөлөө"/>
+    <tag k="name:zh" v="成吉思大道"/>
+    <tag k="oneway" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1540074730">
+    <nd ref="6574744963"/>
+    <nd ref="14022679734"/>
+    <nd ref="6574744945"/>
+    <tag k="highway" v="service"/>
+  </way>
+  <way id="1012022548">
+    <nd ref="6574744945"/>
+    <nd ref="8007909976"/>
+    <nd ref="1423579028"/>
+    <nd ref="1706888170"/>
+    <tag k="bicycle" v="yes"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lanes:backward" v="2"/>
+    <tag k="lanes:forward" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="motor_vehicle" v="yes"/>
+    <tag k="name" v="Чингисийн өргөн чөлөө"/>
+    <tag k="name:zh" v="成吉思大道"/>
+    <tag k="oneway" v="no"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1085995761">
+    <nd ref="1054353105"/>
+    <nd ref="1054352981"/>
+    <tag k="bus_bay" v="right"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="int_ref" v="AH3"/>
+    <tag k="lanes" v="3"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Энх тайваны өргөн чөлөө"/>
+    <tag k="name:en" v="Peace Avenue"/>
+    <tag k="name:zh" v="和平大道"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="ref" v="A0501"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1085995762">
+    <nd ref="1054352981"/>
+    <nd ref="200777167"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="С.Амарсанаагийн гудамж"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="50444351">
+    <nd ref="305120738"/>
+    <nd ref="1054352960"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="С.Чоймболын гудамж"/>
+    <tag k="oneway" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1537675825">
+    <nd ref="14006225981"/>
+    <nd ref="4290727918"/>
+    <nd ref="305120738"/>
+    <tag k="bus_bay" v="right"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="int_ref" v="AH3"/>
+    <tag k="lanes" v="3"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Энх тайваны өргөн чөлөө"/>
+    <tag k="name:en" v="Peace Avenue"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="ref" v="A0501"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes" v="through|through;right|through;right"/>
+  </way>
+  <way id="81528745">
+    <nd ref="200778676"/>
+    <nd ref="2496989315"/>
+    <nd ref="11477340188"/>
+    <nd ref="8049208694"/>
+    <nd ref="2496989318"/>
+    <nd ref="1897728625"/>
+    <nd ref="1204976158"/>
+    <nd ref="2447741700"/>
+    <nd ref="2447741703"/>
+    <nd ref="3617523269"/>
+    <nd ref="281051925"/>
+    <nd ref="363410761"/>
+    <nd ref="2496989335"/>
+    <nd ref="950346763"/>
+    <nd ref="950347072"/>
+    <nd ref="2496989340"/>
+    <nd ref="1396114302"/>
+    <nd ref="2498087309"/>
+    <nd ref="6236425319"/>
+    <tag k="alt_name" v="Самбуугийн гудамж"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Ж.Самбуугийн гудамж"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="81528773">
+    <nd ref="6236425319"/>
+    <nd ref="2498087315"/>
+    <nd ref="2496989350"/>
+    <nd ref="2498087314"/>
+    <nd ref="950346870"/>
+    <nd ref="2496989348"/>
+    <nd ref="9157264489"/>
+    <nd ref="2521956070"/>
+    <nd ref="950346785"/>
+    <nd ref="3948989657"/>
+    <nd ref="1204976215"/>
+    <nd ref="3617523280"/>
+    <nd ref="6872256184"/>
+    <nd ref="1204976257"/>
+    <nd ref="1707027312"/>
+    <nd ref="2496989330"/>
+    <nd ref="1653176526"/>
+    <nd ref="950346932"/>
+    <nd ref="12367709087"/>
+    <nd ref="1653176496"/>
+    <nd ref="1653176512"/>
+    <tag k="alt_name" v="Самбуугийн гудамж"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Ж.Самбуугийн гудамж"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="134370647">
+    <nd ref="950346736"/>
+    <nd ref="2500811154"/>
+    <nd ref="2500811160"/>
+    <nd ref="9542883123"/>
+    <nd ref="1653181948"/>
+    <nd ref="2084990196"/>
+    <nd ref="2442759303"/>
+    <nd ref="10206859658"/>
+    <nd ref="750022388"/>
+    <nd ref="4265853632"/>
+    <nd ref="6540676396"/>
+    <nd ref="12247643863"/>
+    <nd ref="4265853627"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="4"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="motor_vehicle" v="designated"/>
+    <tag k="name" v="Хувьсгалын зам"/>
+    <tag k="name:zh" v="革命道"/>
+    <tag k="oneway" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="134370583">
+    <nd ref="1653176512"/>
+    <nd ref="3617523257"/>
+    <nd ref="1477522782"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lane_markings" v="no"/>
+    <tag k="oneway" v="yes"/>
+  </way>
+  <way id="152498400">
+    <nd ref="1653176526"/>
+    <nd ref="1653176502"/>
+    <nd ref="3617523265"/>
+    <nd ref="1653176509"/>
+    <nd ref="1653176504"/>
+    <nd ref="2496989328"/>
+    <nd ref="3617523268"/>
+    <nd ref="3617523270"/>
+    <nd ref="1653176508"/>
+    <tag k="highway" v="primary_link"/>
+    <tag k="lanes" v="1"/>
+    <tag k="oneway" v="yes"/>
+  </way>
+  <way id="356298467">
+    <nd ref="1707027309"/>
+    <nd ref="950347195"/>
+    <nd ref="13845388844"/>
+    <nd ref="13845388843"/>
+    <nd ref="13845388842"/>
+    <nd ref="13845388841"/>
+    <nd ref="13845388840"/>
+    <nd ref="3973275896"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Их тойруу"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="356298468">
+    <nd ref="200778676"/>
+    <nd ref="1653176512"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="4"/>
+    <tag k="name:en" v="Big boulevard"/>
+  </way>
+  <way id="356298469">
+    <nd ref="1477522782"/>
+    <nd ref="6236417353"/>
+    <nd ref="3617523264"/>
+    <nd ref="950346736"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="oneway" v="yes"/>
+  </way>
+  <way id="356298472">
+    <nd ref="1707027309"/>
+    <nd ref="12367709091"/>
+    <nd ref="200778676"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Их тойруу"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="356298474">
+    <nd ref="1653176512"/>
+    <nd ref="3617523263"/>
+    <nd ref="12367709084"/>
+    <nd ref="950346783"/>
+    <nd ref="950346856"/>
+    <nd ref="1653176508"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Их тойруу"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="356298476">
+    <nd ref="950346736"/>
+    <nd ref="3617523261"/>
+    <nd ref="12367709093"/>
+    <nd ref="3617523255"/>
+    <nd ref="200778676"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="4"/>
+    <tag k="oneway" v="yes"/>
+  </way>
+  <way id="1298086759">
+    <nd ref="305119856"/>
+    <nd ref="3973275895"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="4"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Их тойруу"/>
+    <tag k="name:zh" v="大环路"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1516366549">
+    <nd ref="3973275895"/>
+    <nd ref="3973275896"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="4"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Их тойруу"/>
+    <tag k="name:zh" v="大环路"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1553860619">
+    <nd ref="1653176508"/>
+    <nd ref="14137260704"/>
+    <nd ref="14137260703"/>
+    <nd ref="14137260705"/>
+    <nd ref="14137260706"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Их тойруу"/>
+    <tag k="name:zh" v="大环路"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="153837903">
+    <nd ref="1664667451"/>
+    <nd ref="3539077140"/>
+    <nd ref="1664667455"/>
+    <nd ref="1664667499"/>
+    <nd ref="1664667527"/>
+    <nd ref="3541230393"/>
+    <nd ref="3541230394"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="Дэнжийн 4"/>
+    <tag k="name:en" v="Denj 4"/>
+    <tag k="surface" v="dirt"/>
+  </way>
+  <way id="198359941">
+    <nd ref="2084990704"/>
+    <nd ref="8693509000"/>
+    <nd ref="2084990819"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="Дэнжийн 16"/>
+    <tag k="surface" v="dirt"/>
+  </way>
+  <way id="386644347">
+    <nd ref="4265853627"/>
+    <nd ref="12247643864"/>
+    <nd ref="6540676401"/>
+    <nd ref="4290728374"/>
+    <nd ref="750022422"/>
+    <nd ref="10206859692"/>
+    <nd ref="10206859681"/>
+    <nd ref="12248076372"/>
+    <nd ref="10206859680"/>
+    <nd ref="10206859674"/>
+    <nd ref="10206859667"/>
+    <nd ref="10206859659"/>
+    <nd ref="2086224554"/>
+    <nd ref="2677043322"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Л.Энэбишийн өргөн чөлөө"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="373734879">
+    <nd ref="2084990704"/>
+    <nd ref="2084990650"/>
+    <nd ref="3596723925"/>
+    <nd ref="2084990594"/>
+    <nd ref="2084990584"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="Дэнжийн 7"/>
+    <tag k="name:en" v="Denj 7"/>
+    <tag k="surface" v="dirt"/>
+  </way>
+  <way id="1189928686">
+    <nd ref="11048905039"/>
+    <nd ref="11048905040"/>
+    <nd ref="11048905041"/>
+    <nd ref="11048905042"/>
+    <nd ref="11048905043"/>
+    <nd ref="11048905044"/>
+    <nd ref="11048905045"/>
+    <nd ref="14019796690"/>
+    <nd ref="11048905046"/>
+    <nd ref="11048905047"/>
+    <nd ref="11048905048"/>
+    <nd ref="11048905050"/>
+    <nd ref="13808041027"/>
+    <nd ref="11170866121"/>
+    <nd ref="11048905051"/>
+    <nd ref="11048905052"/>
+    <nd ref="11048905053"/>
+    <nd ref="11048905054"/>
+    <nd ref="11048905055"/>
+    <nd ref="12090582957"/>
+    <nd ref="11048905056"/>
+    <nd ref="11048905058"/>
+    <nd ref="11048905057"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="name" v="Фредерик Шопены гудамж"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="159140161">
+    <nd ref="8257562613"/>
+    <nd ref="8978663630"/>
+    <nd ref="2371491987"/>
+    <nd ref="3189612294"/>
+    <nd ref="2095215190"/>
+    <nd ref="1712421368"/>
+    <nd ref="2095215131"/>
+    <nd ref="9686492904"/>
+    <nd ref="9686492901"/>
+    <nd ref="9686492903"/>
+    <nd ref="9686492902"/>
+    <nd ref="1712420638"/>
+    <nd ref="2095215117"/>
+    <nd ref="2095215113"/>
+    <nd ref="3189612271"/>
+    <nd ref="1712421630"/>
+    <nd ref="2095215096"/>
+    <nd ref="3186049058"/>
+    <nd ref="3189612151"/>
+    <nd ref="1712420882"/>
+    <nd ref="3189612131"/>
+    <nd ref="2095215054"/>
+    <nd ref="1712421536"/>
+    <nd ref="3189612109"/>
+    <nd ref="2095215036"/>
+    <nd ref="3158413239"/>
+    <nd ref="2095215017"/>
+    <nd ref="2095215013"/>
+    <nd ref="3158413227"/>
+    <nd ref="2095215004"/>
+    <nd ref="1712420779"/>
+    <nd ref="2095214965"/>
+    <nd ref="1712420653"/>
+    <nd ref="2095214944"/>
+    <nd ref="2095214938"/>
+    <nd ref="1712420623"/>
+    <nd ref="3158413215"/>
+    <nd ref="1712420498"/>
+    <nd ref="2371491837"/>
+    <nd ref="2095214916"/>
+    <nd ref="1712420599"/>
+    <nd ref="2095214910"/>
+    <nd ref="2371491916"/>
+    <nd ref="2371491966"/>
+    <nd ref="2095214896"/>
+    <nd ref="2095214879"/>
+    <nd ref="2095214869"/>
+    <nd ref="2371491857"/>
+    <nd ref="2095214864"/>
+    <nd ref="2095214852"/>
+    <nd ref="3198342995"/>
+    <nd ref="3198342660"/>
+    <nd ref="8598012604"/>
+    <nd ref="12272542435"/>
+    <nd ref="12272542437"/>
+    <nd ref="2495737116"/>
+    <nd ref="2095214837"/>
+    <nd ref="1712421478"/>
+    <nd ref="1712421332"/>
+    <nd ref="12272542445"/>
+    <nd ref="8973039097"/>
+    <nd ref="2095214831"/>
+    <nd ref="8973039098"/>
+    <nd ref="2371480007"/>
+    <nd ref="2095214829"/>
+    <nd ref="4524232393"/>
+    <nd ref="4524232087"/>
+    <nd ref="2095214822"/>
+    <nd ref="2528890226"/>
+    <nd ref="8973129328"/>
+    <nd ref="3570300551"/>
+    <nd ref="2095214817"/>
+    <nd ref="2095214814"/>
+    <nd ref="2095214809"/>
+    <nd ref="2095214806"/>
+    <nd ref="2095214804"/>
+    <nd ref="2095214800"/>
+    <nd ref="9934069883"/>
+    <nd ref="9934295160"/>
+    <nd ref="2489077899"/>
+    <nd ref="2488968589"/>
+    <nd ref="13830405374"/>
+    <nd ref="13830405380"/>
+    <nd ref="9934302403"/>
+    <nd ref="9934201972"/>
+    <nd ref="9934347336"/>
+    <nd ref="1712420661"/>
+    <nd ref="3952791775"/>
+    <nd ref="2531768685"/>
+    <nd ref="5472989220"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="4"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Дарь-Эхийн гудамж"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="558169237">
+    <nd ref="1241687174"/>
+    <nd ref="5382334381"/>
+    <nd ref="5382334382"/>
+    <nd ref="5862390137"/>
+    <nd ref="5382334383"/>
+    <nd ref="5862390136"/>
+    <nd ref="5862390135"/>
+    <nd ref="10005876344"/>
+    <nd ref="5862390134"/>
+    <nd ref="5382334389"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="oneway" v="yes"/>
+  </way>
+  <way id="587346693">
+    <nd ref="305121022"/>
+    <nd ref="10005876343"/>
+    <nd ref="11510077242"/>
+    <nd ref="1241687174"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="parking:both" v="no"/>
+  </way>
+  <way id="598440207">
+    <nd ref="9397052960"/>
+    <nd ref="9397052959"/>
+    <nd ref="5862390152"/>
+    <nd ref="5862390159"/>
+    <nd ref="5862390151"/>
+    <nd ref="5862390150"/>
+    <nd ref="5862390158"/>
+    <nd ref="5862390156"/>
+    <nd ref="5862390155"/>
+    <nd ref="5862390157"/>
+    <nd ref="5862390154"/>
+    <nd ref="5862390153"/>
+    <nd ref="5862390160"/>
+    <nd ref="5695726159"/>
+    <nd ref="10005876346"/>
+    <nd ref="5695726160"/>
+    <nd ref="1241687174"/>
+    <tag k="highway" v="service"/>
+    <tag k="maxspeed" v="20"/>
+    <tag k="service" v="parking_aisle"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="103363138">
+    <nd ref="281052169"/>
+    <nd ref="5862390133"/>
+    <nd ref="1241687495"/>
+    <nd ref="1241686930"/>
+    <nd ref="1241686750"/>
+    <nd ref="1241687411"/>
+    <nd ref="1193607641"/>
+    <nd ref="1193607643"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxheight" v="4.5"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Чингисийн өргөн чөлөө"/>
+    <tag k="name:en" v="Chinggis Avenue"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="sidewalk:left" v="no"/>
+    <tag k="sidewalk:right" v="separate"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="108195280">
+    <nd ref="1241687183"/>
+    <nd ref="621116817"/>
+    <nd ref="1731587932"/>
+    <nd ref="1252357037"/>
+    <nd ref="1252357000"/>
+    <nd ref="621116815"/>
+    <nd ref="12071971985"/>
+    <nd ref="14366302089"/>
+    <nd ref="1251077603"/>
+    <nd ref="1251077639"/>
+    <nd ref="1251077567"/>
+    <nd ref="2699995788"/>
+    <nd ref="14255924025"/>
+    <nd ref="1251077933"/>
+    <nd ref="1251077738"/>
+    <nd ref="13853085450"/>
+    <nd ref="1204976152"/>
+    <nd ref="10006016924"/>
+    <nd ref="950346853"/>
+    <nd ref="305769946"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed:type" v="MN:urban"/>
+    <tag k="oneway" v="no"/>
+    <tag k="parking:both" v="no"/>
+  </way>
+  <way id="429481491">
+    <nd ref="1241686928"/>
+    <nd ref="305770221"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Чингисийн өргөн чөлөө"/>
+    <tag k="name:en" v="Chinggis Avenue"/>
+    <tag k="name:ru" v="проспект Чингиса"/>
+    <tag k="name:zh" v="成吉思大道"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="sidewalk:left" v="yes"/>
+    <tag k="sidewalk:right" v="separate"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1010690227">
+    <nd ref="5382334389"/>
+    <nd ref="13807749804"/>
+    <nd ref="13807739999"/>
+    <nd ref="1193607630"/>
+    <nd ref="5862390132"/>
+    <nd ref="281052169"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lanes" v="2"/>
+    <tag k="name" v="Чингисийн өргөн чөлөө"/>
+    <tag k="name:en" v="Chinggis Avenue"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="parking:both" v="no"/>
+  </way>
+  <way id="108195283">
+    <nd ref="14127966617"/>
+    <nd ref="14127966608"/>
+    <nd ref="14127966609"/>
+    <nd ref="14127966610"/>
+    <nd ref="14127966611"/>
+    <nd ref="14127966612"/>
+    <nd ref="14127966613"/>
+    <nd ref="14127966614"/>
+    <nd ref="14127966615"/>
+    <nd ref="14127966616"/>
+    <nd ref="1251077711"/>
+    <nd ref="6210968808"/>
+    <nd ref="6210968802"/>
+    <nd ref="6210968803"/>
+    <nd ref="281052350"/>
+    <nd ref="6210968801"/>
+    <nd ref="6210968799"/>
+    <nd ref="6210968800"/>
+    <nd ref="281052171"/>
+    <nd ref="6210968797"/>
+    <nd ref="6210968796"/>
+    <nd ref="6210968798"/>
+    <nd ref="5194484770"/>
+    <nd ref="281052349"/>
+    <nd ref="1270395970"/>
+    <nd ref="6210968787"/>
+    <nd ref="6210968786"/>
+    <nd ref="6210968788"/>
+    <nd ref="1241686972"/>
+    <nd ref="6210968789"/>
+    <nd ref="6210968584"/>
+    <nd ref="6210968791"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="972722160">
+    <nd ref="6210968791"/>
+    <nd ref="9002741754"/>
+    <nd ref="9002741755"/>
+    <nd ref="9002741753"/>
+    <nd ref="9002741756"/>
+    <nd ref="9002741757"/>
+    <nd ref="9002741758"/>
+    <nd ref="12811675811"/>
+    <nd ref="9002741759"/>
+    <nd ref="9002741760"/>
+    <nd ref="9002741761"/>
+    <nd ref="9002741762"/>
+    <nd ref="9002741763"/>
+    <nd ref="9002741764"/>
+    <nd ref="281052351"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="356036695">
+    <nd ref="1241686840"/>
+    <nd ref="1241687289"/>
+    <nd ref="1243618999"/>
+    <nd ref="9932910359"/>
+    <nd ref="1772212185"/>
+    <nd ref="7885702107"/>
+    <tag k="highway" v="primary_link"/>
+    <tag k="lanes" v="2"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="845230981">
+    <nd ref="1268520439"/>
+    <nd ref="9932910799"/>
+    <nd ref="5862396460"/>
+    <nd ref="11601608024"/>
+    <nd ref="9932910373"/>
+    <nd ref="3792265702"/>
+    <nd ref="9932921665"/>
+    <nd ref="11328669713"/>
+    <nd ref="3792265703"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="parking:both" v="no"/>
+  </way>
+  <way id="845269143">
+    <nd ref="7885702107"/>
+    <nd ref="9932910360"/>
+    <nd ref="7885702088"/>
+    <nd ref="5862396498"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Их Монгол улсын гудамж"/>
+    <tag k="name:zh" v="大蒙古街"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1010652040">
+    <nd ref="281051732"/>
+    <nd ref="13843013281"/>
+    <nd ref="9427235364"/>
+    <nd ref="13843013280"/>
+    <nd ref="6127650869"/>
+    <nd ref="9324463945"/>
+    <nd ref="9932900444"/>
+    <nd ref="9324463947"/>
+    <nd ref="12229841059"/>
+    <nd ref="12229841049"/>
+    <nd ref="9214384907"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="1"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1083915589">
+    <nd ref="6124466225"/>
+    <nd ref="12229841100"/>
+    <nd ref="12357595083"/>
+    <nd ref="12229841060"/>
+    <nd ref="12378342773"/>
+    <nd ref="9932900440"/>
+    <nd ref="9932900439"/>
+    <nd ref="9932900445"/>
+    <nd ref="12229841031"/>
+    <nd ref="13843031641"/>
+    <nd ref="13843031640"/>
+    <nd ref="12229841032"/>
+    <nd ref="9932898497"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="1"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="108363945">
+    <nd ref="1243619169"/>
+    <nd ref="1243619134"/>
+    <nd ref="1243618862"/>
+    <tag k="highway" v="secondary_link"/>
+    <tag k="lanes" v="2"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="108363962">
+    <nd ref="1193607640"/>
+    <nd ref="1243618950"/>
+    <nd ref="1243618862"/>
+    <tag k="highway" v="secondary_link"/>
+    <tag k="lanes" v="1"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="375886818">
+    <nd ref="6484694471"/>
+    <nd ref="9043521115"/>
+    <nd ref="12229841096"/>
+    <nd ref="1268520439"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="1"/>
+    <tag k="oneway" v="yes"/>
+  </way>
+  <way id="845230979">
+    <nd ref="1268520439"/>
+    <nd ref="12229841097"/>
+    <nd ref="7984492197"/>
+    <nd ref="7984462174"/>
+    <nd ref="12229841087"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="1"/>
+    <tag k="oneway" v="yes"/>
+  </way>
+  <way id="845269146">
+    <nd ref="1243618862"/>
+    <nd ref="1243618917"/>
+    <nd ref="1227024133"/>
+    <tag k="highway" v="secondary_link"/>
+    <tag k="lanes" v="2"/>
+    <tag k="oneway" v="yes"/>
+  </way>
+  <way id="845269147">
+    <nd ref="1243618862"/>
+    <nd ref="1268520363"/>
+    <nd ref="1243619201"/>
+    <nd ref="1243619115"/>
+    <tag k="highway" v="secondary_link"/>
+    <tag k="lanes" v="1"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="386734655">
+    <nd ref="3900858869"/>
+    <nd ref="9266052774"/>
+    <nd ref="9078359256"/>
+    <nd ref="3900861683"/>
+    <nd ref="9078359255"/>
+    <nd ref="3900861689"/>
+    <nd ref="3900858870"/>
+    <nd ref="3900858871"/>
+    <nd ref="3900858872"/>
+    <nd ref="3900858873"/>
+    <tag k="highway" v="residential"/>
+    <tag k="lanes" v="2"/>
+  </way>
+  <way id="1012079666">
+    <nd ref="3900858873"/>
+    <nd ref="10690938721"/>
+    <nd ref="2468908663"/>
+    <nd ref="13826401152"/>
+    <nd ref="11680790130"/>
+    <nd ref="13380507114"/>
+    <nd ref="11680790116"/>
+    <nd ref="9337255042"/>
+    <nd ref="2468908664"/>
+    <tag k="highway" v="residential"/>
+    <tag k="lanes" v="2"/>
+  </way>
+  <way id="27850179">
+    <nd ref="305120895"/>
+    <nd ref="2541224761"/>
+    <nd ref="1252356933"/>
+    <nd ref="1241686779"/>
+    <nd ref="1241687183"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="1"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="108195290">
+    <nd ref="1241687183"/>
+    <nd ref="1241687491"/>
+    <nd ref="1252356900"/>
+    <nd ref="2541224750"/>
+    <nd ref="1241686928"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="1"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="108195321">
+    <nd ref="1241686928"/>
+    <nd ref="2541224746"/>
+    <nd ref="1241686886"/>
+    <nd ref="947444035"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="1"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="108195370">
+    <nd ref="947444035"/>
+    <nd ref="1241687140"/>
+    <nd ref="2541224755"/>
+    <nd ref="305120895"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="1"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="108363948">
+    <nd ref="1243619066"/>
+    <nd ref="1252356877"/>
+    <nd ref="13098901035"/>
+    <nd ref="11597365004"/>
+    <nd ref="1251077783"/>
+    <nd ref="1243618914"/>
+    <tag k="highway" v="residential"/>
+    <tag k="lanes" v="2"/>
+  </way>
+  <way id="391472239">
+    <nd ref="305120894"/>
+    <nd ref="3946861544"/>
+    <nd ref="3946861546"/>
+    <nd ref="11640648496"/>
+    <nd ref="947444035"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="429481490">
+    <nd ref="305120895"/>
+    <nd ref="1241686928"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Чингисийн өргөн чөлөө"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="709842390">
+    <nd ref="480748221"/>
+    <nd ref="1243619060"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Чингисийн өргөн чөлөө"/>
+    <tag k="name:en" v="Chinggis Avenue"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="709842392">
+    <nd ref="1243619060"/>
+    <nd ref="1731587992"/>
+    <nd ref="1243618914"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Чингисийн өргөн чөлөө"/>
+    <tag k="name:en" v="Chinggis Avenue"/>
+    <tag k="name:ru" v="проспект Чингиса"/>
+    <tag k="name:zh" v="成吉思大道"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="983111148">
+    <nd ref="1255473507"/>
+    <nd ref="9090216781"/>
+    <nd ref="1243618892"/>
+    <nd ref="11382849262"/>
+    <nd ref="13098901043"/>
+    <nd ref="11416752889"/>
+    <nd ref="2942887681"/>
+    <nd ref="1243619060"/>
+    <tag k="highway" v="residential"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed:type" v="MN:urban"/>
+    <tag k="name" v="Б.Ренчингийн Гудамж"/>
+    <tag k="parking:both" v="no"/>
+  </way>
+  <way id="1057551117">
+    <nd ref="1243618914"/>
+    <nd ref="4296330934"/>
+    <nd ref="305120895"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Чингисийн өргөн чөлөө"/>
+    <tag k="name:en" v="Chinggis Avenue"/>
+    <tag k="name:ru" v="проспект Чингиса"/>
+    <tag k="name:zh" v="成吉思大道"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="108195362">
+    <nd ref="480748221"/>
+    <nd ref="8047231634"/>
+    <nd ref="11416752898"/>
+    <nd ref="2694332789"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="П.Гэндэнгийн гудамж"/>
+    <tag k="name:en" v="P. Genden Street"/>
+    <tag k="oneway" v="no"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1057541187">
+    <nd ref="2942887935"/>
+    <nd ref="1264935125"/>
+    <nd ref="1251352656"/>
+    <nd ref="11715715876"/>
+    <nd ref="8995108308"/>
+    <nd ref="4296330935"/>
+    <nd ref="8995108307"/>
+    <nd ref="480748221"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Чингисийн өргөн чөлөө"/>
+    <tag k="name:en" v="Chinggis Avenue"/>
+    <tag k="name:ru" v="проспект Чингиса"/>
+    <tag k="name:zh" v="成吉思大道"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1192432091">
+    <nd ref="280742383"/>
+    <nd ref="1204976237"/>
+    <nd ref="3891698048"/>
+    <nd ref="3952791761"/>
+    <nd ref="1204976113"/>
+    <nd ref="3952791762"/>
+    <nd ref="3952791763"/>
+    <nd ref="3667241352"/>
+    <nd ref="2499019812"/>
+    <nd ref="319634912"/>
+    <nd ref="13830326564"/>
+    <nd ref="1652995415"/>
+    <nd ref="3952791767"/>
+    <nd ref="2513512581"/>
+    <nd ref="2513556396"/>
+    <nd ref="2498171448"/>
+    <nd ref="2498171446"/>
+    <nd ref="305773904"/>
+    <nd ref="2498171444"/>
+    <nd ref="9981966955"/>
+    <nd ref="9981960757"/>
+    <nd ref="2498100450"/>
+    <nd ref="11968993703"/>
+    <nd ref="2498182659"/>
+    <nd ref="4290728381"/>
+    <nd ref="200777982"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lanes:backward" v="2"/>
+    <tag k="lanes:forward" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Бага Тойруу"/>
+    <tag k="name:en" v="Baga Toiruu street"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="81528746">
+    <nd ref="551369575"/>
+    <nd ref="2498065873"/>
+    <nd ref="551369581"/>
+    <tag k="highway" v="living_street"/>
+    <tag k="lanes" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed:type" v="MN:urban"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="sidewalk" v="both"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="109382896">
+    <nd ref="2498065878"/>
+    <nd ref="2498065877"/>
+    <nd ref="1252356888"/>
+    <nd ref="1252357030"/>
+    <tag k="highway" v="service"/>
+  </way>
+  <way id="158632811">
+    <nd ref="1707947327"/>
+    <nd ref="2498065862"/>
+    <nd ref="2498065861"/>
+    <nd ref="2916130737"/>
+    <nd ref="2916130738"/>
+    <nd ref="1270395992"/>
+    <tag k="highway" v="living_street"/>
+    <tag k="parking:both" v="no"/>
+  </way>
+  <way id="161293771">
+    <nd ref="1732841349"/>
+    <nd ref="3973275909"/>
+    <nd ref="3973275910"/>
+    <nd ref="1732841417"/>
+    <nd ref="10609583268"/>
+    <nd ref="1732841379"/>
+    <nd ref="9298575128"/>
+    <nd ref="2498110355"/>
+    <nd ref="2495799132"/>
+    <tag k="highway" v="residential"/>
+    <tag k="lanes" v="2"/>
+    <tag k="name" v="Хуульчдын гудамж"/>
+    <tag k="oneway" v="no"/>
+  </way>
+  <way id="520128635">
+    <nd ref="1707027459"/>
+    <nd ref="9313497473"/>
+    <nd ref="1868250514"/>
+    <nd ref="1707027391"/>
+    <tag k="highway" v="service"/>
+  </way>
+  <way id="1298095086">
+    <nd ref="1707947327"/>
+    <nd ref="950346927"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Бага тойруу"/>
+    <tag k="name:en" v="Baga Toiruu Street"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1298095089">
+    <nd ref="1252357030"/>
+    <nd ref="750022358"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lanes:backward" v="2"/>
+    <tag k="lanes:forward" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Бага Тойруу"/>
+    <tag k="name:en" v="Baga Toiruu street"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1298095090">
+    <nd ref="750022358"/>
+    <nd ref="551369581"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lanes:backward" v="2"/>
+    <tag k="lanes:forward" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Бага Тойруу"/>
+    <tag k="name:en" v="Baga Toiruu street"/>
+    <tag k="parking:left" v="separate"/>
+    <tag k="parking:right" v="no"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1298095092">
+    <nd ref="1732841349"/>
+    <nd ref="1707027391"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lanes:backward" v="2"/>
+    <tag k="lanes:forward" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Бага Тойруу"/>
+    <tag k="name:en" v="Baga Toiruu street"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="27850242">
+    <nd ref="623713910"/>
+    <nd ref="2942887935"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lanes" v="5"/>
+    <tag k="lanes:backward" v="3"/>
+    <tag k="lanes:forward" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Чингисийн өргөн чөлөө"/>
+    <tag k="name:en" v="Chinggis Avenue"/>
+    <tag k="name:zh" v="成吉思大道"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="109266195">
+    <nd ref="1055337888"/>
+    <nd ref="3904550651"/>
+    <nd ref="10275131596"/>
+    <nd ref="14041532300"/>
+    <nd ref="3980900522"/>
+    <nd ref="10275131587"/>
+    <nd ref="4265873087"/>
+    <nd ref="623713900"/>
+    <nd ref="2521595937"/>
+    <nd ref="1707947183"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Жамъян гүний гудамж"/>
+    <tag k="name:en" v="Jamyan Gun Street"/>
+    <tag k="oneway" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="158632817">
+    <nd ref="1055337888"/>
+    <nd ref="2498049527"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Д.Чойдогийн гудамж"/>
+    <tag k="name:en" v="D. Choidog Street"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="290782988">
+    <nd ref="2942887935"/>
+    <nd ref="2942887940"/>
+    <nd ref="2942887944"/>
+    <nd ref="2942887945"/>
+    <nd ref="1707947183"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Жамъян гүний гудамж"/>
+    <tag k="name:en" v="Jamyan Gun Street"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="sidewalk" v="both"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="290782998">
+    <nd ref="1241687100"/>
+    <nd ref="1241686762"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="name" v="Сөүлийн гудамж"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="430348648">
+    <nd ref="1241686844"/>
+    <nd ref="8420678188"/>
+    <nd ref="1241687100"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lanes" v="6"/>
+    <tag k="lanes:backward" v="4"/>
+    <tag k="lanes:forward" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Чингисийн өргөн чөлөө"/>
+    <tag k="name:en" v="Chinggis Avenue"/>
+    <tag k="name:ru" v="проспект Чингиса"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes:backward" v="left|through|through|right"/>
+  </way>
+  <way id="1057540304">
+    <nd ref="281051608"/>
+    <nd ref="8995115031"/>
+    <nd ref="13200695303"/>
+    <nd ref="12115397014"/>
+    <nd ref="2498049475"/>
+    <nd ref="2498049503"/>
+    <nd ref="1055337888"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="4"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Олимпийн гудамж"/>
+    <tag k="name:en" v="Olympic Street"/>
+    <tag k="name:ru" v="Олимпийская улица"/>
+    <tag k="name:zh" v="奥林匹克街"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="27927003">
+    <nd ref="281051732"/>
+    <nd ref="12229859706"/>
+    <nd ref="9932898497"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="4"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="ЮНЭСКО-н гудамж"/>
+    <tag k="name:en" v="UNESCO Street"/>
+    <tag k="name:zh" v="联合国教科文组织街"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="845230967">
+    <nd ref="281051732"/>
+    <nd ref="6127650872"/>
+    <nd ref="7885702091"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Олимпийн гудамж"/>
+    <tag k="name:en" v="Olympic Street"/>
+    <tag k="name:ru" v="Олимпийская улица"/>
+    <tag k="name:zh" v="奥林匹克街"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="sidewalk" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="241658524">
+    <nd ref="281051608"/>
+    <nd ref="8995092983"/>
+    <nd ref="8995092994"/>
+    <nd ref="2498049310"/>
+    <nd ref="1707947092"/>
+    <nd ref="2498049344"/>
+    <nd ref="1054352817"/>
+    <nd ref="12115397035"/>
+    <nd ref="12115397030"/>
+    <nd ref="12115397023"/>
+    <nd ref="13200691294"/>
+    <nd ref="13231380427"/>
+    <nd ref="1653005018"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Элчингийн гудамж"/>
+    <tag k="name:en" v="Ambassador Street"/>
+    <tag k="name:ru" v="Посольская улица"/>
+    <tag k="oneway" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="388104998">
+    <nd ref="14002450300"/>
+    <nd ref="2499084182"/>
+    <nd ref="10786491810"/>
+    <nd ref="7266415033"/>
+    <nd ref="3912758529"/>
+    <nd ref="2499012907"/>
+    <nd ref="280742383"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lanes:backward" v="2"/>
+    <tag k="lanes:forward" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Ж.Самбуугийн гудамж"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="653875593">
+    <nd ref="281051732"/>
+    <nd ref="10006064451"/>
+    <nd ref="11107038387"/>
+    <nd ref="11596817233"/>
+    <nd ref="1707947372"/>
+    <nd ref="14014249274"/>
+    <nd ref="3612052564"/>
+    <nd ref="8995115033"/>
+    <nd ref="281051608"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="4"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Олимпийн гудамж"/>
+    <tag k="name:en" v="Olympic Street"/>
+    <tag k="name:ru" v="Олимпийская улица"/>
+    <tag k="name:zh" v="奥林匹克街"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1057499911">
+    <nd ref="1270396026"/>
+    <nd ref="3952791650"/>
+    <nd ref="6514199912"/>
+    <nd ref="1245746484"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="int_ref" v="AH3"/>
+    <tag k="lane_markings" v="no"/>
+    <tag k="lanes" v="3"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Энх тайваны өргөн чөлөө"/>
+    <tag k="name:en" v="Peace Avenue"/>
+    <tag k="name:zh" v="和平大道"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="ref" v="A0501"/>
+    <tag k="sidewalk" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1057540305">
+    <nd ref="1055337888"/>
+    <nd ref="2499240111"/>
+    <nd ref="14002450298"/>
+    <nd ref="8995093054"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="7"/>
+    <tag k="lanes:backward" v="2"/>
+    <tag k="lanes:forward" v="5"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Олимпийн гудамж"/>
+    <tag k="name:en" v="Olympic Street"/>
+    <tag k="name:ru" v="Олимпийская улица"/>
+    <tag k="name:zh" v="奥林匹克街"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="sidewalk" v="separate"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes:forward" v="left|left|through|through|right"/>
+  </way>
+  <way id="1326469952">
+    <nd ref="1270396026"/>
+    <nd ref="1241686844"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lane_markings" v="no"/>
+    <tag k="lanes" v="6"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Чингисийн өргөн чөлөө"/>
+    <tag k="name:en" v="Chinggis Avenue"/>
+    <tag k="name:ru" v="проспект Чингиса"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="90810926">
+    <nd ref="3911981611"/>
+    <nd ref="1054352912"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="6"/>
+  </way>
+  <way id="90810928">
+    <nd ref="2513512815"/>
+    <nd ref="1270396026"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lane_markings" v="no"/>
+    <tag k="lanes" v="6"/>
+    <tag k="lit" v="no"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="sidewalk" v="no"/>
+  </way>
+  <way id="1527901566">
+    <nd ref="8420678184"/>
+    <nd ref="3952791652"/>
+    <nd ref="1270396026"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="int_ref" v="AH3"/>
+    <tag k="lane_markings" v="no"/>
+    <tag k="lanes" v="3"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Энх тайваны өргөн чөлөө"/>
+    <tag k="name:en" v="Peace Avenue"/>
+    <tag k="name:zh" v="和平大道"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="ref" v="A0501"/>
+    <tag k="sidewalk" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1537180298">
+    <nd ref="8995093057"/>
+    <nd ref="1054352912"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="int_ref" v="AH3"/>
+    <tag k="lanes" v="3"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Энх тайваны өргөн чөлөө"/>
+    <tag k="name:en" v="Peace Avenue"/>
+    <tag k="name:fr" v="Avenue de la Paix"/>
+    <tag k="name:ru" v="проспект Мира"/>
+    <tag k="name:zh" v="和平大道"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="ref" v="A0501"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1537180313">
+    <nd ref="4296330976"/>
+    <nd ref="8420542699"/>
+    <nd ref="3911981611"/>
+    <tag k="bus:lanes" v="yes|yes|designated|yes"/>
+    <tag k="change:lanes" v="yes|not_right|not_left|yes"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="int_ref" v="AH3"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Энх тайваны өргөн чөлөө"/>
+    <tag k="name:en" v="Peace Avenue"/>
+    <tag k="name:zh" v="和平大道"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="ref" v="A0501"/>
+    <tag k="sidewalk:left" v="no"/>
+    <tag k="sidewalk:right" v="separate"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes" v="through|through|none|right"/>
+  </way>
+  <way id="262059428">
+    <nd ref="2677043322"/>
+    <nd ref="3617523594"/>
+    <nd ref="2498203595"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Их тойруу"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="356298475">
+    <nd ref="2498203595"/>
+    <nd ref="3617523292"/>
+    <nd ref="13533679509"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Их тойруу"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="356298483">
+    <nd ref="2677043322"/>
+    <nd ref="13533679509"/>
+    <nd ref="2531768655"/>
+    <nd ref="2086224559"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="name" v="Их тойруу"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="25744722">
+    <nd ref="5171766272"/>
+    <nd ref="5171766273"/>
+    <nd ref="5099654735"/>
+    <nd ref="5171766270"/>
+    <nd ref="5099654736"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Эрхүүгийн гудамж"/>
+    <tag k="name:zh" v="伊尔库茨克街"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="523940224">
+    <nd ref="5099654739"/>
+    <nd ref="5099654740"/>
+    <nd ref="5099654741"/>
+    <nd ref="5099654742"/>
+    <nd ref="5099654736"/>
+    <tag k="highway" v="primary_link"/>
+    <tag k="lanes" v="1"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:right" v="separate"/>
+  </way>
+  <way id="1447389731">
+    <nd ref="5099654736"/>
+    <nd ref="11596616556"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Эрхүүгийн гудамж"/>
+    <tag k="name:zh" v="伊尔库茨克街"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="159140222">
+    <nd ref="724919561"/>
+    <nd ref="2087765343"/>
+    <nd ref="2624472726"/>
+    <nd ref="2624478421"/>
+    <nd ref="5351330522"/>
+    <nd ref="2531768710"/>
+    <nd ref="2531768712"/>
+    <nd ref="5171766263"/>
+    <nd ref="5171766268"/>
+    <nd ref="5171766269"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Их тойруу"/>
+    <tag k="name:ru" v="Их Тойруу"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1012087880">
+    <nd ref="2086204740"/>
+    <nd ref="11677322495"/>
+    <nd ref="11591124220"/>
+    <nd ref="13830335805"/>
+    <nd ref="13830335806"/>
+    <nd ref="13830335801"/>
+    <nd ref="9337344114"/>
+    <nd ref="13830290898"/>
+    <nd ref="13022146389"/>
+    <nd ref="2480164885"/>
+    <nd ref="11591126758"/>
+    <nd ref="3896135675"/>
+    <nd ref="3900324890"/>
+    <nd ref="6236483692"/>
+    <nd ref="6236483691"/>
+    <nd ref="8613936986"/>
+    <nd ref="2086204920"/>
+    <nd ref="12272542452"/>
+    <nd ref="2086204945"/>
+    <nd ref="2086204963"/>
+    <nd ref="8613936985"/>
+    <nd ref="2086204972"/>
+    <nd ref="2086205032"/>
+    <nd ref="2087765348"/>
+    <nd ref="8613936984"/>
+    <nd ref="2086205059"/>
+    <nd ref="8613936983"/>
+    <nd ref="13022182465"/>
+    <nd ref="2086205100"/>
+    <nd ref="8679930266"/>
+    <nd ref="2086205133"/>
+    <nd ref="2087765367"/>
+    <nd ref="11648489433"/>
+    <nd ref="8583507176"/>
+    <nd ref="724896976"/>
+    <nd ref="2086205219"/>
+    <nd ref="2087765396"/>
+    <nd ref="7416998159"/>
+    <nd ref="2087765413"/>
+    <nd ref="11716249108"/>
+    <nd ref="12181381803"/>
+    <nd ref="2087765434"/>
+    <nd ref="2086205318"/>
+    <nd ref="2086205333"/>
+    <nd ref="6236574717"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="4"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Цагдаагийн гудамж"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1543214530">
+    <nd ref="280742186"/>
+    <nd ref="5099654734"/>
+    <nd ref="5171766272"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Эрхүүгийн гудамж"/>
+    <tag k="name:zh" v="伊尔库茨克街"/>
+    <tag k="sidewalk:right" v="separate"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="198490447">
+    <nd ref="2086204738"/>
+    <nd ref="2480164779"/>
+    <nd ref="2086204747"/>
+    <nd ref="9337377348"/>
+    <nd ref="3908852629"/>
+    <nd ref="4511162564"/>
+    <nd ref="2480164773"/>
+    <nd ref="9337361918"/>
+    <nd ref="3908856947"/>
+    <nd ref="2490654921"/>
+    <nd ref="2086204740"/>
+    <tag k="highway" v="residential"/>
+    <tag k="lanes" v="2"/>
+  </way>
+  <way id="533013382">
+    <nd ref="3913973412"/>
+    <nd ref="5171766262"/>
+    <nd ref="5171766261"/>
+    <nd ref="5171766260"/>
+    <nd ref="5171766269"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="4"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Цагдаагийн гудамж"/>
+    <tag k="oneway" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1543214524">
+    <nd ref="14041343135"/>
+    <nd ref="280742186"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Их тойруу"/>
+    <tag k="name:zh" v="大环路"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:right" v="separate"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="908510349">
+    <nd ref="1204976291"/>
+    <nd ref="8844570732"/>
+    <nd ref="8844570729"/>
+    <nd ref="5476898737"/>
+    <tag k="bridge" v="yes"/>
+    <tag k="change:lanes" v="yes|yes|yes"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="layer" v="1"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Бээжингийн гудамж"/>
+    <tag k="name:en" v="Beijing Street"/>
+    <tag k="name:zh" v="北京街"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="104431556">
+    <nd ref="5476898737"/>
+    <nd ref="8435794831"/>
+    <nd ref="6030011272"/>
+    <tag k="bridge" v="yes"/>
+    <tag k="change:lanes" v="no|no|no"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="layer" v="1"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Бээжингийн гудамж"/>
+    <tag k="name:en" v="Beijing Street"/>
+    <tag k="name:zh" v="北京街"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes" v="through|through|through"/>
+  </way>
+  <way id="640061091">
+    <nd ref="5476898737"/>
+    <nd ref="6403492796"/>
+    <tag k="bridge" v="yes"/>
+    <tag k="change:lanes:backward" v="yes|yes|yes"/>
+    <tag k="change:lanes:forward" v="yes|yes|yes"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="6"/>
+    <tag k="lanes:backward" v="3"/>
+    <tag k="lanes:forward" v="3"/>
+    <tag k="layer" v="1"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Бээжингийн гудамж"/>
+    <tag k="name:en" v="Beijing Street"/>
+    <tag k="name:zh" v="北京街"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="568982789">
+    <nd ref="5472991324"/>
+    <nd ref="5472991322"/>
+    <nd ref="5472991321"/>
+    <nd ref="2488976497"/>
+    <nd ref="5472989220"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Их тойруу"/>
+    <tag k="name:ru" v="Их Тойруу"/>
+    <tag k="name:zh" v="大环路"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1332752814">
+    <nd ref="12525528330"/>
+    <nd ref="3496206420"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="4"/>
+    <tag k="oneway" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="88741346">
+    <nd ref="1030079571"/>
+    <nd ref="9324699289"/>
+    <nd ref="8369508646"/>
+    <tag k="highway" v="residential"/>
+    <tag k="lanes" v="2"/>
+    <tag k="lit" v="no"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="sidewalk" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="900933520">
+    <nd ref="8369508647"/>
+    <nd ref="10006043096"/>
+    <nd ref="8369508646"/>
+    <tag k="highway" v="residential"/>
+    <tag k="lanes" v="2"/>
+  </way>
+  <way id="81528759">
+    <nd ref="3250273761"/>
+    <nd ref="8566973270"/>
+    <nd ref="8566973271"/>
+    <nd ref="950346721"/>
+    <nd ref="8566973269"/>
+    <nd ref="8566973265"/>
+    <nd ref="8566973268"/>
+    <nd ref="3250273767"/>
+    <nd ref="8566973266"/>
+    <nd ref="8566973264"/>
+    <nd ref="8566973267"/>
+    <nd ref="950346744"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="source" v="osm-gpx"/>
+  </way>
+  <way id="81528762">
+    <nd ref="950346744"/>
+    <nd ref="3250273772"/>
+    <nd ref="3250273773"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1447092556">
+    <nd ref="2371466427"/>
+    <nd ref="3062408020"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="int_ref" v="AH3"/>
+    <tag k="lanes" v="6"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Цагдаагийн академийн өргөн чөлөө"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="ref" v="A0501"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1447092559">
+    <nd ref="8144694952"/>
+    <nd ref="13925342714"/>
+    <nd ref="2371466427"/>
+    <tag k="highway" v="unclassified"/>
+    <tag k="lanes" v="2"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1327917562">
+    <nd ref="8080736571"/>
+    <nd ref="8078445945"/>
+    <nd ref="11170746802"/>
+    <nd ref="11170746805"/>
+    <nd ref="8083270168"/>
+    <nd ref="1268520217"/>
+    <nd ref="9325911744"/>
+    <nd ref="804743292"/>
+    <nd ref="9325911745"/>
+    <nd ref="8083270150"/>
+    <nd ref="12319473415"/>
+    <nd ref="12319473416"/>
+    <nd ref="3674938037"/>
+    <nd ref="9325911747"/>
+    <nd ref="8084767123"/>
+    <nd ref="280743457"/>
+    <nd ref="8084767146"/>
+    <nd ref="8084807547"/>
+    <tag k="foot" v="no"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="int_ref" v="AH3"/>
+    <tag k="lanes" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Улаанбаатар - Налайх"/>
+    <tag k="name:en" v="Ulaanbaatar - Nalaikh"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="ref" v="A0501"/>
+    <tag k="sidewalk" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1327915931">
+    <nd ref="8080736571"/>
+    <nd ref="10006187027"/>
+    <nd ref="8080736572"/>
+    <nd ref="8080736573"/>
+    <nd ref="8080736574"/>
+    <nd ref="8080736575"/>
+    <nd ref="8080736588"/>
+    <nd ref="8080736576"/>
+    <nd ref="8080736639"/>
+    <nd ref="8080736577"/>
+    <nd ref="8699976599"/>
+    <nd ref="8080736578"/>
+    <nd ref="8080736579"/>
+    <nd ref="8080736580"/>
+    <nd ref="12517429474"/>
+    <nd ref="8080736581"/>
+    <nd ref="12285863494"/>
+    <nd ref="12517429473"/>
+    <tag k="highway" v="living_street"/>
+    <tag k="lane_markings" v="yes"/>
+    <tag k="lanes" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="parking:both" v="no"/>
+    <tag k="sidewalk" v="both"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+
+</osm>

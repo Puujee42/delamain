@@ -1,0 +1,290 @@
+{
+ "note": "REAL: 24 measured JICA 2019-2020 GPS runs (published average speeds). Error = model speed on the routed corridor / published speed - 1. IN-SAMPLE: both parameter sets were fitted to these runs (with speeds averaged over each run's measured start-end window). One run's repeat noise is ~11 %.",
+ "summary": [
+  {
+   "group": "all",
+   "n_runs": 24,
+   "snapshot_mean_abs_err_pct": 14.705028823522005,
+   "snapshot_bias_pct": 1.8168910228978703,
+   "snapshot_step_mean_abs_err_pct": 14.438762493517629,
+   "snapshot_step_bias_pct": 1.139305766411357,
+   "td_mean_abs_err_pct": 11.755775437746586,
+   "td_bias_pct": 1.5516780712938374,
+   "td_step_mean_abs_err_pct": 11.76035433365511,
+   "td_step_bias_pct": 1.5487691371286816,
+   "td_minus_snapshot_abs_err_pct": -2.949253385775419,
+   "ci95": [
+    -4.680924481091614,
+    -1.2545246194867703
+   ],
+   "runs_where_td_closer": 16,
+   "params": "section-13 world (v2 refit on data_osm)"
+  },
+  {
+   "group": "morning runs",
+   "n_runs": 12,
+   "snapshot_mean_abs_err_pct": 13.091383134712215,
+   "snapshot_bias_pct": 3.5201901610796447,
+   "snapshot_step_mean_abs_err_pct": 13.137516495554706,
+   "snapshot_step_bias_pct": 3.223806867757274,
+   "td_mean_abs_err_pct": 13.127069696661037,
+   "td_bias_pct": 3.2107830691845254,
+   "td_step_mean_abs_err_pct": 13.133148419675152,
+   "td_step_bias_pct": 3.202341791767891,
+   "td_minus_snapshot_abs_err_pct": 0.03568656194882114,
+   "ci95": [
+    -0.21354334588473747,
+    0.25049142659613366
+   ],
+   "runs_where_td_closer": 5,
+   "params": "section-13 world (v2 refit on data_osm)"
+  },
+  {
+   "group": "evening runs",
+   "n_runs": 12,
+   "snapshot_mean_abs_err_pct": 16.318674512331793,
+   "snapshot_bias_pct": 0.11359188471609727,
+   "snapshot_step_mean_abs_err_pct": 15.74000849148055,
+   "snapshot_step_bias_pct": -0.9451953349345609,
+   "td_mean_abs_err_pct": 10.384481178832134,
+   "td_bias_pct": -0.10742692659685023,
+   "td_step_mean_abs_err_pct": 10.38756024763507,
+   "td_step_bias_pct": -0.10480351751052745,
+   "td_minus_snapshot_abs_err_pct": -5.9341933334996595,
+   "ci95": [
+    -8.355587002672612,
+    -3.073683157461155
+   ],
+   "runs_where_td_closer": 11,
+   "params": "section-13 world (v2 refit on data_osm)"
+  },
+  {
+   "group": "runs starting 07:00 / 17:00 (out)",
+   "n_runs": 12,
+   "snapshot_mean_abs_err_pct": 19.14601987420698,
+   "snapshot_bias_pct": 7.194811637678725,
+   "snapshot_step_mean_abs_err_pct": 18.48086685281425,
+   "snapshot_step_bias_pct": 5.972261486089674,
+   "td_mean_abs_err_pct": 16.480288486395736,
+   "td_bias_pct": 2.7281079001034096,
+   "td_step_mean_abs_err_pct": 16.485854549998432,
+   "td_step_bias_pct": 2.7096299024926296,
+   "td_minus_snapshot_abs_err_pct": -2.665731387811242,
+   "ci95": [
+    -5.483894812098457,
+    -0.0093289151400735
+   ],
+   "runs_where_td_closer": 7,
+   "params": "section-13 world (v2 refit on data_osm)"
+  },
+  {
+   "group": "return runs (home)",
+   "n_runs": 12,
+   "snapshot_mean_abs_err_pct": 10.264037772837028,
+   "snapshot_bias_pct": -3.5610295918829844,
+   "snapshot_step_mean_abs_err_pct": 10.396658134221008,
+   "snapshot_step_bias_pct": -3.6936499532669607,
+   "td_mean_abs_err_pct": 7.031262389097432,
+   "td_bias_pct": 0.3752482424842652,
+   "td_step_mean_abs_err_pct": 7.0348541173117916,
+   "td_step_bias_pct": 0.3879083717647343,
+   "td_minus_snapshot_abs_err_pct": -3.2327753837395954,
+   "ci95": [
+    -5.741523887372818,
+    -1.1335661818000615
+   ],
+   "runs_where_td_closer": 9,
+   "params": "section-13 world (v2 refit on data_osm)"
+  },
+  {
+   "group": "all",
+   "n_runs": 24,
+   "snapshot_mean_abs_err_pct": 26.068743816558456,
+   "snapshot_bias_pct": 23.281875477477456,
+   "snapshot_step_mean_abs_err_pct": 25.354715377871013,
+   "snapshot_step_bias_pct": 22.470011836375267,
+   "td_mean_abs_err_pct": 25.17780981554967,
+   "td_bias_pct": 22.584824849390547,
+   "td_step_mean_abs_err_pct": 25.16387577881208,
+   "td_step_bias_pct": 22.5657092784996,
+   "td_minus_snapshot_abs_err_pct": -0.8909340010087857,
+   "ci95": [
+    -3.353899992147009,
+    1.6207513151486779
+   ],
+   "runs_where_td_closer": 16,
+   "params": "--published params on data_osm"
+  },
+  {
+   "group": "morning runs",
+   "n_runs": 12,
+   "snapshot_mean_abs_err_pct": 29.120514838402773,
+   "snapshot_bias_pct": 27.260507423713552,
+   "snapshot_step_mean_abs_err_pct": 28.874295392711407,
+   "snapshot_step_bias_pct": 26.93262321203589,
+   "td_mean_abs_err_pct": 28.87961384273136,
+   "td_bias_pct": 26.942410106073662,
+   "td_step_mean_abs_err_pct": 28.871406357143744,
+   "td_step_bias_pct": 26.929734176468312,
+   "td_minus_snapshot_abs_err_pct": -0.24090099567141032,
+   "ci95": [
+    -0.4421552628097813,
+    -0.03109858555799762
+   ],
+   "runs_where_td_closer": 9,
+   "params": "--published params on data_osm"
+  },
+  {
+   "group": "evening runs",
+   "n_runs": 12,
+   "snapshot_mean_abs_err_pct": 23.016972794714146,
+   "snapshot_bias_pct": 19.30324353124136,
+   "snapshot_step_mean_abs_err_pct": 21.83513536303062,
+   "snapshot_step_bias_pct": 18.007400460714653,
+   "td_mean_abs_err_pct": 21.476005788367985,
+   "td_bias_pct": 18.22723959270743,
+   "td_step_mean_abs_err_pct": 21.45634520048041,
+   "td_step_bias_pct": 18.201684380530892,
+   "td_minus_snapshot_abs_err_pct": -1.5409670063461611,
+   "ci95": [
+    -6.45734440764016,
+    3.5877794134739944
+   ],
+   "runs_where_td_closer": 7,
+   "params": "--published params on data_osm"
+  },
+  {
+   "group": "runs starting 07:00 / 17:00 (out)",
+   "n_runs": 12,
+   "snapshot_mean_abs_err_pct": 33.36411280462239,
+   "snapshot_bias_pct": 29.320352422688288,
+   "snapshot_step_mean_abs_err_pct": 32.24954137451838,
+   "snapshot_step_bias_pct": 27.890757189689992,
+   "td_mean_abs_err_pct": 29.298522023820613,
+   "td_bias_pct": 24.11255209150237,
+   "td_step_mean_abs_err_pct": 29.26190306455219,
+   "td_step_bias_pct": 24.06557006392724,
+   "td_minus_snapshot_abs_err_pct": -4.065590780801771,
+   "ci95": [
+    -7.292501035056517,
+    -0.9226229889855532
+   ],
+   "runs_where_td_closer": 10,
+   "params": "--published params on data_osm"
+  },
+  {
+   "group": "return runs (home)",
+   "n_runs": 12,
+   "snapshot_mean_abs_err_pct": 18.77337482849453,
+   "snapshot_bias_pct": 17.243398532266625,
+   "snapshot_step_mean_abs_err_pct": 18.45988938122365,
+   "snapshot_step_bias_pct": 17.04926648306055,
+   "td_mean_abs_err_pct": 21.057097607278727,
+   "td_bias_pct": 21.057097607278727,
+   "td_step_mean_abs_err_pct": 21.065848493071968,
+   "td_step_bias_pct": 21.065848493071968,
+   "td_minus_snapshot_abs_err_pct": 2.2837227787842,
+   "ci95": [
+    -0.2031303688664489,
+    5.247747119978605
+   ],
+   "runs_where_td_closer": 6,
+   "params": "--published params on data_osm"
+  },
+  {
+   "group": "all",
+   "n_runs": 24,
+   "snapshot_mean_abs_err_pct": 13.89376531556484,
+   "snapshot_bias_pct": 1.0052127012491345,
+   "snapshot_step_mean_abs_err_pct": 13.653850706506615,
+   "snapshot_step_bias_pct": 0.44035872278905486,
+   "td_mean_abs_err_pct": 11.002023025119955,
+   "td_bias_pct": 0.6482368261638225,
+   "td_step_mean_abs_err_pct": 10.994170260164267,
+   "td_step_bias_pct": 0.6360990194605449,
+   "td_minus_snapshot_abs_err_pct": -2.891742290444885,
+   "ci95": [
+    -4.4810497814554955,
+    -1.3211085103243716
+   ],
+   "runs_where_td_closer": 16,
+   "params": "--published params on data_ub_full (fitted there)"
+  },
+  {
+   "group": "morning runs",
+   "n_runs": 12,
+   "snapshot_mean_abs_err_pct": 11.435457331938885,
+   "snapshot_bias_pct": 2.913593079350998,
+   "snapshot_step_mean_abs_err_pct": 11.485516109785587,
+   "snapshot_step_bias_pct": 2.6860104525574875,
+   "td_mean_abs_err_pct": 11.479636611931433,
+   "td_bias_pct": 2.6768481384545453,
+   "td_step_mean_abs_err_pct": 11.482032990485806,
+   "td_step_bias_pct": 2.6679086773997756,
+   "td_minus_snapshot_abs_err_pct": 0.04417927999254715,
+   "ci95": [
+    -0.14375934488182582,
+    0.2121579843657993
+   ],
+   "runs_where_td_closer": 5,
+   "params": "--published params on data_ub_full (fitted there)"
+  },
+  {
+   "group": "evening runs",
+   "n_runs": 12,
+   "snapshot_mean_abs_err_pct": 16.352073299190792,
+   "snapshot_bias_pct": -0.9031676768527297,
+   "snapshot_step_mean_abs_err_pct": 15.822185303227643,
+   "snapshot_step_bias_pct": -1.8052930069793771,
+   "td_mean_abs_err_pct": 10.524409438308476,
+   "td_bias_pct": -1.3803744861269003,
+   "td_step_mean_abs_err_pct": 10.506307529842728,
+   "td_step_bias_pct": -1.3957106384786853,
+   "td_minus_snapshot_abs_err_pct": -5.827663860882317,
+   "ci95": [
+    -7.828131075718307,
+    -3.2352352631678087
+   ],
+   "runs_where_td_closer": 11,
+   "params": "--published params on data_ub_full (fitted there)"
+  },
+  {
+   "group": "runs starting 07:00 / 17:00 (out)",
+   "n_runs": 12,
+   "snapshot_mean_abs_err_pct": 17.772546547786835,
+   "snapshot_bias_pct": 5.851561679525401,
+   "snapshot_step_mean_abs_err_pct": 17.192389018355122,
+   "snapshot_step_bias_pct": 4.822182033920512,
+   "td_mean_abs_err_pct": 14.93688003753006,
+   "td_bias_pct": 1.988960224379407,
+   "td_step_mean_abs_err_pct": 14.92306630572539,
+   "td_step_bias_pct": 1.9599328777057534,
+   "td_minus_snapshot_abs_err_pct": -2.83566651025678,
+   "ci95": [
+    -5.300496291471298,
+    -0.43510129813092624
+   ],
+   "runs_where_td_closer": 7,
+   "params": "--published params on data_ub_full (fitted there)"
+  },
+  {
+   "group": "return runs (home)",
+   "n_runs": 12,
+   "snapshot_mean_abs_err_pct": 10.014984083342842,
+   "snapshot_bias_pct": -3.841136277027131,
+   "snapshot_step_mean_abs_err_pct": 10.115312394658114,
+   "snapshot_step_bias_pct": -3.941464588342402,
+   "td_mean_abs_err_pct": 7.067166012709852,
+   "td_bias_pct": -0.692486572051762,
+   "td_step_mean_abs_err_pct": 7.065274214603146,
+   "td_step_bias_pct": -0.6877348387846629,
+   "td_minus_snapshot_abs_err_pct": -2.9478180706329895,
+   "ci95": [
+    -5.150566550032411,
+    -0.9802984525593336
+   ],
+   "runs_where_td_closer": 9,
+   "params": "--published params on data_ub_full (fitted there)"
+  }
+ ]
+}

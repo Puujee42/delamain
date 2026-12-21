@@ -1,0 +1,401 @@
+{
+ "note": "IF the OSM restrictions are right and complete: how many plain TD routes (data_ub_full, the 14.7 central query set) make a forbidden turn, and how much longer the legal routes are. Not an accuracy claim: no real trip checks it.",
+ "source": "OpenStreetMap, osm_base 2026-12-20T12:51:58Z",
+ "places": [
+  "n10245904310",
+  "n13061949469",
+  "n13533679534",
+  "n13926782790",
+  "n14006157854",
+  "n2321375415",
+  "n2492565629",
+  "n2522840107",
+  "n3887645764",
+  "n3902932634",
+  "n3913010919",
+  "n3913956970",
+  "n4029438993",
+  "n4740785126",
+  "n4784632132",
+  "n4785816922",
+  "n4853780240",
+  "n4853794450",
+  "n4907708803",
+  "n4907708836",
+  "n4907708844",
+  "n4907708865",
+  "n4907713705",
+  "n4907715945",
+  "n4907715970",
+  "n4907716134",
+  "n4907716156",
+  "n4907716196",
+  "n4907716197",
+  "n4907724135",
+  "n4907724151",
+  "n4907724221",
+  "n4944938336",
+  "n5240380724",
+  "n5363865815",
+  "n6420171693",
+  "n6442033585",
+  "w116949388",
+  "w301331105",
+  "w862121656"
+ ],
+ "summary": [
+  {
+   "depart": "2026-12-23 07:15",
+   "queries": 1560,
+   "plain_route_breaks_a_restriction": 356,
+   "share_pct": 22.82051282051282,
+   "legal_route_found": 356,
+   "route_changed": 356,
+   "added_min_mean": 1.0981120786517073,
+   "added_min_median": 0.7294000000000551,
+   "added_min_p90": 2.267299999999949,
+   "added_min_max": 5.8648999999999205,
+   "added_pct_mean": 6.702979921720489,
+   "added_km_mean": -0.09743539325842698,
+   "added_km_max": 1.4329999999999998,
+   "added_min_mean_over_all_queries": 0.2505948076923127,
+   "controls": 1204,
+   "controls_identical": 1204,
+   "legal_routes_with_violations": 0
+  },
+  {
+   "depart": "2026-12-23 07:45",
+   "queries": 1560,
+   "plain_route_breaks_a_restriction": 356,
+   "share_pct": 22.82051282051282,
+   "legal_route_found": 356,
+   "route_changed": 356,
+   "added_min_mean": 1.0981120786517073,
+   "added_min_median": 0.7294000000000551,
+   "added_min_p90": 2.267299999999949,
+   "added_min_max": 5.8648999999999205,
+   "added_pct_mean": 6.702979921720489,
+   "added_km_mean": -0.09743539325842698,
+   "added_km_max": 1.4329999999999998,
+   "added_min_mean_over_all_queries": 0.2505948076923127,
+   "controls": 1204,
+   "controls_identical": 1204,
+   "legal_routes_with_violations": 0
+  },
+  {
+   "depart": "2026-12-23 17:15",
+   "queries": 1560,
+   "plain_route_breaks_a_restriction": 151,
+   "share_pct": 9.679487179487179,
+   "legal_route_found": 151,
+   "route_changed": 151,
+   "added_min_mean": 1.9123601909127668,
+   "added_min_median": 1.876554380077323,
+   "added_min_p90": 3.7024779446960565,
+   "added_min_max": 7.15939670857324,
+   "added_pct_mean": 10.173658725451775,
+   "added_km_mean": 0.09531788079470177,
+   "added_km_max": 1.1449999999999987,
+   "added_min_mean_over_all_queries": 0.1851066595050178,
+   "controls": 1409,
+   "controls_identical": 1409,
+   "legal_routes_with_violations": 0
+  },
+  {
+   "depart": "2026-12-23 17:45",
+   "queries": 1560,
+   "plain_route_breaks_a_restriction": 151,
+   "share_pct": 9.679487179487179,
+   "legal_route_found": 151,
+   "route_changed": 151,
+   "added_min_mean": 1.8855052980131903,
+   "added_min_median": 1.875999999999749,
+   "added_min_p90": 3.6876999999997224,
+   "added_min_max": 7.136400000000776,
+   "added_pct_mean": 9.817463535072841,
+   "added_km_mean": 0.08357615894039716,
+   "added_km_max": 1.1449999999999987,
+   "added_min_mean_over_all_queries": 0.1825072435897383,
+   "controls": 1409,
+   "controls_identical": 1409,
+   "legal_routes_with_violations": 0
+  },
+  {
+   "depart": "2026-12-23 18:15",
+   "queries": 1560,
+   "plain_route_breaks_a_restriction": 151,
+   "share_pct": 9.679487179487179,
+   "legal_route_found": 151,
+   "route_changed": 151,
+   "added_min_mean": 1.8852506327081413,
+   "added_min_median": 1.8620814992414125,
+   "added_min_p90": 3.6876999999997224,
+   "added_min_max": 7.136400000000776,
+   "added_pct_mean": 9.816901059312004,
+   "added_km_mean": 0.08357615894039716,
+   "added_km_max": 1.1449999999999987,
+   "added_min_mean_over_all_queries": 0.18248259329418545,
+   "controls": 1409,
+   "controls_identical": 1409,
+   "legal_routes_with_violations": 0
+  },
+  {
+   "depart": "2026-12-23 12:00",
+   "queries": 1560,
+   "plain_route_breaks_a_restriction": 299,
+   "share_pct": 19.166666666666668,
+   "legal_route_found": 299,
+   "route_changed": 299,
+   "added_min_mean": 1.1604712374580344,
+   "added_min_median": 0.8560999999998558,
+   "added_min_p90": 2.4670999999999594,
+   "added_min_max": 6.274000000000228,
+   "added_pct_mean": 6.678127368103367,
+   "added_km_mean": -0.06518394648829445,
+   "added_km_max": 1.335999999999995,
+   "added_min_mean_over_all_queries": 0.22242365384612325,
+   "controls": 1261,
+   "controls_identical": 1261,
+   "legal_routes_with_violations": 0
+  },
+  {
+   "depart": "2026-12-23 21:00",
+   "queries": 1560,
+   "plain_route_breaks_a_restriction": 336,
+   "share_pct": 21.53846153846154,
+   "legal_route_found": 336,
+   "route_changed": 336,
+   "added_min_mean": 1.1220614380967944,
+   "added_min_median": 0.893570211917222,
+   "added_min_p90": 2.0239092472746734,
+   "added_min_max": 5.671045020463225,
+   "added_pct_mean": 7.076088660348402,
+   "added_km_mean": -0.05383928571428582,
+   "added_km_max": 1.4329999999999998,
+   "added_min_mean_over_all_queries": 0.24167477128238649,
+   "controls": 1224,
+   "controls_identical": 1224,
+   "legal_routes_with_violations": 0
+  },
+  {
+   "depart": "2026-12-26 17:45",
+   "queries": 1560,
+   "plain_route_breaks_a_restriction": 151,
+   "share_pct": 9.679487179487179,
+   "legal_route_found": 151,
+   "route_changed": 151,
+   "added_min_mean": 1.8855052980131903,
+   "added_min_median": 1.875999999999749,
+   "added_min_p90": 3.6876999999997224,
+   "added_min_max": 7.136400000000776,
+   "added_pct_mean": 9.817463535072841,
+   "added_km_mean": 0.08357615894039716,
+   "added_km_max": 1.1449999999999987,
+   "added_min_mean_over_all_queries": 0.1825072435897383,
+   "controls": 1409,
+   "controls_identical": 1409,
+   "legal_routes_with_violations": 0
+  },
+  {
+   "depart": "all",
+   "queries": 12480,
+   "plain_route_breaks_a_restriction": 1951,
+   "share_pct": 15.633012820512821,
+   "legal_route_found": 1951,
+   "route_changed": 1951,
+   "added_min_mean": 1.3576172104393804,
+   "added_min_median": 0.9127000000003136,
+   "added_min_p90": 2.863599999999451,
+   "added_min_max": 7.15939670857324,
+   "added_pct_mean": 7.755149201587026,
+   "added_km_mean": -0.02803741670937991,
+   "added_km_max": 1.4329999999999998,
+   "added_min_mean_over_all_queries": 0.21223647256147685,
+   "controls": 10529,
+   "controls_identical": 10529,
+   "legal_routes_with_violations": 0
+  }
+ ],
+ "top_relations": [
+  {
+   "relation": "14108024",
+   "kind": "no_left_turn",
+   "via_node": "J17113",
+   "lat": 47.91623,
+   "lon": 106.920282,
+   "queries": 630,
+   "roads": [
+    "Jamyan Gun Street",
+    "Olympic Street"
+   ]
+  },
+  {
+   "relation": "14108167",
+   "kind": "no_left_turn",
+   "via_node": "J16449",
+   "lat": 47.911608,
+   "lon": 106.914706,
+   "queries": 544,
+   "roads": [
+    "Chinggis Avenue",
+    "residential 108363948"
+   ]
+  },
+  {
+   "relation": "14108032",
+   "kind": "no_left_turn",
+   "via_node": "U05",
+   "lat": 47.915419,
+   "lon": 106.915801,
+   "queries": 302,
+   "roads": [
+    "Chinggis Avenue",
+    "Jamyan Gun Street"
+   ]
+  },
+  {
+   "relation": "14108061",
+   "kind": "no_left_turn",
+   "via_node": "J14640",
+   "lat": 47.915481,
+   "lon": 106.898595,
+   "queries": 278,
+   "roads": [
+    "Peace Avenue",
+    "С.Чоймболын гудамж"
+   ]
+  },
+  {
+   "relation": "14108031",
+   "kind": "no_left_turn",
+   "via_node": "J16623",
+   "lat": 47.915869,
+   "lon": 106.915951,
+   "queries": 132,
+   "roads": [
+    "Chinggis Avenue",
+    "Сөүлийн гудамж"
+   ]
+  },
+  {
+   "relation": "14108162",
+   "kind": "no_left_turn",
+   "via_node": "J16510",
+   "lat": 47.913023,
+   "lon": 106.915112,
+   "queries": 106,
+   "roads": [
+    "Chinggis Avenue",
+    "Б.Ренчингийн Гудамж"
+   ]
+  },
+  {
+   "relation": "14107476",
+   "kind": "no_left_turn",
+   "via_node": "J17053",
+   "lat": 47.9172,
+   "lon": 106.919749,
+   "queries": 100,
+   "roads": [
+    "Peace Avenue",
+    "primary 90810926"
+   ]
+  },
+  {
+   "relation": "14108030",
+   "kind": "no_left_turn",
+   "via_node": "U05",
+   "lat": 47.915419,
+   "lon": 106.915801,
+   "queries": 100,
+   "roads": [
+    "Chinggis Avenue",
+    "Jamyan Gun Street"
+   ]
+  },
+  {
+   "relation": "14108026",
+   "kind": "no_straight_on",
+   "via_node": "J17113",
+   "lat": 47.91623,
+   "lon": 106.920282,
+   "queries": 43,
+   "roads": [
+    "D. Choidog Street",
+    "Jamyan Gun Street"
+   ]
+  },
+  {
+   "relation": "17790026",
+   "kind": "only_straight_on",
+   "via_node": "J14626",
+   "lat": 47.918744,
+   "lon": 106.898415,
+   "queries": 40,
+   "roads": [
+    "Juulchny Street",
+    "Их тойруу"
+   ]
+  },
+  {
+   "relation": "13532379",
+   "kind": "no_right_turn",
+   "via_node": "J18772",
+   "lat": 47.929009,
+   "lon": 106.935385,
+   "queries": 36,
+   "roads": [
+    "Дарь-Эхийн гудамж",
+    "Их тойруу"
+   ]
+  },
+  {
+   "relation": "14108027",
+   "kind": "no_straight_on",
+   "via_node": "J17113",
+   "lat": 47.91623,
+   "lon": 106.920282,
+   "queries": 19,
+   "roads": [
+    "D. Choidog Street",
+    "Jamyan Gun Street"
+   ]
+  },
+  {
+   "relation": "9874126",
+   "kind": "no_left_turn",
+   "via_node": "J16516",
+   "lat": 47.913192,
+   "lon": 106.915161,
+   "queries": 18,
+   "roads": [
+    "Chinggis Avenue",
+    "P. Genden Street"
+   ]
+  },
+  {
+   "relation": "14108169",
+   "kind": "no_left_turn",
+   "via_node": "J16449",
+   "lat": 47.911608,
+   "lon": 106.914706,
+   "queries": 4,
+   "roads": [
+    "Chinggis Avenue",
+    "residential 108363948"
+   ]
+  },
+  {
+   "relation": "14427931",
+   "kind": "no_left_turn",
+   "via_node": "J17460",
+   "lat": 47.912063,
+   "lon": 106.923686,
+   "queries": 4,
+   "roads": [
+    "UNESCO Street",
+    "primary 1083915589"
+   ]
+  }
+ ]
+}

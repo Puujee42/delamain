@@ -1,0 +1,25 @@
+{
+ "a": 0.95,
+ "b_center": 0.3,
+ "b_market": 0.0,
+ "m": {
+  "night|workday": 0.0,
+  "morning|workday": 0.3,
+  "midday|workday": 1.4,
+  "evening|workday": 2.0,
+  "night|weekend_holiday": 0.0,
+  "morning|weekend_holiday": 0.0,
+  "midday|weekend_holiday": 2.0,
+  "evening|weekend_holiday": 2.0
+ },
+ "school_break_shift": -0.2,
+ "fitted": true,
+ "rms_log_error": 0.4218,
+ "level_factor": 0.781,
+ "sources": [
+  "GPS2013",
+  "UB2021",
+  "JICA2020"
+ ],
+ "version": 1
+}

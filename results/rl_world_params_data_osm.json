@@ -1,0 +1,39 @@
+{
+ "a": 0.97,
+ "b_center": 0.2078,
+ "b_market": 0.0,
+ "kappa": {
+  "1": 1.2344,
+  "4": 0.75,
+  "5": 1.2625,
+  "6": 1.6188
+ },
+ "beta": {
+  "1": 0.0243,
+  "4": 0.0352,
+  "5": 0.0086,
+  "6": 0.0961
+ },
+ "m": {
+  "night|workday": 0.0,
+  "morning|workday": 0.6156,
+  "midday|workday": 0.8218,
+  "evening|workday": 2.0,
+  "night|weekend_holiday": 0.0,
+  "morning|weekend_holiday": 0.0,
+  "midday|weekend_holiday": 2.0,
+  "evening|weekend_holiday": 2.0
+ },
+ "level": 0.7857,
+ "school_break_shift": -0.2,
+ "fitted": true,
+ "version": 2,
+ "profile": "smooth",
+ "objective": 58.277,
+ "sources": [
+  "GPS2013",
+  "UB2021",
+  "JICA2020"
+ ],
+ "graph": "data_osm"
+}

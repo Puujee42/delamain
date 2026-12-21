@@ -153,6 +153,33 @@ def run_tests():
         rc2, _, err2 = run("check_trips.py", os.path.join(d, "missing.csv"), "--data", DATA)
         check("CLI: a missing file is an error (exit 2), not a crash", rc2 == 2 and "error" in err2)
 
+    # ---------------- compare_google.py ----------------
+    # Google numbers below are TEST VALUES for the arithmetic, not real Google estimates.
+    import compare_google as CG
+
+    class StubModel:
+        def route(self, o, d, depart, weather):
+            peak = depart.endswith("08:15")
+            return {"model_min": 20.0, "model_km": 8.0, "p_high": 0.3,
+                    "time": "morning_peak" if peak else "off_peak",
+                    "day": "workday" if peak else "weekend_holiday", "school": "term"}
+
+    rows = [{"origin": "A", "destination": "B", "depart": "2026-12-23 08:15", "weather": "clear",
+             "google_min": "18", "google_max": "26"},
+            {"origin": "A", "destination": "B", "depart": "2026-12-26 12:00", "weather": "clear",
+             "google_min": "12", "google_max": "16"},
+            {"origin": "A", "destination": "B", "depart": "2026-12-26 12:00", "weather": "clear",
+             "google_min": "", "google_max": ""}]
+    res = CG.compare(rows, StubModel())
+    check("compare_google: gap = model - middle of Google's range, inside flag",
+          res[0]["gap_min"] == -2.0 and res[0]["inside_range"] == "yes"
+          and res[1]["gap_min"] == 6.0 and res[1]["inside_range"] == "no" and res[1]["gap_pct"] == 42.9)
+    s = CG.summary(res)
+    check("compare_google: summary skips empty rows and splits peak / off-peak",
+          s["n"] == 2 and s["inside"] == 1 and s["mean_gap_min"] == 2.0 and s["mean_abs_gap_min"] == 4.0
+          and s["peak_gap_pct"] == (-9.1, 1) and s["offpeak_gap_pct"] == (42.9, 1))
+    check("compare_google: no Google numbers yet -> no summary", CG.summary(res[2:]) is None)
+
     print("\nALL TESTS PASSED" if ok else "\nSOME TESTS FAILED")
     return ok
 

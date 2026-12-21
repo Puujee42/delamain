@@ -79,6 +79,15 @@ def cong_dist(st):
     if uses_xvi(st):
         return BN.CalendarBN().congestion_dist(st["weather"], st["time"], st.get("day"), st.get("school"))
     return T.congestion_dist(st["weather"], st["time"])
+
+
+# Text-only label (ANALYSIS.md 14.13): every time this window shows comes from the ASSUMED Week XIII / XVI tables,
+# not from the model calibrated to published UB speeds (app.py --published, which this window cannot use).
+# On Sukhbaatar Square -> Buyant-Ukhaa Airport the calibrated model gives 43-55 min where this window gives 28-35.
+UNCALIBRATED_NOTE = ("NOT CALIBRATED: times use ASSUMED congestion tables, not the model fitted to published UB "
+                     "speeds. Calibrated times: python3 app.py --data data_ub_full --published --td "
+                     "--depart 'YYYY-MM-DD HH:MM' (ANALYSIS.md 14.13)")
+UNCALIBRATED_MAP = "NOT CALIBRATED: assumed congestion tables (see the text panel)"
 PURPLE, GREY, RED, DARK, YELLOW = "#5b52a8", "#9aa2c0", "#e5473e", "#1a1f3d", "#f6e985"
 COS_LAT = math.cos(math.radians(47.9))
 
@@ -227,7 +236,8 @@ def summary_text(st, res):
     unit = "min" if st["cost"] == "time" else "km"
     p = res["p"]
     name = lambda i: g.nodes[i][0]
-    lines = [f"{GRAPHS[st['graph']][3]}",
+    lines = [UNCALIBRATED_NOTE, "",
+             f"{GRAPHS[st['graph']][3]}",
              f"weather = {st['weather'] or 'unknown'}, time = {st['time'] or 'unknown'}"
              + (f", day = {st.get('day') or 'unknown'}, school = {st.get('school') or 'unknown'}" if uses_xvi(st) else ""),
              "network: " + ("Week XVI calendar (traffic_bn.py), ASSUMED tables" if uses_xvi(st) else "Week XIII (W, T -> C)"),
@@ -313,6 +323,8 @@ def draw_map(fig, st, res):
         else "no conditions (edges.csv base congestion)"
     ax.set_title(f"{GRAPHS[st['graph']][3]} - {cond}"
                  + (" - road-class" if st["road_class"] and (st["weather"] or st["time"]) else ""), fontsize=11)
+    ax.text(0.01, 0.99, UNCALIBRATED_MAP, transform=ax.transAxes, ha="left", va="top", fontsize=9, color=RED,
+            weight="bold", zorder=7, bbox=dict(facecolor="white", edgecolor=RED, alpha=0.9, boxstyle="round,pad=0.3"))
     if st["graph"] == "osm" or st["graph"].startswith("ub"):
         ax.text(0.01, 0.01, "© OpenStreetMap contributors, ODbL", transform=ax.transAxes, ha="left",
                 va="bottom", fontsize=7, color="#5d647d")

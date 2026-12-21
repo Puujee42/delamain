@@ -1,0 +1,69 @@
+{
+ "source": "OpenStreetMap contributors (ODbL), Overpass, osm_base 2026-12-20T12:51:58Z; data_osm_raw/restrictions_2026-12-20/ub_restrictions_all.osm",
+ "relations": 131,
+ "by_type": {
+  "no_left_turn": 43,
+  "no_right_turn": 12,
+  "no_straight_on": 5,
+  "no_u_turn": 46,
+  "only_right_turn": 6,
+  "only_straight_on": 19
+ },
+ "conditional": 1,
+ "conditional_with_hours_applied": 1,
+ "via_way": 1,
+ "skipped_before_mapping": {
+  "missing from/to/via member": 2
+ },
+ "graphs": {
+  "data_ub_full": {
+   "mapped": 103,
+   "failed": 28,
+   "fail_reasons": {
+    "via is not on the from way (OSM relation error)": 1,
+    "missing from/to/via member": 2,
+    "from way not in the graph (highway=service)": 13,
+    "to way not in the graph (highway=service)": 6,
+    "from way only runs out of the via in the graph (oneway against the restriction: OSM inconsistency)": 3,
+    "from way not in the graph (highway=living_street)": 3
+   },
+   "forbidden_sequences": 109,
+   "mapped_by_type": {
+    "no_left_turn": 27,
+    "no_right_turn": 10,
+    "no_straight_on": 3,
+    "no_u_turn": 41,
+    "only_left_turn": 0,
+    "only_right_turn": 3,
+    "only_straight_on": 19
+   },
+   "mapped_conditional": 1
+  },
+  "data_osm": {
+   "mapped": 88,
+   "failed": 43,
+   "fail_reasons": {
+    "via node is not a graph node": 8,
+    "missing from/to/via member": 2,
+    "from way not in the graph (highway=service)": 13,
+    "from way not in the graph (highway=residential)": 6,
+    "to way not in the graph (highway=service)": 6,
+    "to way not in the graph (highway=residential)": 2,
+    "from way only runs out of the via in the graph (oneway against the restriction: OSM inconsistency)": 3,
+    "from way not in the graph (highway=living_street)": 2,
+    "from way not in the graph (highway=unclassified)": 1
+   },
+   "forbidden_sequences": 93,
+   "mapped_by_type": {
+    "no_left_turn": 19,
+    "no_right_turn": 10,
+    "no_straight_on": 2,
+    "no_u_turn": 38,
+    "only_left_turn": 0,
+    "only_right_turn": 2,
+    "only_straight_on": 17
+   },
+   "mapped_conditional": 1
+  }
+ }
+}

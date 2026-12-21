@@ -1,0 +1,132 @@
+relation,kind,when,status,reason,via_node,forbidden_sequences
+4411814,no_u_turn,,ok,,J21238,J21209>J21238-J21238>J21198
+5315173,only_straight_on,,ok,,J16346,J16404>J16346-J16346>J16382
+5315180,only_straight_on,,ok,,J16441,J16382>J16441-J16441>J16404
+5315183,no_u_turn,,ok,,J16193,J16024>J16193-J16193>J16063
+5318059,no_right_turn,,ok,,J14904,J15001>J14904-J14904>J14950
+5318060,no_right_turn,,ok,,J14871,J14821>J14871-J14871>J14837
+5318061,no_right_turn,,ok,,J14871,J14837>J14871-J14871>J14936
+5318064,only_straight_on,,ok,only_* with no other exit: nothing to forbid,J14950,
+5318066,only_straight_on,,ok,,J14837,J14871>J14837-J14837>J14936;J14871>J14837-J14837>J14871
+5318067,only_straight_on,,ok,,J15353,J15272>J15353-J15353>J15314
+5318068,only_straight_on,,ok,,J14813,J14851>J14813-J14813>J14821
+5318069,no_u_turn,,ok,,J14904,J14821>J14871-J14871>J14904-J14904>J14851
+5318070,no_u_turn,,ok,,J15280,J15314>J15280-J15280>J15403
+5556281,no_u_turn,,ok,,J15088,J15175>J15088-J15088>J15175
+5556282,no_u_turn,,ok,,J15088,J14913>J15088-J15088>J14913
+5556283,no_u_turn,,ok,,J15252,J15248>J15252-J15252>J15248
+6390055,only_straight_on,,ok,,J16382,J16404>J16382-J16382>J16441;J16404>J16382-J16382>J16404
+6390056,only_straight_on,,ok,,J16404,J16382>J16404-J16404>J16346;J16382>J16404-J16404>J16382
+6390057,only_right_turn,,ok,,J16404,J16441>J16404-J16404>J16346;J16441>J16404-J16404>J16382
+6390058,only_right_turn,,ok,,J16382,J16346>J16382-J16382>J16441;J16346>J16382-J16382>J16404
+6415807,no_u_turn,,ok,,U40,J05463>U40-U40>J05471
+9874126,no_left_turn,,ok,,J16516,U05>J16516-J16516>J16599
+9874127,no_u_turn,,ok,,J16516,U05>J16516-J16516>U05
+9874161,no_u_turn,,ok,,J16599,J16516>J16599-J16599>J16516
+10607141,only_right_turn,,fail,via is not on the from way (OSM relation error),,
+10607142,only_right_turn,,fail,missing from/to/via member,,
+10607143,only_straight_on,,ok,,J00292,J00281>J00292-J00292>J00289
+10607144,only_straight_on,,ok,,J00292,J00314>J00292-J00292>J00321
+11594067,no_right_turn,,ok,,J17918,J17878>J17918-J17918>J17944
+11594069,no_right_turn,,ok,,J17786,J17761>J17786-J17786>J17796
+11594070,no_right_turn,,ok,,J17786,J17817>J17786-J17786>J17756
+11594071,no_left_turn,,ok,,J17859,J17838>J17859-J17859>J17819
+11594072,no_u_turn,,ok,,J17859,J18113>J17859-J17859>J18113
+13531865,no_left_turn,,ok,,J16115,J16352>J16115-J16115>J16400
+13532354,no_u_turn,,ok,,J16066,B0005>J16066-J16066>J16024
+13532355,no_left_turn,,fail,from way not in the graph (highway=service),,
+13532378,no_straight_on,,ok,,J20812,J20813>J20812-J20812>J20806
+13532379,no_right_turn,,ok,,J18772,J18872>J18772-J18772>J18734
+13532380,no_right_turn,,ok,,J17807,J17875>J17807-J17807>J17836
+13532381,no_right_turn,,ok,,J17792,J17750>J17792-J17792>J17781
+13549240,no_left_turn,,ok,,J13469,J13455>J13469-J13469>J13473
+13549241,no_left_turn,,fail,from way not in the graph (highway=service),,
+13549242,no_left_turn,,fail,from way not in the graph (highway=service),,
+13549243,no_left_turn,,fail,from way not in the graph (highway=service),,
+13549244,no_straight_on,,fail,from way not in the graph (highway=service),,
+13549245,no_left_turn,,fail,from way not in the graph (highway=service),,
+13549246,no_straight_on,,fail,from way not in the graph (highway=service),,
+13549247,no_left_turn,,fail,to way not in the graph (highway=service),,
+13549248,no_u_turn,,ok,,B0018,J13742>B0018-B0018>J13742
+13549249,no_u_turn,,ok,,J13578,B0018>J13578-J13578>B0018
+13549250,no_u_turn,,ok,,J13521,J13578>J13521-J13521>J13578
+13549251,no_u_turn,,ok,,J13469,J13473>J13469-J13469>J13473
+13549252,no_u_turn,,ok,,J13445,J13469>J13445-J13445>J13469
+13549253,no_left_turn,,fail,to way not in the graph (highway=service),,
+13549254,no_u_turn,,ok,,J13428,J13445>J13428-J13428>J13445
+13549255,no_left_turn,,fail,to way not in the graph (highway=service),,
+13549256,no_u_turn,,ok,,J13445,J13428>J13445-J13445>J13428
+13549257,no_u_turn,,ok,,J13428,J13375>J13428-J13428>J13375
+13549258,no_u_turn,,ok,,J13375,J13428>J13375-J13375>J13428
+13549259,no_left_turn,,fail,from way not in the graph (highway=service),,
+13549260,no_u_turn,,fail,from way not in the graph (highway=service),,
+13549261,no_u_turn,,ok,,J13375,J13363>J13375-J13375>J13363
+13549262,no_left_turn,,fail,to way not in the graph (highway=service),,
+13549263,no_u_turn,,ok,,J13363,J13375>J13363-J13363>J13375
+13549264,no_left_turn,,fail,to way not in the graph (highway=service),,
+13549265,no_u_turn,,ok,,J13363,J13310>J13363-J13363>J13310
+13549266,no_u_turn,,fail,from way not in the graph (highway=service),,
+13549782,no_left_turn,,ok,,J19380,J19379>J19380-J19380>J19342
+13549876,no_left_turn,,ok,,J17843,J17589>J17843-J17843>J17850
+14107476,no_left_turn,,ok,,J17053,J17087>J17053-J17053>J17066
+14107498,no_left_turn,,ok,,J16650,J16587>J16650-J16650>J16654
+14108017,no_left_turn,,ok,,J17284,J17113>J17284-J17284>J17481
+14108018,no_u_turn,,ok,,J17284,J17113>J17284-J17284>J17113
+14108019,no_left_turn,,ok,,J17113,J17136>J17113-J17113>J17284
+14108020,no_left_turn,,ok,,J17113,J17284>J17113-J17113>J16722
+14108021,no_u_turn,,ok,,J17113,J17284>J17113-J17113>J17284
+14108022,no_u_turn,,ok,,J17113,J17090>J17113-J17113>J17090
+14108023,no_left_turn,,ok,,J17113,J17090>J17113-J17113>J17136
+14108024,no_left_turn,,ok,,J17113,J16722>J17113-J17113>J17090
+14108025,no_u_turn,,ok,,J17113,J16722>J17113-J17113>J16722
+14108026,no_straight_on,,ok,,J17113,J16722>J17113-J17113>J17136
+14108027,no_straight_on,,ok,,J17113,J17136>J17113-J17113>J16722
+14108030,no_left_turn,,ok,,U05,U03>U05-U05>J16516
+14108031,no_left_turn,,ok,,J16623,J16565>J16623-J16623>J16636
+14108032,no_left_turn,,ok,,U05,J16615>U05-U05>U03
+14108033,no_u_turn,,ok,,U05,J16615>U05-U05>J16615
+14108061,no_left_turn,,ok,,J14640,J14543>J14640-J14640>J14639
+14108159,no_u_turn,,ok,,J16516,J16599>J16516-J16516>J16599
+14108160,no_u_turn,,ok,,J16516,J16510>J16516-J16516>J16510
+14108161,no_u_turn,,ok,,J16510,J16516>J16510-J16510>J16516
+14108162,no_left_turn,,ok,,J16510,J16272>J16510-J16510>J16516
+14108163,no_left_turn,,ok,,J16510,J16449>J16510-J16510>J16272
+14108164,no_u_turn,,ok,,J16510,J16449>J16510-J16510>J16449
+14108167,no_left_turn,,ok,,J16449,J16404>J16449-J16449>J16410
+14108168,no_u_turn,,ok,,J16449,J16404>J16449-J16449>J16404
+14108169,no_left_turn,,ok,,J16449,J16410>J16449-J16449>J16510
+14108170,no_u_turn,,ok,,J16382,J16318>J16382-J16382>J16318
+14108171,no_u_turn,,ok,,J16404,J16449>J16404-J16404>J16449
+14427931,no_left_turn,,ok,,J17460,J17628>J17460-J17460>J17436
+14454978,no_left_turn,,ok,,J13820,J13837>J13820-J13820>J13822
+14454979,no_left_turn,,ok,,J17066,J16945>J17066-J17066>J17053
+14552660,no_left_turn,,fail,from way not in the graph (highway=service),,
+14552661,no_u_turn,,fail,from way not in the graph (highway=service),,
+14893959,no_right_turn,,fail,from way only runs out of the via in the graph (oneway against the restriction: OSM inconsistency),,
+14893960,no_u_turn,,fail,from way only runs out of the via in the graph (oneway against the restriction: OSM inconsistency),,
+14893961,no_left_turn,,fail,from way only runs out of the via in the graph (oneway against the restriction: OSM inconsistency),,
+14893962,no_left_turn,,ok,,J17436,J17284>J17436-J17436>J17460
+14893963,no_u_turn,,ok,,J17436,J17284>J17436-J17436>J17284
+16671950,no_u_turn,,ok,,J15895,P0199>J15895-J15895>P0199
+16671952,no_u_turn,,fail,missing from/to/via member,,
+17790026,only_straight_on,"days [0, 1, 2, 3, 4, 5, 6] 480-1200",ok,,J14626,J14636>J14626-J14626>J14736;J14636>J14626-J14626>J14636
+17790031,no_left_turn,,ok,,J17385,B0027>J17385-J17385>J17365
+17790218,no_left_turn,,fail,from way not in the graph (highway=living_street),,
+17790219,no_left_turn,,fail,from way not in the graph (highway=living_street),,
+17790220,no_left_turn,,fail,from way not in the graph (highway=service),,
+17790221,no_right_turn,,fail,to way not in the graph (highway=service),,
+17790222,no_u_turn,,ok,,J16068,J16067>J16068-J16068>J16067
+17790223,no_left_turn,,ok,,J16067,J16151>J16067-J16067>J16068
+18186884,no_right_turn,,ok,,J16650,J16636>J16650-J16650>J16696
+18206518,only_right_turn,,fail,from way not in the graph (highway=living_street),,
+19366609,no_u_turn,,ok,,J20597,J20599>J20597-J20597>J20599
+19366610,no_u_turn,,ok,,J20599,J20597>J20599-J20599>J20597
+19786586,only_straight_on,,ok,,J12928,J12948>J12928-J12928>J12982
+19786587,only_straight_on,,ok,,J12928,J12548>J12928-J12928>J12548
+19786588,only_straight_on,,ok,,J12982,J12928>J12982-J12982>J12948
+19786589,only_straight_on,,ok,,J12982,J13310>J12982-J12982>J13310
+19788069,only_right_turn,,ok,,J21706,J21705>J21706-J21706>J21838;J21705>J21706-J21706>J21705
+19792135,only_straight_on,,ok,,J18373,J18094>J18373-J18373>J18093
+19792136,only_straight_on,,ok,,J18373,J18411>J18373-J18373>J18411
+19792144,only_straight_on,,ok,,J17753,J17740>J17753-J17753>J17781
+19792145,only_straight_on,,ok,,J17753,J17781>J17753-J17753>J17781

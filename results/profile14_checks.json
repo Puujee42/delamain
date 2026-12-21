@@ -1,0 +1,314 @@
+{
+ "note": "MODEL (v2 default parameters, data_ub_full) vs published city-level figures. CITY2021 = UB2021 (a fit source): circular. CITY2022, AIRI2024, UNCRD2018 (UNCONFIRMED series), GOGO2026 (search snippet): held-out. None of the published figures is street-level car speed; UNCRD2018 and SUTI2021 are bus speeds. ANALYSIS.md 14.10.",
+ "model_params": {
+  "file": "results/published_calibration.json",
+  "m": {
+   "night|workday": 0.0,
+   "morning|workday": 0.5531,
+   "midday|workday": 0.8281,
+   "evening|workday": 2.0,
+   "night|weekend_holiday": 0.0,
+   "morning|weekend_holiday": 0.0,
+   "midday|weekend_holiday": 2.0,
+   "evening|weekend_holiday": 2.0
+  },
+  "profile": "smooth"
+ },
+ "a_level": {
+  "citywide": {
+   "average_mean_of_3_windows": 16.21410145297232,
+   "average_hourly_07_21": 16.44605290926159,
+   "peak_evening_17_30_19_30": 13.990475932510565,
+   "peak_morning_07_30_09_30": 18.292992857508036,
+   "worst_hour": "18:00",
+   "worst_hour_kmh": 13.855068504293719,
+   "gap_avg_vs_CITY2021_13": 3.2141014529723186,
+   "gap_peak_vs_CITY2021_8.9": 5.090475932510564,
+   "gap_avg_vs_AIRI2024_12": 4.214101452972319,
+   "gap_allday_vs_AIRI2024_12": 4.446052909261589,
+   "peak_evening_inside_CITY2022_8.9_10.8": false,
+   "peak_morning_inside_CITY2022_8.9_10.8": false
+  },
+  "central": {
+   "average_mean_of_3_windows": 10.00773343844927,
+   "average_hourly_07_21": 10.16623556288252,
+   "peak_evening_17_30_19_30": 8.426067406354967,
+   "peak_morning_07_30_09_30": 11.496934056365783,
+   "worst_hour": "18:00",
+   "worst_hour_kmh": 8.334110145998396,
+   "gap_avg_vs_CITY2021_13": -2.9922665615507302,
+   "gap_peak_vs_CITY2021_8.9": -0.47393259364503315,
+   "gap_avg_vs_AIRI2024_12": -1.9922665615507302,
+   "gap_allday_vs_AIRI2024_12": -1.8337644371174804,
+   "peak_evening_inside_CITY2022_8.9_10.8": false,
+   "peak_morning_inside_CITY2022_8.9_10.8": false
+  }
+ },
+ "b_hourly_weekday_kmh": {
+  "citywide": {
+   "06": 19.316460671441856,
+   "07": 18.29299285750799,
+   "08": 18.29299285750799,
+   "09": 18.035330917122963,
+   "10": 16.585342724465836,
+   "11": 16.35883556889831,
+   "12": 16.35883556889831,
+   "13": 16.35883556889831,
+   "14": 16.35883556889831,
+   "15": 16.35883556889831,
+   "16": 16.009258278163372,
+   "17": 14.13449808470162,
+   "18": 13.855068504293719,
+   "19": 15.039640499683047,
+   "20": 18.20543816172414,
+   "21": 22.339656434060117,
+   "22": 23.110710445885,
+   "23": 23.110710445885
+  },
+  "central": {
+   "06": 12.25530554847837,
+   "07": 11.496934056365756,
+   "08": 11.496934056365756,
+   "09": 11.307980118344839,
+   "10": 10.261219462548379,
+   "11": 10.100198852627038,
+   "12": 10.100198852627038,
+   "13": 10.100198852627038,
+   "14": 10.100198852627038,
+   "15": 10.100198852627038,
+   "16": 9.848031158213896,
+   "17": 8.526691207711398,
+   "18": 8.334110145998396,
+   "19": 9.146429275414718,
+   "20": 11.407974136256936,
+   "21": 14.576694286175188,
+   "22": 15.196861051631691,
+   "23": 15.196861051631691
+  }
+ },
+ "b_model_ratios_hour_sets": {
+  "citywide": {
+   "window_kmh": {
+    "morning": 18.164161887315476,
+    "midday": 16.35883556889831,
+    "evening": 14.447354501988382
+   },
+   "midday / morning": 0.9006105357562424,
+   "evening / morning": 0.7953768850781582,
+   "midday / evening": 1.1323066494040035,
+   "06h / 08h": 1.055948625897692,
+   "22h / 18h": 1.6680329251871209
+  },
+  "central": {
+   "window_kmh": {
+    "morning": 11.402457087355298,
+    "midday": 10.100198852627038,
+    "evening": 8.740269710706556
+   },
+   "midday / morning": 0.8857914373409576,
+   "evening / morning": 0.7665251132932601,
+   "midday / evening": 1.155593498476896,
+   "06h / 08h": 1.0659629331084761,
+   "22h / 18h": 1.8234533483971807
+  }
+ },
+ "b_model_ratios_windows": {
+  "citywide": {
+   "midday / morning": 0.8942678596293311,
+   "evening / morning": 0.7647997264028025,
+   "midday / evening": 1.1692837075602467
+  },
+  "central": {
+   "midday / morning": 0.8785123758307235,
+   "evening / morning": 0.7328969066922242,
+   "midday / evening": 1.1986847915564334
+  }
+ },
+ "b_uncrd2018_ratios_UNCONFIRMED": {
+  "window_kmh": {
+   "morning": 10.95,
+   "midday": 11.05,
+   "evening": 11.5
+  },
+  "midday / morning": 1.0091324200913243,
+  "evening / morning": 1.0502283105022832,
+  "midday / evening": 0.9608695652173914,
+  "06h / 08h": 2.8440366972477062,
+  "22h / 18h": 2.6428571428571432
+ },
+ "b_suti2021_image_derived": {
+  "midday / morning": 0.99,
+  "evening / morning": 0.89
+ },
+ "c_windows": {
+  "peaks": {
+   "morning": {
+    "citywide": {
+     "kmh": 18.292992857508036,
+     "E_c": 0.5399296614392047,
+     "p_high": 0.2687661580162905
+    },
+    "central": {
+     "kmh": 11.496934056365783,
+     "E_c": 0.5811628487597124,
+     "p_high": 0.2687661580162905
+    }
+   },
+   "midday": {
+    "citywide": {
+     "kmh": 16.358835568898353,
+     "E_c": 0.589467635115689,
+     "p_high": 0.3447004060511769
+    },
+    "central": {
+     "kmh": 10.100198852627061,
+     "E_c": 0.6362219891762909,
+     "p_high": 0.3447004060511769
+    }
+   },
+   "evening": {
+    "citywide": {
+     "kmh": 13.990475932510565,
+     "E_c": 0.6576419031145654,
+     "p_high": 0.4794560727032504
+    },
+    "central": {
+     "kmh": 8.426067406354967,
+     "E_c": 0.7118587664158461,
+     "p_high": 0.4794560727032504
+    }
+   }
+  },
+  "gogo_and_after": {
+   "10:30-11:30": {
+    "citywide": {
+     "kmh": 16.35883556889831,
+     "E_c": 0.5894676351156904,
+     "p_high": 0.34470040605117774,
+     "kmh_over_morning_peak": 0.8942678596293288,
+     "kmh_over_evening_peak": 1.1692837075602436,
+     "E_c_over_evening_peak": 0.8963352735341158
+    },
+    "central": {
+     "kmh": 10.100198852627038,
+     "E_c": 0.6362219891762925,
+     "p_high": 0.34470040605117774,
+     "kmh_over_morning_peak": 0.8785123758307215,
+     "kmh_over_evening_peak": 1.1986847915564307,
+     "E_c_over_evening_peak": 0.8937474948571906
+    }
+   },
+   "13:30-14:30": {
+    "citywide": {
+     "kmh": 16.35883556889831,
+     "E_c": 0.5894676351156904,
+     "p_high": 0.34470040605117774,
+     "kmh_over_morning_peak": 0.8942678596293288,
+     "kmh_over_evening_peak": 1.1692837075602436,
+     "E_c_over_evening_peak": 0.8963352735341158
+    },
+    "central": {
+     "kmh": 10.100198852627038,
+     "E_c": 0.6362219891762925,
+     "p_high": 0.34470040605117774,
+     "kmh_over_morning_peak": 0.8785123758307215,
+     "kmh_over_evening_peak": 1.1986847915564307,
+     "E_c_over_evening_peak": 0.8937474948571906
+    }
+   },
+   "20:30-21:30": {
+    "citywide": {
+     "kmh": 20.346919918152494,
+     "E_c": 0.4946546005386948,
+     "p_high": 0.20746144470670505,
+     "kmh_over_morning_peak": 1.1122794436450818,
+     "kmh_over_evening_peak": 1.4543407970039857,
+     "E_c_over_evening_peak": 0.752164054930245
+    },
+    "central": {
+     "kmh": 13.017302341005779,
+     "E_c": 0.5308054191617404,
+     "p_high": 0.20746144470670505,
+     "kmh_over_morning_peak": 1.132241193798809,
+     "kmh_over_evening_peak": 1.5448846672159409,
+     "E_c_over_evening_peak": 0.745661139827363
+    }
+   },
+   "11:30-12:30": {
+    "citywide": {
+     "kmh": 16.35883556889831,
+     "E_c": 0.5894676351156904,
+     "p_high": 0.34470040605117774,
+     "kmh_over_morning_peak": 0.8942678596293288,
+     "kmh_over_evening_peak": 1.1692837075602436,
+     "E_c_over_evening_peak": 0.8963352735341158
+    },
+    "central": {
+     "kmh": 10.100198852627038,
+     "E_c": 0.6362219891762925,
+     "p_high": 0.34470040605117774,
+     "kmh_over_morning_peak": 0.8785123758307215,
+     "kmh_over_evening_peak": 1.1986847915564307,
+     "E_c_over_evening_peak": 0.8937474948571906
+    }
+   },
+   "14:30-15:30": {
+    "citywide": {
+     "kmh": 16.35883556889831,
+     "E_c": 0.5894676351156904,
+     "p_high": 0.34470040605117774,
+     "kmh_over_morning_peak": 0.8942678596293288,
+     "kmh_over_evening_peak": 1.1692837075602436,
+     "E_c_over_evening_peak": 0.8963352735341158
+    },
+    "central": {
+     "kmh": 10.100198852627038,
+     "E_c": 0.6362219891762925,
+     "p_high": 0.34470040605117774,
+     "kmh_over_morning_peak": 0.8785123758307215,
+     "kmh_over_evening_peak": 1.1986847915564307,
+     "E_c_over_evening_peak": 0.8937474948571906
+    }
+   },
+   "21:30-22:30": {
+    "citywide": {
+     "kmh": 23.110710445885,
+     "E_c": 0.4517539513169992,
+     "p_high": 0.13586846818981518,
+     "kmh_over_morning_peak": 1.2633640993523714,
+     "kmh_over_evening_peak": 1.6518887961617634,
+     "E_c_over_evening_peak": 0.6869299981912813
+    },
+    "central": {
+     "kmh": 15.196861051631691,
+     "E_c": 0.4831495219341231,
+     "p_high": 0.13586846818981518,
+     "kmh_over_morning_peak": 1.3218185802516003,
+     "kmh_over_evening_peak": 1.8035532258109126,
+     "E_c_over_evening_peak": 0.6787154204291724
+    }
+   }
+  }
+ },
+ "d_weekend_weekday_from_14_9": {
+  "weekend / weekday, morning": {
+   "published_image_derived": 1.6265060240963853,
+   "model": 1.2633640993523745,
+   "gap": -0.36314192474401086
+  },
+  "weekend / weekday, midday": {
+   "published_image_derived": 1.0975609756097562,
+   "model": 0.8469471097707714,
+   "gap": -0.2506138658389848
+  },
+  "weekend / weekday, evening": {
+   "published_image_derived": 1.1959459459459458,
+   "model": 1.0,
+   "gap": -0.19594594594594583
+  },
+  "whole day (REAL Fig 1-60)": {
+   "published": 1.3797356828193834,
+   "model": 0.9828779401723077
+  }
+ }
+}

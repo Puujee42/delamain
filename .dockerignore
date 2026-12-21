@@ -1,0 +1,16 @@
+.git
+__pycache__
+*.pyc
+.pytest_cache
+*.pdf
+*.pptx
+data_osm*
+data_scale
+data_ub
+data_ub_l
+data_ub_m
+data_ub_full_ls
+out
+results
+results_before_*
+fixtures

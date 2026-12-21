@@ -1,0 +1,102 @@
+{
+ "note": "JICA 2012 travel time survey (REAL, 2012; vehicle type not stated) vs MODEL (v2 default parameters, data_ub_full, workday, school term assumed, clear). Each model run is time-averaged over the run's own clock times. 2012 data: compare RATIOS only, not speeds. ANALYSIS.md 14.10.",
+ "model_params": {
+  "file": "results/published_calibration.json",
+  "m": {
+   "night|workday": 0.0,
+   "morning|workday": 0.5531,
+   "midday|workday": 0.8281,
+   "evening|workday": 2.0,
+   "night|weekend_holiday": 0.0,
+   "morning|weekend_holiday": 0.0,
+   "midday|weekend_holiday": 2.0,
+   "evening|weekend_holiday": 2.0
+  },
+  "profile": "smooth"
+ },
+ "routed_km": {
+  "R-1 A": 7.7200000000000015,
+  "R-1 B": 6.611000000000001,
+  "R-2 A": 5.465,
+  "R-2 B": 5.6129999999999995
+ },
+ "published_km": {
+  "R-1 A": 6.72,
+  "R-1 B": 6.57,
+  "R-2 A": 5.37,
+  "R-2 B": 5.77
+ },
+ "max_waypoint_snap_km": {
+  "R-1 A": 0.09554417784963357,
+  "R-1 B": 0.09554417784963357,
+  "R-2 A": 0.005969986133749632,
+  "R-2 B": 0.005969986133749632
+ },
+ "real_period_kmh": {
+  "1 morning": 14.725265739983646,
+  "both morning": 12.064972010645132,
+  "1 off-peak": 18.969487927832315,
+  "both off-peak": 13.640170851130323,
+  "1 evening": 10.71804790953727,
+  "both evening": 11.29290499914104,
+  "2 morning": 9.897751873438802,
+  "2 off-peak": 10.194854202401373,
+  "2 evening": 12.078032920138185
+ },
+ "model_period_kmh": {
+  "1 morning": 14.506633946871556,
+  "both morning": 13.472214980646466,
+  "1 off-peak": 14.287831333223897,
+  "both off-peak": 13.306022552173815,
+  "1 evening": 11.926388420484757,
+  "both evening": 12.97920839370781,
+  "2 morning": 12.302851261040448,
+  "2 off-peak": 12.241174655970136,
+  "2 evening": 14.710122308542449
+ },
+ "real_ratios": {
+  "1": {
+   "off-peak / morning": 1.2882272050496375,
+   "evening / morning": 0.727867876804047
+  },
+  "2": {
+   "off-peak / morning": 1.0300171526586621,
+   "evening / morning": 1.2202804308067468
+  },
+  "both": {
+   "off-peak / morning": 1.1305596763171408,
+   "evening / morning": 0.9360075588386875
+  }
+ },
+ "model_ratios": {
+  "1": {
+   "off-peak / morning": 0.98491706522347,
+   "evening / morning": 0.8221334090432988
+  },
+  "2": {
+   "off-peak / morning": 0.9949868039723747,
+   "evening / morning": 1.1956677355862317
+  },
+  "both": {
+   "off-peak / morning": 0.9876640605341144,
+   "evening / morning": 0.96340567696946
+  }
+ },
+ "gaps_model_minus_real": {
+  "1": {
+   "off-peak / morning": -0.3033101398261675,
+   "evening / morning": 0.09426553223925183
+  },
+  "2": {
+   "off-peak / morning": -0.035030348686287405,
+   "evening / morning": -0.024612695220515013
+  },
+  "both": {
+   "off-peak / morning": -0.14289561578302645,
+   "evening / morning": 0.02739811813077253
+  }
+ },
+ "checks": [
+  "R-1 E-Third: checkpoint times 19:10:34 -> 19:10:37 (under 30 s)"
+ ]
+}

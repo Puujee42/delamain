@@ -1,0 +1,38 @@
+{
+ "note": "pred_range.py: 80 % range around the TD-Dijkstra minutes; q from the 24 JICA runs' leave-one-corridor-out errors; REAL data, 3 corridors, 2 weekdays, peaks only. ANALYSIS.md 14.6.",
+ "method": {
+  "target_coverage": 0.8,
+  "form": "[X*exp(-q), X*exp(+q)], X = TD-Dijkstra minutes (unchanged)",
+  "q": "ceil((n+1)*target)-th smallest |log(measured/predicted)| of the n calibration errors (split conformal)",
+  "held_out_test": "nested leave-one-corridor-out: calibration = other two corridors' 16 runs, each predicted by a v2 refit on the third corridor only (start v1); target corridor predicted by its section-13 fold",
+  "groups": "one pooled band; per-group coverage reported only (no group has >= 10 calibration runs per fold)",
+  "verdict_rule": "k of 24 covered: reached if k >= 20; consistent if 16..19 (exact binomial two-sided p >= 0.05 under 0.80, indicative); below target if k <= 15",
+  "shipped": "q from all 24 leave-one-corridor-out errors (n=24 -> 20th smallest), per graph"
+ },
+ "graphs": {
+  "data_ub_full": {
+   "q": 0.2218676962392662,
+   "target_coverage": 0.8,
+   "n_runs": 24,
+   "heldout_covered": 21,
+   "heldout_n": 24,
+   "heldout_verdict": "reached",
+   "range_pct": [
+    -19.9,
+    24.8
+   ]
+  },
+  "data_osm": {
+   "q": 0.3196918613697297,
+   "target_coverage": 0.8,
+   "n_runs": 24,
+   "heldout_covered": 18,
+   "heldout_n": 24,
+   "heldout_verdict": "consistent",
+   "range_pct": [
+    -27.4,
+    37.7
+   ]
+  }
+ }
+}

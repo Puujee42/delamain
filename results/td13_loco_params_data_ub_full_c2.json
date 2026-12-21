@@ -1,0 +1,41 @@
+{
+ "a": 0.97,
+ "b_center": 0.1078,
+ "b_market": 0.0,
+ "kappa": {
+  "1": 1.4469,
+  "4": 1.1313,
+  "5": 1.0406,
+  "6": 1.5344
+ },
+ "beta": {
+  "1": -0.0516,
+  "4": 0.0133,
+  "5": 0.1055,
+  "6": 0.0914
+ },
+ "m": {
+  "night|workday": 0.0,
+  "morning|workday": 0.5938,
+  "midday|workday": 0.8031,
+  "evening|workday": 2.0,
+  "night|weekend_holiday": 0.0,
+  "morning|weekend_holiday": 0.0,
+  "midday|weekend_holiday": 2.0,
+  "evening|weekend_holiday": 2.0
+ },
+ "level": 0.7951,
+ "school_break_shift": -0.2,
+ "fitted": true,
+ "version": 2,
+ "profile": "smooth",
+ "objective": 51.518,
+ "sources": [
+  "GPS2013",
+  "UB2021",
+  "JICA2020"
+ ],
+ "graph": "data_ub_full",
+ "held_out_corridor": 2,
+ "note": "td_experiments.py jica-loco fold; not used by the app"
+}

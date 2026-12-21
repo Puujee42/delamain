@@ -30,9 +30,22 @@ With neither option the output is exactly the Week XII output.
 --road-class (Week XIV) lets narrow central streets react more than bypasses.
 --expected-time (Week XV) uses E[travel time] instead of time at E[congestion];
 --k-file FILE (Week XV) uses road-class sensitivities fitted by calibrate.py.
+--published --td (section 13.13) routes with time-dependent Dijkstra: each street is timed at the clock
+minute the car reaches it instead of at the departure minute (needs --depart), e.g.
+  python3 app.py --data data_osm --published --td --from-place "Зайсан" --to-place "Сүхбаатарын талбай" \
+                 --depart "2026-12-23 08:15"
+--range (section 14.6) adds "typically A-B min": an 80 % range around the TD time, calibrated on 24 JICA runs
+(3 corridors, 2 weekdays); needs --published --td. --bottlenecks (section 14.7, UNVALIDATED) caps the speed on
+the 5 JICA-measured slow sections during their measured windows on workdays.
+--turn-restrictions (section 14.12, NOT VALIDATED) adds the route that obeys the OpenStreetMap turn restrictions
+(turn_restrictions.py) after the plain --td output; needs --published --td.
+--coverage (section 14.14) prints how many km of the route lie within 300 m of a measured run (JICA 2019-2020 /
+JICA 2012) and says the model speed on the other km is unchecked; with --range it adds a widened range on those km
+by an ASSUMED rule (not calibrated). Needs --published --depart.
 """
 import argparse
 import json
+import os
 import re
 import sys
 import time
@@ -213,6 +226,29 @@ def pick_place(g, rows, prompt):
             return r["node_id"]
 
 
+# Graph-specific refits of the published-speed calibration (ANALYSIS.md 13.16). The default parameters
+# (results/published_calibration.json) were fitted on data_ub_full; on data_osm they come out ~23 % too fast on the
+# JICA corridors, so data_osm uses the v2 refit made on data_osm itself.
+GRAPH_PARAMS = {"data_osm": "results/rl_world_params_data_osm.json"}
+# --bottlenecks with no FILE: the 5 JICA-measured slow sections (bottlenecks.py, ANALYSIS.md 14.7; UNVALIDATED).
+DEFAULT_BOTTLENECKS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "results", "bottlenecks14_jica.json")
+
+
+def published_params(data):
+    """(parameters, note) for --published on graph folder `data`: the graph's own refit if there is one
+    (note says which file), else the default parameters (note None: the output stays as before)."""
+    import os
+    import ub_published as UP
+    name = os.path.basename(os.path.normpath(data))
+    if name in GRAPH_PARAMS:
+        path = os.path.join(os.path.dirname(os.path.abspath(__file__)), GRAPH_PARAMS[name])
+        p = UP.load_params(path)
+        if p.get("graph") != name:
+            raise ValueError(f"{GRAPH_PARAMS[name]} was fitted on {p.get('graph')}, not {name}")
+        return p, f"parameters: {GRAPH_PARAMS[name]} (v2 refitted on {name})"
+    return UP.load_params(), None
+
+
 def interactive(g, rows=None):
     """Interactive menu (by place name / type when the graph has places.csv)."""
     print("=== UBT route finder ===")
@@ -260,7 +296,56 @@ def main():
     ap.add_argument("--day", help="Week XVI network input: workday | weekend (weekend or public holiday)")
     ap.add_argument("--school", help="Week XVI network input: term | break")
     ap.add_argument("--cpd", metavar="FILE", help="CPDs learned by calibrate.py (JSON); uses the Week XVI network")
+    ap.add_argument("--published", action="store_true",
+                    help="use the model calibrated to PUBLISHED UB speeds (ub_published.py); needs --depart")
+    ap.add_argument("--td", action="store_true",
+                    help="with --published: time-dependent Dijkstra, each street timed when the car reaches it "
+                         "(td_route.py); needs --depart")
+    ap.add_argument("--speed-correction", metavar="FILE",
+                    help="with --published: apply an optional speed-table correction (speed_correction.py, ANALYSIS.md 14); "
+                         "the one tested so far was REJECTED")
+    ap.add_argument("--range", action="store_true",
+                    help="with --published --td: also print an 80%% range 'typically A-B min' (pred_range.py, "
+                         "ANALYSIS.md 14.6); calibrated on 24 JICA runs from 3 corridors on 2 days")
+    ap.add_argument("--bottlenecks", nargs="?", const=DEFAULT_BOTTLENECKS, metavar="FILE",
+                    help="with --published: cap the speed on the 5 JICA-measured slow sections during their measured "
+                         "windows, workdays only (bottlenecks.py, ANALYSIS.md 14.7); UNVALIDATED")
+    ap.add_argument("--turn-restrictions", action="store_true",
+                    help="with --published --td: also show the route that obeys the OpenStreetMap turn restrictions "
+                         "(turn_restrictions.py, ANALYSIS.md 14.12); NOT VALIDATED")
+    ap.add_argument("--coverage", action="store_true",
+                    help="with --published: print the km within 300 m of a measured run and the unchecked km; with "
+                         "--range also a range widened on unchecked km by an ASSUMED rule (coverage.py, ANALYSIS.md 14.14)")
+    ap.add_argument("--rl", action="store_true",
+                    help="route with the RL agent v2 (rl_router.py; data_osm, trained destinations only; SYNTHETIC "
+                         "world); needs --from-place, --to-place, --depart")
     a = ap.parse_args()
+    if a.rl:
+        if not (a.from_place and a.to_place and a.depart):
+            ap.error("--rl needs --from-place, --to-place and --depart")
+        import rl_router
+        sys.exit(rl_router.route_report(a.from_place, a.to_place, a.depart,
+                                        rl_router.DEFAULT_DATA if a.data == "." else a.data))
+    if a.speed_correction and not (a.published and a.depart):
+        ap.error("--speed-correction needs --published and --depart")
+    if a.bottlenecks and not (a.published and a.depart):
+        ap.error("--bottlenecks needs --published and --depart")
+    if a.range and not (a.published and a.td and a.depart):
+        ap.error("--range needs --published --td --depart (the range is calibrated on TD-Dijkstra predictions)")
+    if a.range and (a.speed_correction or a.bottlenecks):
+        ap.error("--range is calibrated on plain TD predictions; leave out --speed-correction / --bottlenecks")
+    if a.turn_restrictions and not (a.published and a.td and a.depart):
+        ap.error("--turn-restrictions needs --published --td --depart (the restriction-aware search is TD-Dijkstra)")
+    if a.turn_restrictions and a.range:
+        ap.error("--range is calibrated on plain TD predictions; leave out --turn-restrictions")
+    if a.coverage and not (a.published and a.depart):
+        ap.error("--coverage needs --published --depart (it reports where the calibrated model's speeds are unchecked)")
+    if a.coverage and a.compare:
+        ap.error("--coverage reports one route; leave out --compare")
+    if a.td and not (a.published and a.depart):
+        ap.error("--td needs --published and --depart (the time-of-day table is the published calibration)")
+    if a.td and (a.compare or a.cost != "time" or a.algo != "astar"):
+        ap.error("--td optimises time with its own search; leave out --compare / --cost / --algo")
     global SHOW_ROADS
     SHOW_ROADS = a.roads
     try:
@@ -313,7 +398,62 @@ def main():
         for sc, r in hits:
             print(f"  {r['id']:13} {PL.label(r)}  (node {r['node_id']}, {r['snap_m']} m, score {sc:.2f}){PL.snap_note(r)}")
         return
-    if new_bn:
+    if a.published:
+        if not a.depart:
+            ap.error("--published needs --depart (it uses finer time bands than --time)")
+        import ub_published as UP
+        try:
+            params, params_note = published_params(a.data)
+        except (FileNotFoundError, ValueError) as err:
+            ap.error(str(err))
+        band = None
+        if a.range:
+            import pred_range
+            try:
+                band = pred_range.load_band(a.data)
+            except (OSError, ValueError) as err:
+                ap.error(f"--range: {err}")
+        ov = None
+        if a.bottlenecks:
+            import bottlenecks as BT
+            try:
+                ov = BT.load(a.bottlenecks, g, a.data)
+            except (OSError, ValueError) as err:
+                ap.error(f"--bottlenecks: {err}")
+        corr = None
+        if a.speed_correction:
+            import speed_correction as SC
+            try:
+                corr = SC.load(a.speed_correction)
+            except (OSError, ValueError) as err:
+                ap.error(f"--speed-correction: {err}")
+        streets = UP.Streets(g, rows) if (a.td or corr) else None
+        if a.td:
+            import td_route
+            td_table, _, td_when = td_route.published_table(g, a.depart, weather or "clear", params, streets=streets)
+        g, p, ev = UP.apply_published(g, a.depart, weather or "clear", params, places=rows, streets=streets)
+        bands = ", ".join(f"{b}" if w == 1 else f"{w:.0%} {b}" for b, w in ev["bands"].items() if w > 0)
+        print(f"[Published-calibrated] weather={weather or 'clear'}, time band={bands}, day={ev['day']}, "
+              f"school={ev['school']} -> P(congestion low/medium/high) = {' / '.join(f'{p[l]:.2f}' for l in LEVEL)}"
+              f" | fitted to published UB speeds (" + ("GPS 2013 study + JICA 2019-2020 GPS runs, v2"
+                                                     if params.get("version") == 2 else
+                                                     "GPS 2013 study + 2019-2021 city figures, v1") + "), E[travel time]"
+              + (f" | {params_note}" if params_note else ""))
+        if corr:
+            dep = calendar_ub.parse_departure(a.depart)
+            SC.apply_snapshot(g, corr, dep.hour * 60 + dep.minute)
+            if a.td:
+                td_table = SC.apply_table(td_table, g, streets, params, ev["day"], ev["school"], weather or "clear", corr)
+            print(SC.describe(corr, a.speed_correction))
+            SC.warn(corr, a.speed_correction)
+        if ov:
+            dep = calendar_ub.parse_departure(a.depart)
+            BT.apply_snapshot(g, ov, dep.hour * 60 + dep.minute, ev["day"])
+            if a.td:
+                td_table = BT.apply_table(td_table, g, ov, ev["day"])
+            print(BT.describe(ov))
+            BT.warn()
+    elif new_bn:
         if not (weather or tod or day or school):
             ap.error("the Week XVI network needs at least one of --weather / --time / --depart / --day / --school")
         p = bn.congestion_dist(weather, tod, day, school)
@@ -351,7 +491,23 @@ def main():
     for x in (a.s, a.t):
         if x not in g.nodes:
             sys.exit(f"Unknown node {x}. Use --list.")
+    if a.td:
+        r = td_route.show(g, td_table, a.s, a.t, td_when, ev, names, node_name, road_names if SHOW_ROADS else None)
+        if band and r["path"]:
+            print(pred_range.describe(r["minutes"], band))
+        if a.coverage and r["path"]:
+            import coverage as CV
+            CV.show_td(g, td_table, r, td_when, a.data, band)
+        if a.turn_restrictions and r["path"]:
+            import turn_restrictions as TRS
+            TRS.show(g, td_table, a.s, a.t, td_when, a.data, r, names, road_names if SHOW_ROADS else None)
+        return
     compare(g, a.s, a.t, a.cost) if a.compare else show(g, a.algo, a.s, a.t, a.cost)
+    if a.coverage:
+        path = run_one(g, a.algo, a.s, a.t, a.cost)[0]
+        if path:
+            import coverage as CV
+            CV.show_path(g, path, a.data)
 
 
 if __name__ == "__main__":

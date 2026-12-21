@@ -1,0 +1,1137 @@
+{
+ "note": "REAL data. bias = predicted - measured (negative = model too fast). TD on data_ub_full, v2 refitted without the run's corridor. Groups overlap; centre, road class and corridor are confounded (6 distinct routes).",
+ "busy_definition": {
+  "classes": [
+   "primary",
+   "trunk"
+  ],
+  "min_model_congestion": 0.5,
+  "peak_windows": [
+   "07:00-09:30",
+   "17:00-19:30"
+  ],
+  "busy_run_min_share": 0.5
+ },
+ "td": {
+  "n": 24,
+  "total_sq_log_error": 0.6036451379184749,
+  "overall_bias_share": 0.01424189386616402,
+  "overall_bias_pct": 3.197331936713533,
+  "mean_abs_err_pct": 12.358240839209616,
+  "factors": [
+   {
+    "factor": "start hour",
+    "k_groups": 5,
+    "explained_share": 0.12108293210112078,
+    "chance_share": 0.1714361923711019,
+    "perm_p": 0.62895,
+    "groups": [
+     {
+      "group": "07:00-07:59",
+      "n_runs": 7,
+      "bias_pct": 3.863251439547894,
+      "bias_min": 0.30822018885052366,
+      "mean_abs_err_pct": 16.23724697652738,
+      "share_of_total_sq_error": 0.3944388449602553,
+      "too_few": true
+     },
+     {
+      "group": "08:00-08:59",
+      "n_runs": 5,
+      "bias_pct": -5.197219903794951,
+      "bias_min": -3.5789617222186365,
+      "mean_abs_err_pct": 5.408283491922646,
+      "share_of_total_sq_error": 0.04249491670601267,
+      "too_few": true
+     },
+     {
+      "group": "17:00-17:59",
+      "n_runs": 6,
+      "bias_pct": 1.8304512971800118,
+      "bias_min": -1.686540169522793,
+      "mean_abs_err_pct": 14.955511157998385,
+      "share_of_total_sq_error": 0.4136493331326782,
+      "too_few": true
+     },
+     {
+      "group": "18:00-18:59",
+      "n_runs": 3,
+      "bias_pct": 8.078272524349787,
+      "bias_min": 5.826733786410931,
+      "mean_abs_err_pct": 8.566928776866893,
+      "share_of_total_sq_error": 0.05181581880313552,
+      "too_few": true
+     },
+     {
+      "group": "19:00-19:59",
+      "n_runs": 3,
+      "bias_pct": 13.48726018904495,
+      "bias_min": 8.770408621689425,
+      "mean_abs_err_pct": 13.48726018904495,
+      "share_of_total_sq_error": 0.09760108639791835,
+      "too_few": true
+     }
+    ]
+   },
+   {
+    "factor": "peak vs off-peak (>= half the minutes in a peak window)",
+    "k_groups": 2,
+    "explained_share": 0.06324056176737092,
+    "chance_share": 0.04285904809277547,
+    "perm_p": 0.2369,
+    "groups": [
+     {
+      "group": "off-peak",
+      "n_runs": 3,
+      "bias_pct": 13.48726018904495,
+      "bias_min": 8.770408621689425,
+      "mean_abs_err_pct": 13.48726018904495,
+      "share_of_total_sq_error": 0.09760108639791835,
+      "too_few": true
+     },
+     {
+      "group": "peak",
+      "n_runs": 21,
+      "bias_pct": 1.727342186380473,
+      "bias_min": -0.39887175938302294,
+      "mean_abs_err_pct": 12.196952360661706,
+      "share_of_total_sq_error": 0.9023989136020816,
+      "too_few": false
+     }
+    ]
+   },
+   {
+    "factor": "model congestion level (route-minute mean, median split)",
+    "k_groups": 2,
+    "explained_share": 0.06238891159668802,
+    "chance_share": 0.04285904809277547,
+    "perm_p": 0.2328,
+    "groups": [
+     {
+      "group": "below median",
+      "n_runs": 12,
+      "bias_pct": -1.1070071779329256,
+      "bias_min": -1.8955079570109674,
+      "mean_abs_err_pct": 10.530116633520773,
+      "share_of_total_sq_error": 0.3882394191929206,
+      "too_few": false
+     },
+     {
+      "group": "model congestion above the runs' median",
+      "n_runs": 12,
+      "bias_pct": 7.501671051359991,
+      "bias_min": 3.3900845335130327,
+      "mean_abs_err_pct": 14.186365044898455,
+      "share_of_total_sq_error": 0.6117605808070794,
+      "too_few": false
+     }
+    ]
+   },
+   {
+    "factor": "period",
+    "k_groups": 2,
+    "explained_share": 0.03337048679328659,
+    "chance_share": 0.04285904809277547,
+    "perm_p": 0.3903,
+    "groups": [
+     {
+      "group": "evening",
+      "n_runs": 12,
+      "bias_pct": 6.306608826938691,
+      "bias_min": 2.8060155172636922,
+      "mean_abs_err_pct": 12.991302820477154,
+      "share_of_total_sq_error": 0.563066238333732,
+      "too_few": false
+     },
+     {
+      "group": "morning",
+      "n_runs": 12,
+      "bias_pct": 0.08805504648837503,
+      "bias_min": -1.3114389407616265,
+      "mean_abs_err_pct": 11.725178857942074,
+      "share_of_total_sq_error": 0.4369337616662679,
+      "too_few": false
+     }
+    ]
+   },
+   {
+    "factor": "busy vs not busy (>= half the minutes on busy streets)",
+    "k_groups": 2,
+    "explained_share": 0.006883612132120079,
+    "chance_share": 0.04285904809277547,
+    "perm_p": 0.69905,
+    "groups": [
+     {
+      "group": "busy",
+      "n_runs": 14,
+      "bias_pct": 1.5779356616688105,
+      "bias_min": -0.6600056921606868,
+      "mean_abs_err_pct": 9.53611914133939,
+      "share_of_total_sq_error": 0.3663606284112091,
+      "too_few": false
+     },
+     {
+      "group": "not busy",
+      "n_runs": 10,
+      "bias_pct": 5.464486721776144,
+      "bias_min": 2.7174998608274405,
+      "mean_abs_err_pct": 16.309211216227933,
+      "share_of_total_sq_error": 0.6336393715887909,
+      "too_few": false
+     }
+    ]
+   },
+   {
+    "factor": "direction",
+    "k_groups": 2,
+    "explained_share": 0.00321118199455046,
+    "chance_share": 0.04285904809277547,
+    "perm_p": 0.79,
+    "groups": [
+     {
+      "group": "from centre (home)",
+      "n_runs": 12,
+      "bias_pct": 3.2926462703406565,
+      "bias_min": 2.1976999391637784,
+      "mean_abs_err_pct": 7.833770081685598,
+      "share_of_total_sq_error": 0.19201733183012157,
+      "too_few": false
+     },
+     {
+      "group": "into centre (out)",
+      "n_runs": 12,
+      "bias_pct": 3.102017603086409,
+      "bias_min": -0.7031233626617125,
+      "mean_abs_err_pct": 16.882711596733632,
+      "share_of_total_sq_error": 0.8079826681698784,
+      "too_few": false
+     }
+    ]
+   },
+   {
+    "factor": "survey day (season)",
+    "k_groups": 2,
+    "explained_share": 0.002215320763549117,
+    "chance_share": 0.04285904809277547,
+    "perm_p": 0.82545,
+    "groups": [
+     {
+      "group": "summer",
+      "n_runs": 12,
+      "bias_pct": 4.165050805506356,
+      "bias_min": 1.8832138241996066,
+      "mean_abs_err_pct": 14.301261649820718,
+      "share_of_total_sq_error": 0.5643834940022082,
+      "too_few": false
+     },
+     {
+      "group": "winter",
+      "n_runs": 12,
+      "bias_pct": 2.2296130679207096,
+      "bias_min": -0.38863724769754054,
+      "mean_abs_err_pct": 10.41522002859851,
+      "share_of_total_sq_error": 0.435616505997792,
+      "too_few": false
+     }
+    ]
+   },
+   {
+    "factor": "corridor",
+    "k_groups": 3,
+    "explained_share": 0.0010487439058152134,
+    "chance_share": 0.08571809618555094,
+    "perm_p": 0.9894,
+    "groups": [
+     {
+      "group": "corridor 1",
+      "n_runs": 8,
+      "bias_pct": 3.434144664661677,
+      "bias_min": 1.223742451109735,
+      "mean_abs_err_pct": 16.99005028272641,
+      "share_of_total_sq_error": 0.5618322194083359,
+      "too_few": true
+     },
+     {
+      "group": "corridor 2",
+      "n_runs": 8,
+      "bias_pct": 3.0840758270267625,
+      "bias_min": 0.9947113017414555,
+      "mean_abs_err_pct": 8.29769266373743,
+      "share_of_total_sq_error": 0.1621853923544888,
+      "too_few": true
+     },
+     {
+      "group": "corridor 3",
+      "n_runs": 8,
+      "bias_pct": 3.0737753184521583,
+      "bias_min": 0.023411111901908477,
+      "mean_abs_err_pct": 11.786979571165004,
+      "share_of_total_sq_error": 0.27598238823717525,
+      "too_few": true
+     }
+    ]
+   },
+   {
+    "factor": "road class (>= half the km trunk/primary)",
+    "k_groups": 2,
+    "explained_share": 0.000940093994321118,
+    "chance_share": 0.04285904809277547,
+    "perm_p": 0.88665,
+    "groups": [
+     {
+      "group": "other classes",
+      "n_runs": 8,
+      "bias_pct": 3.434144664661677,
+      "bias_min": 1.223742451109735,
+      "mean_abs_err_pct": 16.99005028272641,
+      "share_of_total_sq_error": 0.5618322194083359,
+      "too_few": true
+     },
+     {
+      "group": "trunk/primary",
+      "n_runs": 16,
+      "bias_pct": 3.07892557273946,
+      "bias_min": 0.509061206821682,
+      "mean_abs_err_pct": 10.042336117451217,
+      "share_of_total_sq_error": 0.438167780591664,
+      "too_few": false
+     }
+    ]
+   },
+   {
+    "factor": "crosses centre (within 1 km of Sukhbaatar Sq)",
+    "k_groups": 2,
+    "explained_share": 0.0005932885450226684,
+    "chance_share": 0.04285904809277547,
+    "perm_p": 0.90735,
+    "groups": [
+     {
+      "group": "no",
+      "n_runs": 8,
+      "bias_pct": 3.0840758270267625,
+      "bias_min": 0.9947113017414555,
+      "mean_abs_err_pct": 8.29769266373743,
+      "share_of_total_sq_error": 0.1621853923544888,
+      "too_few": true
+     },
+     {
+      "group": "yes",
+      "n_runs": 16,
+      "bias_pct": 3.253959991556918,
+      "bias_min": 0.6235767815058217,
+      "mean_abs_err_pct": 14.388514926945707,
+      "share_of_total_sq_error": 0.8378146076455111,
+      "too_few": false
+     }
+    ]
+   }
+  ]
+ },
+ "snapshot": {
+  "n": 24,
+  "total_sq_log_error": 0.7727822660111408,
+  "overall_bias_share": 0.010659832166031405,
+  "overall_bias_pct": 3.4986855961762666,
+  "mean_abs_err_pct": 15.333080104075284,
+  "factors": [
+   {
+    "factor": "start hour",
+    "k_groups": 5,
+    "explained_share": 0.3218469974241861,
+    "chance_share": 0.1720591596232989,
+    "perm_p": 0.0996,
+    "groups": [
+     {
+      "group": "07:00-07:59",
+      "n_runs": 7,
+      "bias_pct": 3.470184890911369,
+      "bias_min": null,
+      "mean_abs_err_pct": 15.984415494515597,
+      "share_of_total_sq_error": 0.3042868142605016,
+      "too_few": true
+     },
+     {
+      "group": "08:00-08:59",
+      "n_runs": 5,
+      "bias_pct": -5.247353179807597,
+      "bias_min": null,
+      "mean_abs_err_pct": 5.411194080187425,
+      "share_of_total_sq_error": 0.03349860195009818,
+      "too_few": true
+     },
+     {
+      "group": "17:00-17:59",
+      "n_runs": 6,
+      "bias_pct": -5.202193339915037,
+      "bias_min": null,
+      "mean_abs_err_pct": 18.653326270813583,
+      "share_of_total_sq_error": 0.3691228531592334,
+      "too_few": true
+     },
+     {
+      "group": "18:00-18:59",
+      "n_runs": 3,
+      "bias_pct": 12.258301984929327,
+      "bias_min": null,
+      "mean_abs_err_pct": 12.258301984929327,
+      "share_of_total_sq_error": 0.06198559296537886,
+      "too_few": true
+     },
+     {
+      "group": "19:00-19:59",
+      "n_runs": 3,
+      "bias_pct": 26.784060018530347,
+      "bias_min": null,
+      "mean_abs_err_pct": 26.784060018530347,
+      "share_of_total_sq_error": 0.23110613766478819,
+      "too_few": true
+     }
+    ]
+   },
+   {
+    "factor": "peak vs off-peak (>= half the minutes in a peak window)",
+    "k_groups": 2,
+    "explained_share": 0.2083378381619607,
+    "chance_share": 0.043014789905824725,
+    "perm_p": 0.0242,
+    "groups": [
+     {
+      "group": "off-peak",
+      "n_runs": 3,
+      "bias_pct": 26.784060018530347,
+      "bias_min": null,
+      "mean_abs_err_pct": 26.784060018530347,
+      "share_of_total_sq_error": 0.23110613766478819,
+      "too_few": true
+     },
+     {
+      "group": "peak",
+      "n_runs": 21,
+      "bias_pct": 0.1722035358399696,
+      "bias_min": null,
+      "mean_abs_err_pct": 13.697225830581704,
+      "share_of_total_sq_error": 0.768893862335212,
+      "too_few": false
+     }
+    ]
+   },
+   {
+    "factor": "direction",
+    "k_groups": 2,
+    "explained_share": 0.06737763563000183,
+    "chance_share": 0.043014789905824725,
+    "perm_p": 0.21145,
+    "groups": [
+     {
+      "group": "from centre (home)",
+      "n_runs": 12,
+      "bias_pct": 7.640964727851625,
+      "bias_min": null,
+      "mean_abs_err_pct": 12.082026086182884,
+      "share_of_total_sq_error": 0.3266727497821804,
+      "too_few": false
+     },
+     {
+      "group": "into centre (out)",
+      "n_runs": 12,
+      "bias_pct": -0.6435935354990919,
+      "bias_min": null,
+      "mean_abs_err_pct": 18.584134121967686,
+      "share_of_total_sq_error": 0.6733272502178198,
+      "too_few": false
+     }
+    ]
+   },
+   {
+    "factor": "busy vs not busy (>= half the minutes on busy streets)",
+    "k_groups": 2,
+    "explained_share": 0.029823032754025907,
+    "chance_share": 0.043014789905824725,
+    "perm_p": 0.4142,
+    "groups": [
+     {
+      "group": "busy",
+      "n_runs": 14,
+      "bias_pct": 0.303607413246833,
+      "bias_min": null,
+      "mean_abs_err_pct": 11.823190583534572,
+      "share_of_total_sq_error": 0.3951818761204092,
+      "too_few": false
+     },
+     {
+      "group": "not busy",
+      "n_runs": 10,
+      "bias_pct": 7.971795052277473,
+      "bias_min": null,
+      "mean_abs_err_pct": 20.24692543283228,
+      "share_of_total_sq_error": 0.6048181238795909,
+      "too_few": false
+     }
+    ]
+   },
+   {
+    "factor": "period",
+    "k_groups": 2,
+    "explained_share": 0.029690758355327074,
+    "chance_share": 0.043014789905824725,
+    "perm_p": 0.4178,
+    "groups": [
+     {
+      "group": "evening",
+      "n_runs": 12,
+      "bias_pct": 7.1594938309074,
+      "bias_min": null,
+      "mean_abs_err_pct": 19.087253636271708,
+      "share_of_total_sq_error": 0.6622145837894003,
+      "too_few": false
+     },
+     {
+      "group": "morning",
+      "n_runs": 12,
+      "bias_pct": -0.16212263855486703,
+      "bias_min": null,
+      "mean_abs_err_pct": 11.578906571878859,
+      "share_of_total_sq_error": 0.33778541621059976,
+      "too_few": false
+     }
+    ]
+   },
+   {
+    "factor": "model congestion level (route-minute mean, median split)",
+    "k_groups": 2,
+    "explained_share": 0.015058617955825247,
+    "chance_share": 0.043014789905824725,
+    "perm_p": 0.55945,
+    "groups": [
+     {
+      "group": "below median",
+      "n_runs": 12,
+      "bias_pct": 0.9031659419443774,
+      "bias_min": null,
+      "mean_abs_err_pct": 12.644195152378105,
+      "share_of_total_sq_error": 0.38722124391360996,
+      "too_few": false
+     },
+     {
+      "group": "model congestion above the runs' median",
+      "n_runs": 12,
+      "bias_pct": 6.094205250408155,
+      "bias_min": null,
+      "mean_abs_err_pct": 18.021965055772462,
+      "share_of_total_sq_error": 0.6127787560863902,
+      "too_few": false
+     }
+    ]
+   },
+   {
+    "factor": "corridor",
+    "k_groups": 3,
+    "explained_share": 0.0017653718561425752,
+    "chance_share": 0.08602957981164945,
+    "perm_p": 0.9823,
+    "groups": [
+     {
+      "group": "corridor 1",
+      "n_runs": 8,
+      "bias_pct": 3.3792807421866704,
+      "bias_min": null,
+      "mean_abs_err_pct": 18.723193717880182,
+      "share_of_total_sq_error": 0.45092158955600525,
+      "too_few": true
+     },
+     {
+      "group": "corridor 2",
+      "n_runs": 8,
+      "bias_pct": 2.3844177703737204,
+      "bias_min": null,
+      "mean_abs_err_pct": 11.02056929100954,
+      "share_of_total_sq_error": 0.17156686048964065,
+      "too_few": true
+     },
+     {
+      "group": "corridor 3",
+      "n_runs": 8,
+      "bias_pct": 4.7323582759684095,
+      "bias_min": null,
+      "mean_abs_err_pct": 16.255477303336132,
+      "share_of_total_sq_error": 0.3775115499543542,
+      "too_few": true
+     }
+    ]
+   },
+   {
+    "factor": "road class (>= half the km trunk/primary)",
+    "k_groups": 2,
+    "explained_share": 0.0008076811799066506,
+    "chance_share": 0.043014789905824725,
+    "perm_p": 0.8934,
+    "groups": [
+     {
+      "group": "other classes",
+      "n_runs": 8,
+      "bias_pct": 3.3792807421866704,
+      "bias_min": null,
+      "mean_abs_err_pct": 18.723193717880182,
+      "share_of_total_sq_error": 0.45092158955600525,
+      "too_few": true
+     },
+     {
+      "group": "trunk/primary",
+      "n_runs": 16,
+      "bias_pct": 3.558388023171065,
+      "bias_min": null,
+      "mean_abs_err_pct": 13.638023297172836,
+      "share_of_total_sq_error": 0.5490784104439947,
+      "too_few": false
+     }
+    ]
+   },
+   {
+    "factor": "survey day (season)",
+    "k_groups": 2,
+    "explained_share": 0.0005206083493139595,
+    "chance_share": 0.043014789905824725,
+    "perm_p": 0.9131,
+    "groups": [
+     {
+      "group": "summer",
+      "n_runs": 12,
+      "bias_pct": 3.9613688974351406,
+      "bias_min": null,
+      "mean_abs_err_pct": 16.213134979257973,
+      "share_of_total_sq_error": 0.5008539732771794,
+      "too_few": false
+     },
+     {
+      "group": "winter",
+      "n_runs": 12,
+      "bias_pct": 3.036002294917393,
+      "bias_min": null,
+      "mean_abs_err_pct": 14.4530252288926,
+      "share_of_total_sq_error": 0.4991460267228207,
+      "too_few": false
+     }
+    ]
+   },
+   {
+    "factor": "crosses centre (within 1 km of Sukhbaatar Sq)",
+    "k_groups": 2,
+    "explained_share": 0.0001585246286559994,
+    "chance_share": 0.043014789905824725,
+    "perm_p": 0.95285,
+    "groups": [
+     {
+      "group": "no",
+      "n_runs": 8,
+      "bias_pct": 2.3844177703737204,
+      "bias_min": null,
+      "mean_abs_err_pct": 11.02056929100954,
+      "share_of_total_sq_error": 0.17156686048964065,
+      "too_few": true
+     },
+     {
+      "group": "yes",
+      "n_runs": 16,
+      "bias_pct": 4.05581950907754,
+      "bias_min": null,
+      "mean_abs_err_pct": 17.489335510608157,
+      "share_of_total_sq_error": 0.8284331395103595,
+      "too_few": false
+     }
+    ]
+   }
+  ]
+ },
+ "sections": [
+  {
+   "street": "Dilav Khutagt Jamsranjav street",
+   "direction": "east",
+   "corridor": 1,
+   "run": "out 07:00-08:34",
+   "km_on_route": 0.0,
+   "mean_dist_centre_km": 4.0126791105342,
+   "measured_kmh": 8.8,
+   "td_kmh": NaN,
+   "section_km": 1.614,
+   "window_avg_kmh": 17.126925080270382,
+   "window_bias_pct_time": -48.61891461102208,
+   "bias_pct_time": null,
+   "model_congestion": null
+  },
+  {
+   "street": "Dilav Khutagt Jamsranjav street",
+   "direction": "east",
+   "corridor": 1,
+   "run": "out 17:00-18:07",
+   "km_on_route": 0.0,
+   "mean_dist_centre_km": 4.0126791105342,
+   "measured_kmh": 7.6,
+   "td_kmh": NaN,
+   "section_km": 1.614,
+   "window_avg_kmh": 11.924156448207802,
+   "window_bias_pct_time": -36.263835240586104,
+   "bias_pct_time": null,
+   "model_congestion": null
+  },
+  {
+   "street": "Dilav Khutagt Jamsranjav street",
+   "direction": "west",
+   "corridor": 1,
+   "run": "home 18:07-19:20",
+   "km_on_route": 0.0,
+   "mean_dist_centre_km": 4.0126791105342,
+   "measured_kmh": 8.7,
+   "td_kmh": NaN,
+   "section_km": 1.614,
+   "window_avg_kmh": 12.71884480300692,
+   "window_bias_pct_time": -31.59756145508441,
+   "bias_pct_time": null,
+   "model_congestion": null
+  },
+  {
+   "street": "Peace Avenue",
+   "direction": "west",
+   "corridor": 2,
+   "run": "out 07:00-08:07",
+   "km_on_route": 0.0,
+   "mean_dist_centre_km": 1.5317719576386604,
+   "measured_kmh": 6.2,
+   "td_kmh": NaN,
+   "section_km": 3.157999999999999,
+   "window_avg_kmh": 16.384196502244855,
+   "window_bias_pct_time": -62.15865697685866,
+   "bias_pct_time": null,
+   "model_congestion": null
+  },
+  {
+   "street": "Peace Avenue",
+   "direction": "west",
+   "corridor": 2,
+   "run": "out 17:00-18:35",
+   "km_on_route": 0.0,
+   "mean_dist_centre_km": 1.5317719576386604,
+   "measured_kmh": 5.8,
+   "td_kmh": NaN,
+   "section_km": 3.157999999999999,
+   "window_avg_kmh": 14.120591244564363,
+   "window_bias_pct_time": -58.9252326652209,
+   "bias_pct_time": null,
+   "model_congestion": null
+  }
+ ],
+ "model_slowest": [
+  {
+   "corridor": 1,
+   "run": "out 07:00-08:34 (morning)",
+   "km_from": 12.937000000000001,
+   "km": 1.0150000000000001,
+   "td_kmh": 10.060020612320994,
+   "model_congestion": 0.5641457659990046,
+   "dist_centre_km": 0.44366451780916233,
+   "roads": "Peace Avenue / Baga Toiruu Street / Baga Toiruu street",
+   "measured_kmh": null
+  },
+  {
+   "corridor": 1,
+   "run": "out 07:00-08:34 (morning)",
+   "km_from": 13.952,
+   "km": 1.031,
+   "td_kmh": 11.72580864053542,
+   "model_congestion": 0.5124145176945257,
+   "dist_centre_km": 0.6710915176776251,
+   "roads": "Ankara street / Д.Дамбын гудамж / L. Laagan Street",
+   "measured_kmh": null
+  },
+  {
+   "corridor": 1,
+   "run": "out 07:00-08:34 (morning)",
+   "km_from": 5.876000000000002,
+   "km": 1.011,
+   "td_kmh": 12.55994654685463,
+   "model_congestion": 0.3647582485618652,
+   "dist_centre_km": 5.299125748079039,
+   "roads": "tertiary 741992062 / tertiary 741992063 / tertiary 199880708",
+   "measured_kmh": null
+  },
+  {
+   "corridor": 1,
+   "run": "home 08:34-09:43 (morning)",
+   "km_from": 0.9369999999999999,
+   "km": 1.035,
+   "td_kmh": 10.047844495044654,
+   "model_congestion": 0.5364791629193888,
+   "dist_centre_km": 0.44366451780916233,
+   "roads": "Д.Дамбын гудамж / Ankara street / Baga Toiruu street",
+   "measured_kmh": null
+  },
+  {
+   "corridor": 1,
+   "run": "home 08:34-09:43 (morning)",
+   "km_from": 0.0,
+   "km": 0.937,
+   "td_kmh": 11.988086545927164,
+   "model_congestion": 0.5477328078925039,
+   "dist_centre_km": 0.9307771528500324,
+   "roads": "residential 1512056098 / Э.Галданбошготын гудамж / Чингэлтэйн тойрог",
+   "measured_kmh": null
+  },
+  {
+   "corridor": 1,
+   "run": "home 08:34-09:43 (morning)",
+   "km_from": 6.975999999999999,
+   "km": 1.019,
+   "td_kmh": 13.215518206894338,
+   "model_congestion": 0.4867536616388354,
+   "dist_centre_km": 4.67978706782166,
+   "roads": "Peace Avenue / Москвагийн гудамж / residential 1154435894",
+   "measured_kmh": null
+  },
+  {
+   "corridor": 1,
+   "run": "out 17:00-18:07 (evening)",
+   "km_from": 13.952,
+   "km": 1.031,
+   "td_kmh": 6.811997177930142,
+   "model_congestion": 0.7246234865986284,
+   "dist_centre_km": 0.6710915176776251,
+   "roads": "Ankara street / Д.Дамбын гудамж / L. Laagan Street",
+   "measured_kmh": null
+  },
+  {
+   "corridor": 1,
+   "run": "out 17:00-18:07 (evening)",
+   "km_from": 12.937000000000001,
+   "km": 1.0150000000000001,
+   "td_kmh": 7.320320539228348,
+   "model_congestion": 0.7272371063863815,
+   "dist_centre_km": 0.44366451780916233,
+   "roads": "Peace Avenue / Baga Toiruu Street / Baga Toiruu street",
+   "measured_kmh": null
+  },
+  {
+   "corridor": 1,
+   "run": "out 17:00-18:07 (evening)",
+   "km_from": 14.983000000000002,
+   "km": 0.317,
+   "td_kmh": 7.945520731758288,
+   "model_congestion": 0.7922195329547744,
+   "dist_centre_km": 1.3873724003934198,
+   "roads": "Чингэлтэйн тойрог / Э.Галданбошготын гудамж",
+   "measured_kmh": null
+  },
+  {
+   "corridor": 1,
+   "run": "home 18:07-19:20 (evening)",
+   "km_from": 0.9369999999999999,
+   "km": 1.035,
+   "td_kmh": 6.563057760479282,
+   "model_congestion": 0.7293575700761953,
+   "dist_centre_km": 0.44366451780916233,
+   "roads": "Д.Дамбын гудамж / Ankara street / Baga Toiruu street",
+   "measured_kmh": null
+  },
+  {
+   "corridor": 1,
+   "run": "home 18:07-19:20 (evening)",
+   "km_from": 0.0,
+   "km": 0.937,
+   "td_kmh": 7.073429065450276,
+   "model_congestion": 0.7419141106259998,
+   "dist_centre_km": 0.9307771528500324,
+   "roads": "residential 1512056098 / Э.Галданбошготын гудамж / Чингэлтэйн тойрог",
+   "measured_kmh": null
+  },
+  {
+   "corridor": 1,
+   "run": "home 18:07-19:20 (evening)",
+   "km_from": 3.926000000000001,
+   "km": 0.8540000000000002,
+   "td_kmh": 9.337896137154944,
+   "model_congestion": 0.7184315887860225,
+   "dist_centre_km": 2.134279928231487,
+   "roads": "Jalkhanz Khutagt Damdinbazar street",
+   "measured_kmh": null
+  },
+  {
+   "corridor": 2,
+   "run": "out 07:00-08:07 (morning)",
+   "km_from": 4.988000000000001,
+   "km": 0.8519999999999999,
+   "td_kmh": 8.74509013610631,
+   "model_congestion": 0.5948573366433468,
+   "dist_centre_km": 2.114883252333096,
+   "roads": "B. Dorj Street",
+   "measured_kmh": null
+  },
+  {
+   "corridor": 2,
+   "run": "out 07:00-08:07 (morning)",
+   "km_from": 12.947999999999993,
+   "km": 0.9209999999999999,
+   "td_kmh": 10.45087495738081,
+   "model_congestion": 0.6308858566940336,
+   "dist_centre_km": 1.5698235595124486,
+   "roads": "Нарны зам / Narny road",
+   "measured_kmh": null
+  },
+  {
+   "corridor": 2,
+   "run": "out 07:00-08:07 (morning)",
+   "km_from": 3.9259999999999997,
+   "km": 1.062,
+   "td_kmh": 10.70670912489605,
+   "model_congestion": 0.6547206930271523,
+   "dist_centre_km": 1.743319043007506,
+   "roads": "Дарь-Эхийн гудамж / Их тойруу / Сансарын Тойрог",
+   "measured_kmh": null
+  },
+  {
+   "corridor": 2,
+   "run": "home 08:07-09:12 (morning)",
+   "km_from": 0.936,
+   "km": 0.7649999999999999,
+   "td_kmh": 9.08462165791806,
+   "model_congestion": 0.6301402459469344,
+   "dist_centre_km": 1.716973248683631,
+   "roads": "Нарны зам",
+   "measured_kmh": null
+  },
+  {
+   "corridor": 2,
+   "run": "home 08:07-09:12 (morning)",
+   "km_from": 8.957,
+   "km": 0.958,
+   "td_kmh": 10.080160226143859,
+   "model_congestion": 0.6208635000875843,
+   "dist_centre_km": 1.9384424396642213,
+   "roads": "B. Dorj Street / primary 90810929 / Сансарын Тойрог",
+   "measured_kmh": null
+  },
+  {
+   "corridor": 2,
+   "run": "home 08:07-09:12 (morning)",
+   "km_from": 1.7010000000000003,
+   "km": 0.313,
+   "td_kmh": 10.383700477890947,
+   "model_congestion": 0.5733461059072412,
+   "dist_centre_km": 2.3992753793653483,
+   "roads": "Нарны зам",
+   "measured_kmh": null
+  },
+  {
+   "corridor": 2,
+   "run": "out 17:00-18:35 (evening)",
+   "km_from": 4.988000000000001,
+   "km": 0.8519999999999999,
+   "td_kmh": 6.400206466259273,
+   "model_congestion": 0.7385972984810724,
+   "dist_centre_km": 2.114883252333096,
+   "roads": "B. Dorj Street",
+   "measured_kmh": null
+  },
+  {
+   "corridor": 2,
+   "run": "out 17:00-18:35 (evening)",
+   "km_from": 12.947999999999993,
+   "km": 0.9209999999999999,
+   "td_kmh": 7.354856436677605,
+   "model_congestion": 0.7623935693054954,
+   "dist_centre_km": 1.5698235595124486,
+   "roads": "Нарны зам / Narny road",
+   "measured_kmh": null
+  },
+  {
+   "corridor": 2,
+   "run": "out 17:00-18:35 (evening)",
+   "km_from": 3.9259999999999997,
+   "km": 1.062,
+   "td_kmh": 7.825286957102681,
+   "model_congestion": 0.7638622741730694,
+   "dist_centre_km": 1.743319043007506,
+   "roads": "Дарь-Эхийн гудамж / Их тойруу / Сансарын Тойрог",
+   "measured_kmh": null
+  },
+  {
+   "corridor": 2,
+   "run": "home 18:35-19:54 (evening)",
+   "km_from": 0.936,
+   "km": 0.7649999999999999,
+   "td_kmh": 6.579793957532198,
+   "model_congestion": 0.7614957426557543,
+   "dist_centre_km": 1.716973248683631,
+   "roads": "Нарны зам",
+   "measured_kmh": null
+  },
+  {
+   "corridor": 2,
+   "run": "home 18:35-19:54 (evening)",
+   "km_from": 1.7010000000000003,
+   "km": 0.313,
+   "td_kmh": 7.240401050546585,
+   "model_congestion": 0.7282348546737731,
+   "dist_centre_km": 2.3992753793653483,
+   "roads": "Нарны зам",
+   "measured_kmh": null
+  },
+  {
+   "corridor": 2,
+   "run": "home 18:35-19:54 (evening)",
+   "km_from": 8.957,
+   "km": 0.958,
+   "td_kmh": 7.858250599025077,
+   "model_congestion": 0.7119946304661111,
+   "dist_centre_km": 1.9384424396642213,
+   "roads": "B. Dorj Street / primary 90810929 / Сансарын Тойрог",
+   "measured_kmh": null
+  },
+  {
+   "corridor": 3,
+   "run": "out 07:00-08:25 (morning)",
+   "km_from": 7.917999999999996,
+   "km": 1.021,
+   "td_kmh": 7.5916232110524255,
+   "model_congestion": 0.6386962476490763,
+   "dist_centre_km": 0.9945411720265245,
+   "roads": "Beijing Street / Залуучуудын гудамж / Сансарын тунел",
+   "measured_kmh": null
+  },
+  {
+   "corridor": 3,
+   "run": "out 07:00-08:25 (morning)",
+   "km_from": 5.969999999999997,
+   "km": 1.009,
+   "td_kmh": 8.217045205175033,
+   "model_congestion": 0.6405981228609234,
+   "dist_centre_km": 0.11556562620754067,
+   "roads": "Ikh Surguulyn street / Ж.Самбуугийн гудамж / Beijing Street",
+   "measured_kmh": null
+  },
+  {
+   "corridor": 3,
+   "run": "out 07:00-08:25 (morning)",
+   "km_from": 4.957999999999998,
+   "km": 1.012,
+   "td_kmh": 9.494941652149546,
+   "model_congestion": 0.548120351079371,
+   "dist_centre_km": 0.20064727432302149,
+   "roads": "Peace Avenue / Baga Toiruu Street / primary 90810926",
+   "measured_kmh": null
+  },
+  {
+   "corridor": 3,
+   "run": "home 08:25-10:00 (morning)",
+   "km_from": 5.755999999999999,
+   "km": 1.098,
+   "td_kmh": 7.28570593475053,
+   "model_congestion": 0.6423923402920895,
+   "dist_centre_km": 1.5335750541867141,
+   "roads": "Залуучуудын гудамж / Сансарын тунел / Их тойруу",
+   "measured_kmh": null
+  },
+  {
+   "corridor": 3,
+   "run": "home 08:25-10:00 (morning)",
+   "km_from": 7.833999999999998,
+   "km": 1.086,
+   "td_kmh": 8.953408962014352,
+   "model_congestion": 0.6499047450015594,
+   "dist_centre_km": 0.4771441147766055,
+   "roads": "Beijing Street / Ж.Самбуугийн гудамж",
+   "measured_kmh": null
+  },
+  {
+   "corridor": 3,
+   "run": "home 08:25-10:00 (morning)",
+   "km_from": 8.919999999999998,
+   "km": 0.9860000000000002,
+   "td_kmh": 9.16760457364746,
+   "model_congestion": 0.6067796478921678,
+   "dist_centre_km": 0.11556562620754067,
+   "roads": "Ж.Самбуугийн гудамж / Ikh Surguulyn street / trunk 242461517",
+   "measured_kmh": null
+  },
+  {
+   "corridor": 3,
+   "run": "out 17:00-19:39 (evening)",
+   "km_from": 7.917999999999996,
+   "km": 1.021,
+   "td_kmh": 5.734108078928375,
+   "model_congestion": 0.7646511067181443,
+   "dist_centre_km": 0.9945411720265245,
+   "roads": "Beijing Street / Залуучуудын гудамж / Сансарын тунел",
+   "measured_kmh": null
+  },
+  {
+   "corridor": 3,
+   "run": "out 17:00-19:39 (evening)",
+   "km_from": 5.969999999999997,
+   "km": 1.009,
+   "td_kmh": 6.1720765699693425,
+   "model_congestion": 0.7635029460777821,
+   "dist_centre_km": 0.11556562620754067,
+   "roads": "Ikh Surguulyn street / Ж.Самбуугийн гудамж / Beijing Street",
+   "measured_kmh": null
+  },
+  {
+   "corridor": 3,
+   "run": "out 17:00-19:39 (evening)",
+   "km_from": 9.995999999999997,
+   "km": 0.877,
+   "td_kmh": 7.045484303531502,
+   "model_congestion": 0.6805260398664822,
+   "dist_centre_km": 2.4783804552327005,
+   "roads": "B. Dorj Street / Khilchdiin St / B.Lkhagvasuren street",
+   "measured_kmh": null
+  },
+  {
+   "corridor": 3,
+   "run": "home 19:39-20:58 (evening)",
+   "km_from": 5.755999999999999,
+   "km": 1.098,
+   "td_kmh": 6.974194467537869,
+   "model_congestion": 0.6545493135006217,
+   "dist_centre_km": 1.5335750541867141,
+   "roads": "Залуучуудын гудамж / Сансарын тунел / Их тойруу",
+   "measured_kmh": null
+  },
+  {
+   "corridor": 3,
+   "run": "home 19:39-20:58 (evening)",
+   "km_from": 7.833999999999998,
+   "km": 1.086,
+   "td_kmh": 9.052384245046477,
+   "model_congestion": 0.6393410790808938,
+   "dist_centre_km": 0.4771441147766055,
+   "roads": "Beijing Street / Ж.Самбуугийн гудамж",
+   "measured_kmh": null
+  },
+  {
+   "corridor": 3,
+   "run": "home 19:39-20:58 (evening)",
+   "km_from": 3.8170000000000006,
+   "km": 1.179,
+   "td_kmh": 9.202420840876082,
+   "model_congestion": 0.607750725251333,
+   "dist_centre_km": 2.0751574947672387,
+   "roads": "Khilchdiin St / B. Dorj Street",
+   "measured_kmh": null
+  }
+ ],
+ "trips": [
+  {
+   "origin": "r15638347",
+   "destination": "w28902695",
+   "src_node": "U01",
+   "dst_node": "U33",
+   "departure": "2026-12-09 08:15",
+   "weather": "snow",
+   "day": "workday",
+   "measured_min": 34.0,
+   "td_min": 54.12650000000019,
+   "bias_min": 20.126500000000192,
+   "bias_pct": 59.19558823529467,
+   "max_snap_m": 1033,
+   "note": "route driven unknown: compared with TD's fastest route; snow is an ASSUMED weather effect"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "a": 0.97,
+ "b_center": 0.1203,
+ "b_market": 0.0,
+ "kappa": {
+  "1": 1.2969,
+  "4": 1.0625,
+  "5": 1.1219,
+  "6": 1.4844
+ },
+ "beta": {
+  "1": -0.032,
+  "4": 0.0133,
+  "5": 0.0687,
+  "6": 0.0836
+ },
+ "m": {
+  "night|workday": 0.0438,
+  "morning|workday": 0.7656,
+  "midday|workday": 0.7875,
+  "evening|workday": 2.0,
+  "night|weekend_holiday": 0.0,
+  "morning|weekend_holiday": 0.0,
+  "midday|weekend_holiday": 2.0,
+  "evening|weekend_holiday": 2.0
+ },
+ "level": 0.8076,
+ "school_break_shift": -0.2,
+ "fitted": true,
+ "version": 2,
+ "profile": "smooth",
+ "objective": 43.636,
+ "sources": [
+  "GPS2013",
+  "UB2021",
+  "JICA2020"
+ ],
+ "graph": "data_ub_full",
+ "fitted_on_corridor": 1,
+ "note": "pred_range.py nested fold; not used by the app"
+}

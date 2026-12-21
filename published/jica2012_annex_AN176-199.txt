@@ -1,0 +1,987 @@
+         TRAVEL TIME SURVEY
+         Route No:                                      R-1               Direction:     From       3-leg intersection between Ikh Touruu and Narni
+                                                                                                                                                                  IS-2
+                                                                                                    Street
+         Date:                                        2012/5/14                          To         4-leg intersection between Ajilchin Street and
+                                                                                                                                                                  IS-1
+                                                                                                    Chinggis Avenue
+         Supervisor:                               Batzorig               Surveyor:      Bolor-Erdene
+         Time Period:                                               Morning Peak         Inter-Peak        Everning Peak
+         Sample No:                                                 First                Second            Third
+
+                                                                               Delay 1                          Delay 2                             Delay 3
+                     Check Point        Distance        Time
+          No
+                  (Intersection etc.)     /km/     Started/Passed    DA    Stop time     Restart time   DA   Stop time    Restart time    DA    Stop time     Restart time
+                 3-leg intersection
+          1      between Ikh Touruu        0           9:17:39
+                 and Narni Street
+          2       Вокзалын уулзвар        0.85         9:19:19        T     9:20:21        9:20:33      T    9:22:30        9:23:01
+                 4-leg intersection
+                 between Peace
+          3                               1.18         9:31:00
+                 Avenue and Narni
+                 Street
+                 Саппорогийн аюулг
+          4                               1.27         9:33:11
+AN-176           үйн тойрог
+                 Гурвалжингийн гүү
+          5                               1.07         9:35:38
+                 рний урд уулзвар
+                 Говийн баруун урд
+          6                               1.24         9:37:53
+                 талын уулзвар
+                 4-leg intersection
+                 between Ajilchin
+          7                               1.11         9:42:25
+                 Street and Chinggis
+                 Avenue
+
+         Symbols for Delay Cause:
+         LT: Left turn                                              BP:   Bus Loading/Unloading                                          S1:   Traffic signal
+         RT: Right turn                                             T:    General congestion                                             S2:   Traffic enforcer
+         SS: Stop sign                                              PC:   Parked cars                                                    TA:   Traffic accident
+         PED: Pedestrains                                           MB:   Mid block                                                      DP:   Double parking
+         OT: Others (pls.specify)
+         TRAVEL TIME SURVEY
+         Route No:                                     R-1               Direction:   From            4-leg intersection between Ajilchin Street and
+                                                                                                                                                                   IS-1
+                                                                                                      Chinggis Avenue
+                                                    2012/5/14                         To              3-leg intersection between Ikh Touruu and Narni
+                                                                                                                                                                   IS-2
+         Date:                                                                                        Street
+         Supervisor:                              Batzorig               Surveyor:    Bolor-Erdene
+         Time Period:                                              Morning Peak       Inter-Peak            Everning Peak
+         Sample No:                                                First              Second                Third
+
+                    Check Point        Distance        Time                    Delay 1                            Delay 2                            Delay 3
+          No
+                 (Intersection etc.)     /km/     Started/Passed    DA     Stop time   Restart time    DA     Stop time   Restart time    DA     Stop time   Restart time
+               4-leg intersection
+               between Ajilchin
+          1                               0           9:43:49        T      9:44:30        9:44:56      T      9:45:47      9:46:11
+               Street and Chinggis
+               Avenue
+               Говийн баруун урд
+          2                              1.11         9:49:18
+               талын уулзвар
+               Гурвалжингийн гүү
+          3                              1.24         9:51:27
+               рний урд уулзвар
+                                                                    T      9:55:29        9:55:37      T       9:55:49      9:55:56        T     9:57:13          9:58:05
+               Саппорогийн аюулг
+          4                              1.01         9:53:22       S1     9:58:45        9:59:10     PED      9:59:50      9:59:55        T     10:00:29         10:00:54
+AN-177            үйн тойрог
+                                                                    S1     10:01:33      10:01:50
+               4-leg intersection                                    T     10:02:16      10:03:12       T     10:04:12      10:04:31       T     10:04:55         10:05:14
+               between Peace
+          5                              1.21        10:02:03
+               Avenue and Narni
+               Street                                               S1     10:07:39      10:07:48
+
+          6     Вокзалын уулзвар         1.15        10:08:06        T     10:08:15      10:08:24      S1     10:11:17      10:11:32      LT     10:11:48         10:12:10
+               3-leg intersection
+          7    between Ikh Touruu        0.85        10:12:23
+               and Narni Street
+
+         Symbols for Delay Cause:
+         LT: Left turn                                             BP:   Bus Loading/Unloading                                           S1:   Traffic signal
+         RT: Right turn                                            T:    General congestion                                              S2:   Traffic enforcer
+         SS: Stop sign                                             PC:   Parked cars                                                     TA:   Traffic accident
+         PED: Pedestrains                                          MB:   Mid block                                                       DP:   Double parking
+         OT: Others (pls.specify)
+         TRAVEL TIME SURVEY
+         Route No:                             R-1                     Direction:   From            3-leg intersection between Ikh Touruu and Narni
+                                                                                                                                                                 IS-2
+                                                                                                    Street
+         Date:                                 2012/5/14                            To              4-leg intersection between Ajilchin Street and
+                                                                                                                                                                 IS-1
+                                                                                                    Chinggis Avenue
+         Supervisor:                           Batzorig                Surveyor:    Bolor-Erdene
+         Time Period:                                            Morning Peak       Inter-Peak            Everning Peak
+         Sample No:                                              First              Second                Third
+
+                      Check Point      Distance      Time                    Delay 1                            Delay 2                            Delay 3
+          No
+                   (Intersection etc.)   /km/   Started/Passed    DA     Stop time   Restart time    DA     Stop time   Restart time    DA     Stop time   Restart time
+                 3-leg intersection
+          1      between Ikh Touruu        0       10:12:59
+                 and Narni Street
+          2       Вокзалын уулзвар       0.85      10:14:23       S1     10:14:31      10:15:03       T     10:15:17      10:17:17       T     10:18:04         10:18:26
+                 4-leg intersection
+                 between Peace
+          3                              1.18      10:31:39
+                 Avenue and Narni
+                 Street
+                 Саппорогийн аюулг
+AN-178    4                              1.27      10:33:49       LT     10:34:26      10:34:30
+                 үйн тойрог
+                 Гурвалжингийн гүү
+          5                              1.07      10:36:30
+                 рний урд уулзвар
+                 Говийн баруун урд
+          6                              1.24      10:38:45
+                 талын уулзвар
+                 4-leg intersection
+                 between Ajilchin
+          7                              1.11      10:41:11
+                 Street and Chinggis
+                 Avenue
+
+         Symbols for Delay Cause:
+         LT: Left turn                                           BP:   Bus Loading/Unloading                                           S1:   Traffic signal
+         RT: Right turn                                          T:    General congestion                                              S2:   Traffic enforcer
+         SS: Stop sign                                           PC:   Parked cars                                                     TA:   Traffic accident
+         PED: Pedestrains                                        MB:   Mid block                                                       DP:   Double parking
+         OT: Others (pls.specify)
+         TRAVEL TIME SURVEY
+         Route No:                              R-1                     Direction:     From       4-leg intersection between Ajilchin Street and
+                                                                                                                                                                 IS-1
+                                                                                                  Chinggis Avenue
+         Date:                                  2012/5/14                              To         3-leg intersection between Ikh Touruu and Narni
+                                                                                                                                                                 IS-2
+                                                                                                  Street
+         Supervisor:                            Batzorig                Surveyor:      Bolor-Erdene
+         Time Period:                                             Morning Peak         Inter-Peak        Everning Peak
+         Sample No:                                               First                Second            Third
+
+                                                                             Delay 1                          Delay 2                             Delay 3
+                     Check Point        Distance      Time
+          No
+                  (Intersection etc.)     /km/   Started/Passed    DA    Stop time     Restart time   DA   Stop time    Restart time    DA    Stop time     Restart time
+                 4-leg intersection
+                 between Ajilchin
+          1                                0          13:00:01
+                 Street and Chinggis
+                 Avenue
+                 Говийн баруун урд
+          2                              1.11         13:02:25
+                 талын уулзвар
+                 Гурвалжингийн гүү
+          3                              1.24         13:04:38
+                 рний урд уулзвар
+                 Саппорогийн аюулг
+          4                              1.01         13:06:56     S1     13:09:50      13:10:28
+AN-179           үйн тойрог
+                 4-leg intersection
+                 between Peace
+          5                              1.21         13:10:37
+                 Avenue and Narni
+                 Street
+                                                                   S1     13:14:07      13:14:45      T    13:15:52      13:15:58        T     13:16:38         13:16:48
+          6      Вокзалын уулзвар        1.15         13:13:49
+                                                                   S1     13:17:14      13:17:46
+                 3-leg intersection
+          7      between Ikh Touruu      0.85         13:17:56
+                 and Narni Street
+
+         Symbols for Delay Cause:
+         LT: Left turn                                            BP:   Bus Loading/Unloading                                          S1:   Traffic signal
+         RT: Right turn                                           T:    General congestion                                             S2:   Traffic enforcer
+         SS: Stop sign                                            PC:   Parked cars                                                    TA:   Traffic accident
+         PED: Pedestrains                                         MB:   Mid block                                                      DP:   Double parking
+         OT: Others (pls.specify)
+         TRAVEL TIME SURVEY
+         Route No:                              R-1                     Direction:    From      3-leg intersection between Ikh Touruu and Narni                IS-2
+                                                                                                Street
+         Date:                                  2012/5/14                            To         4-leg intersection between Ajilchin Street and                 IS-1
+                                                                                                Chinggis Avenue
+         Supervisor:                            Batzorig                Surveyor:    Bolor-Erdene
+         Time Period:                                             Morning Peak       Inter-Peak        Everning Peak
+         Sample No:                                               First              Second            Third
+                                                                             Delay 1                         Delay 2                         Delay 3
+                     Check Point        Distance      Time
+          No
+                  (Intersection etc.)     /km/   Started/Passed    DA     Stop time   Restart time   DA   Stop time   Restart time    DA    Stop time    Restart time
+                 3-leg intersection
+          1      between Ikh Touruu        0          13:18:10
+                 and Narni Street
+          2       Вокзалын уулзвар       0.85         13:19:32     S1     13:19:43     13:20:14      T    13:21:25     13:22:17       S1     13:23:39         13:24:04
+                 4-leg intersection
+                 between Peace
+          3                              1.18         13:24:12      T     13:25:36     13:28:55      T    13:29:31     13:32:20        T     13:33:06         13:34:02
+                 Avenue and Narni
+                 Street
+                 Саппорогийн аюулг
+          4                              1.27         13:34:47
+AN-180           үйн тойрог
+                 Гурвалжингийн гүү
+          5                              1.07         13:37:40
+                 рний урд уулзвар
+                 Говийн баруун урд
+          6                              1.24         13:40:03     S1     13:42:29     13:42:54
+                 талын уулзвар
+                 4-leg intersection
+                 between Ajilchin
+          7                              1.11         13:43:01
+                 Street and Chinggis
+                 Avenue
+
+         Symbols for Delay Cause:
+         LT: Left turn                                            BP:   Bus Loading/Unloading                                        S1:   Traffic signal
+         RT: Right turn                                           T:    General congestion                                           S2:   Traffic enforcer
+         SS: Stop sign                                            PC:   Parked cars                                                  TA:   Traffic accident
+         PED: Pedestrains                                         MB:   Mid block                                                    DP:   Double parking
+         OT: Others (pls.specify)
+         TRAVEL TIME SURVEY
+         Route No:                              R-1                     Direction:     From       4-leg intersection between Ajilchin Street and                IS-1
+                                                                                                  Chinggis Avenue
+         Date:                                  2012/5/14                              To         3-leg intersection between Ikh Touruu and Narni               IS-2
+                                                                                                  Street
+         Supervisor:                            Batzorig                Surveyor:      Bolor-Erdene
+         Time Period:                                             Morning Peak         Inter-Peak        Everning Peak
+         Sample No:                                               First                Second            Third
+
+                                                                             Delay 1                          Delay 2                             Delay 3
+                     Check Point        Distance      Time
+          No
+                  (Intersection etc.)     /km/   Started/Passed    DA    Stop time     Restart time   DA   Stop time    Restart time    DA    Stop time     Restart time
+                 4-leg intersection
+                 between Ajilchin
+          1                                0          13:43:47     S1     13:43:47      13:43:53
+                 Street and Chinggis
+                 Avenue
+                 Говийн баруун урд
+          2                              1.11         13:46:17      T     13:48:28      13:50:17      T    13:50:41      13:50:53
+                 талын уулзвар
+                 Гурвалжингийн гүү
+          3                              1.24         13:51:07
+AN-181           рний урд уулзвар
+                 Саппорогийн аюулг
+          4                              1.01         13:53:34     S1     13:57:55
+                 үйн тойрог
+                 4-leg intersection
+                 between Peace
+          5                              1.21         13:58:02
+                 Avenue and Narni
+                 Street
+          6       Вокзалын уулзвар       1.15         14:01:01      T     14:02:25      14:02:30      S1   14:03:21      14:03:45
+                 3-leg intersection
+          7      between Ikh Touruu      0.85         14:03:50
+                 and Narni Street
+
+         Symbols for Delay Cause:
+         LT: Left turn                                            BP:   Bus Loading/Unloading                                          S1:   Traffic signal
+         RT: Right turn                                           T:    General congestion                                             S2:   Traffic enforcer
+         SS: Stop sign                                            PC:   Parked cars                                                    TA:   Traffic accident
+         PED: Pedestrains                                         MB:   Mid block                                                      DP:   Double parking
+         OT: Others (pls.specify)
+         TRAVEL TIME SURVEY
+         Route No:                              R-1                     Direction:     From       3-leg intersection between Ikh Touruu and Narni           IS-2
+                                                                                                  Street
+         Date:                                  2012/5/14                              To         4-leg intersection between Ajilchin Street and            IS-1
+                                                                                                  Chinggis Avenue
+         Supervisor:                            Batzorig                Surveyor:      Bolor-Erdene
+         Time Period:                                             Morning Peak         Inter-Peak        Everning Peak
+         Sample No:                                               First                Second            Third
+
+                                                                             Delay 1                          Delay 2                             Delay 3
+                     Check Point        Distance      Time
+          No
+                  (Intersection etc.)     /km/   Started/Passed    DA    Stop time     Restart time   DA   Stop time    Restart time    DA    Stop time     Restart time
+                 3-leg intersection
+          1      between Ikh Touruu        0          18:00:01    PED     18:00:09      18:00:13      S1   18:00:56      18:01:07
+                 and Narni Street
+                                                                   T      18:01:52      18:02:10      T    18:02:58      18:08:48        T     18:10:01         18:13:10
+          2      Вокзалын уулзвар        0.85         18:01:18     T      18:14:14      18:15:08      T    18:15:55      18:16:24        T     18:17:05         18:17:28
+                                                                   S1     18:17:50      18:18:59
+                 4-leg intersection                                S1     18:20:42      18:21:01      T    18:21:18      18:21:34        T     18:22:35         18:25:24
+          3      between Peace           1.18         18:19:02     T      18:26:10      18:26:52      T    18:28:21      18:31:21       TA     18:31:58         18:33:09
+AN-182           Avenue and Narni                                  T      18:33:34      18:36:29      T    18:37:34      18:38:50
+                 Саппорогийн аюулг
+          4                              1.27         18:39:09
+                 үйн тойрог
+                 Гурвалжингийн гүү
+          5                              1.07         18:41:24
+                 рний урд уулзвар
+                 Говийн баруун урд
+          6                              1.24         18:43:24     S1     18:45:12      15:45:19
+                 талын уулзвар
+                 4-leg intersection
+                 between Ajilchin
+          7                              1.11         18:45:23
+                 Street and Chinggis
+                 Avenue
+
+         Symbols for Delay Cause:
+         LT: Left turn                                            BP:   Bus Loading/Unloading                                          S1:   Traffic signal
+         RT: Right turn                                           T:    General congestion                                             S2:   Traffic enforcer
+         SS: Stop sign                                            PC:   Parked cars                                                    TA:   Traffic accident
+         PED: Pedestrains                                         MB:   Mid block                                                      DP:   Double parking
+         OT: Others (pls.specify)
+         TRAVEL TIME SURVEY
+         Route No:                              R-1                     Direction:     From       4-leg intersection between Ajilchin Street and                 IS-1
+                                                                                                  Chinggis Avenue
+         Date:                                  2012/5/14                              To         3-leg intersection between Ikh Touruu and Narni                IS-2
+                                                                                                  Street
+         Supervisor:                            Batzorig                Surveyor:      Bolor-Erdene
+         Time Period:                                             Morning Peak         Inter-Peak        Everning Peak
+         Sample No:                                               First                Second            Third
+
+                                                                             Delay 1                          Delay 2                             Delay 3
+                     Check Point        Distance      Time
+          No
+                  (Intersection etc.)     /km/   Started/Passed    DA    Stop time     Restart time   DA   Stop time    Restart time    DA    Stop time     Restart time
+                 4-leg intersection
+                 between Ajilchin
+          1                                0          18:46:29
+                 Street and Chinggis
+                 Avenue
+                 Говийн баруун урд
+          2                              1.11         18:48:39
+                 талын уулзвар
+                 Гурвалжингийн гүү
+          3                              1.24         18:50:53      T     18:53:14      18:53:33      T    18:54:54      18:55:56       RT     18:56:35         18:57:07
+                 рний урд уулзвар
+                 Саппорогийн аюулг                                  T     18:59:05      19:00:09      T    19:00:59      19:01:53       S1     19:02:33         19:03:02
+AN-183    4                              1.01         18:57:20
+                 үйн тойрог                                         T     19:03:58      19:04:31
+                 4-leg intersection
+                 between Peace
+          5                              1.21         19:04:49
+                 Avenue and Narni
+                 Street
+          6       Вокзалын уулзвар       1.15         19:07:25     S1     19:09:22      19:10:02
+                 3-leg intersection
+          7      between Ikh Touruu      0.85         19:10:15
+                 and Narni Street
+
+         Symbols for Delay Cause:
+         LT: Left turn                                            BP:   Bus Loading/Unloading                                          S1:   Traffic signal
+         RT: Right turn                                           T:    General congestion                                             S2:   Traffic enforcer
+         SS: Stop sign                                            PC:   Parked cars                                                    TA:   Traffic accident
+         PED: Pedestrains                                         MB:   Mid block                                                      DP:   Double parking
+         OT: Others (pls.specify)
+         TRAVEL TIME SURVEY
+         Route No:                              R-1                     Direction:     From       3-leg intersection between Ikh Touruu and Narni                IS-2
+                                                                                                  Street
+         Date:                                  2012/5/14                              To         4-leg intersection between Ajilchin Street and                 IS-1
+                                                                                                  Chinggis Avenue
+         Supervisor:                            Batzorig                Surveyor:      Bolor-Erdene
+         Time Period:                                             Morning Peak         Inter-Peak        Everning Peak
+         Sample No:                                               First                Second            Third
+
+                                                                             Delay 1                          Delay 2                             Delay 3
+                     Check Point        Distance      Time
+          No
+                  (Intersection etc.)     /km/   Started/Passed    DA    Stop time     Restart time   DA   Stop time    Restart time    DA    Stop time     Restart time
+                 3-leg intersection
+          1      between Ikh Touruu        0          19:10:34
+                 and Narni Street
+                                                                    T     19:12:06      19:20:50      T    19:22:13      19:24:47        T     19:25:57         19:27:03
+          2      Вокзалын уулзвар        0.85         19:10:37
+                                                                    T     19:27:54      19:28:09      S1   19:29:47      19:31:01
+                 4-leg intersection
+                 between Peace                                     S1     19:31:49      19:32:17      T    19:32:43      19:34:40        T     19:35:50         19:37:20
+          3                              1.18         19:31:11
+                 Avenue and Narni
+AN-184           Street                                             T     19:38:40      19:40:49      T    19:41:47      19:44:16        T     19:45:41         19:46:01
+                 Саппорогийн аюулг
+          4                              1.27         19:47:34
+                 үйн тойрог
+                 Гурвалжингийн гүү
+          5                              1.07         19:49:53
+                 рний урд уулзвар
+                 Говийн баруун урд
+          6                              1.24         19:51:36
+                 талын уулзвар
+                 4-leg intersection
+                 between Ajilchin
+          7                              1.11         19:53:27
+                 Street and Chinggis
+                 Avenue
+
+         Symbols for Delay Cause:
+         LT: Left turn                                            BP:   Bus Loading/Unloading                                          S1:   Traffic signal
+         RT: Right turn                                           T:    General congestion                                             S2:   Traffic enforcer
+         SS: Stop sign                                            PC:   Parked cars                                                    TA:   Traffic accident
+         PED: Pedestrains                                         MB:   Mid block                                                      DP:   Double parking
+         OT: Others (pls.specify)
+                           Route-1 /A/
+
+                                      Check Point         Distance
+                                                                     M-First    M-Third I-Second     E-First       E-Third
+                                   (Intersection etc.)      /km/
+                           3-leg intersection between Ikh
+                       1                                      0          0.00    0.00     0.00        0.00          0.00
+                           Touruu and Narni Street
+                       2   Вокзалын уулзвар                 0.85         0.03    0.02     0.02        0.02          0.00
+                           4-leg intersection between
+                       3                                    1.18         0.19    0.29     0.08        0.30          0.34
+                           Peace Avenue and Narni Street
+                       4   Саппорогийн аюулгүйн тойрог      1.27         0.04    0.04     0.18        0.34          0.27
+                           Гурвалжингийн гүүрний урд уу
+                       5                                    1.07         0.04    0.04     0.05        0.04          0.04
+                           лзвар
+                           Говийн баруун урд талын уулз
+                       6                                    1.24         0.04    0.04     0.04        0.03          0.03
+                           вар
+                           4-leg intersection between
+                       7   Ajilchin Street and Chinggis     1.11         0.08    0.04     0.05        0.03          0.03
+                           Avenue
+                                       Total                6.72         0.41    0.47     0.41        0.76          0.71
+
+
+                                                                 Route-1 /A/
+AN-185          0.40
+                0.35
+                0.30
+                0.25                                                                                                         M-First
+                0.20                                                                                                         M-Third
+         Time
+                0.15                                                                                                         I-Second
+                0.10                                                                                                         E-First
+                0.05                                                                                                         E-Third
+                0.00
+                              1           2            3             4             5             6             7
+
+                                                             Check point
+
+
+                           Route-1 /B/
+                                      Check Point         Distance
+                                                                   M-Second I-First   I-Third   E-Second
+                                   (Intersection etc.)      /km/
+                           4-leg intersection between
+                       1   Ajilchin Street and Chinggis       0      0.00    0.00      0.00       0.00
+                           Avenue
+                           Говийн баруун урд талын уулз
+                       2                                    1.11     0.09    0.04      0.04       0.04
+                           вар
+                           Гурвалжингийн гүүрний урд уу
+                       3                                    1.24     0.04    0.04      0.08       0.04
+                           лзвар
+                       4   Саппорогийн аюулгүйн тойрог      1.01     0.03    0.04      0.04       0.11
+                           4-leg intersection between
+                       5                                    1.21     0.14    0.06      0.07       0.12
+                           Peace Avenue and Narni Street
+                       6   Вокзалын уулзвар                 1.15     0.10    0.05      0.05       0.04
+                           3-leg intersection between Ikh
+                       7                                    0.85     0.07    0.07      0.05       0.05
+                           Touruu and Narni Street
+                                       Total                6.57     0.48    0.30      0.33       0.40
+
+
+                                                              Route-1 /B/
+
+                0.16
+                0.14
+AN-186
+                0.12
+                0.10
+                                                                                                           M-Second
+                0.08
+         Time                                                                                              I-First
+                0.06
+                                                                                                           I-Third
+                0.04                                                                                       E-Second
+                0.02
+                0.00
+                           1           2           3            4           5           6            7
+
+                                                          Chec point
+         Route-1 /A/
+
+
+
+
+AN-187
+         Route-1 /B/
+
+
+
+
+AN-188
+         TRAVEL TIME SURVEY
+         Route No:                                 R-2                      Direction:   From            3-leg intersection between Ikh Touruu and Narni              IS-2
+                                                                                                         Street
+         Date:                                     2012/5/7                              To              4-leg intersection between Ajilchin Street and               IS-1
+                                                                                                         Chinggis Avenue
+         Supervisor:                               Bayarjargal              Surveyor:    Bolor-Erdene
+         Time Period:                                                 Morning Peak       Inter-Peak            Everning Peak
+         Sample No:                                                   First              Second                Third
+
+                      Check Point                         Time                    Delay 1                            Delay 2                            Delay 3
+          No                           Distance /km/
+                   (Intersection etc.)               Started/Passed    DA     Stop time   Restart time    DA     Stop time   Restart time    DA     Stop time   Restart time
+                 3-leg intersection
+          1      between Ikh Touruu          0          10:09:15
+                 and Narni Street
+                 Урбанекийн урд уул
+          2                                 0.93        10:10:55       S1     10:11:50      10:11:58
+                 звар
+                 Замын газрын урд
+          3                                 0.33        10:12:30
+                 уулзвар
+                 120-ын автобусны
+          4                                 1.42        10:15:20
+                 буудал
+                 120-н аюулгүйн той
+          5                                 0.13        10:16:10
+AN-189           рог
+                 АПУ-гийн хойд уулз                                     T     10:17:15      10:17:40       T     10:18:20      10:18:50       T     10:19:25         10:20:50
+          6                                 0.36        10:16:40
+                 вар                                                   S1     10:20:35      10:20:40
+                                                                       TA     10:22:35      10:22:36       T     10:23:25      10:25:50      T      10:26:25         10:27:25
+          7      Цагаан хаалга            0.8            10:21:20
+                                                                        T     10:27:35      10:28:10       T     10:29:45      10:30:15      S1     10:32:55         10:33:10
+                 4-leg intersection
+                 between Ajilchin
+          8                               1.4            10:34:30
+                 Street and Chinggis
+                 Avenue
+
+         Symbols for Delay Cause:
+         LT: Left turn                                                BP:   Bus Loading/Unloading                                           S1:   Traffic signal
+         RT: Right turn                                               T:    General congestion                                              S2:   Traffic enforcer
+         SS: Stop sign                                                PC:   Parked cars                                                     TA:   Traffic accident
+         PED: Pedestrains                                             MB:   Mid block                                                       DP:   Double parking
+         OT: Others (pls.specify)
+         TRAVEL TIME SURVEY
+         Route No:                                  R-2                    Direction:   From            4-leg intersection between Ajilchin Street and               IS-1
+                                                                                                        Chinggis Avenue
+         Date:                                      2012/5/7                            To              3-leg intersection between Ikh Touruu and Narni              IS-2
+                                                                                                        Street
+         Supervisor:                                Bayarjargal            Surveyor:    Bolor-Erdene
+         Time Period:                                                Morning Peak       Inter-Peak            Everning Peak
+         Sample No:                                                  First              Second                Third
+
+                      Check Point        Distance        Time                    Delay 1                            Delay 2                            Delay 3
+          No
+                   (Intersection etc.)     /km/     Started/Passed    DA     Stop time   Restart time    DA     Stop time   Restart time    DA     Stop time   Restart time
+                 4-leg intersection
+                                                                       T     10:42:50      10:43:05       T     10:44:05      10:46:36       T     10:48:50         10:51:25
+                 between Ajilchin
+          1                                 0             10:35:30
+                 Street and Chinggis
+                                                                       T     10:52:25      10:54:35       T     10:55:00      10:56:00       T     10:57:15         11:00:10
+                 Avenue
+          2      Цагаан хаалга             1.4            11:01:00     T     11:01:45      11:02:20      S1     11:03:05      11:03:25
+                 АПУ-гийн хойд уулз
+          3                                0.8            11:04:10
+                 вар
+                 120-н аюулгүйн той
+          4                                0.38           11:05:00     T     11:06:00      11:06:20
+                 рог
+                                                                      S1     11:08:50      11:08:55     PED     11:09:10      11:09:15       T     11:10:40         11:10:50
+                 120-ын автобусны
+          5                                0.28           11:07:30    T      11:11:10      11:11:45     PED     11:12:40      11:12:42      RT     11:14:14         11:14:15
+AN-190           буудал
+                                                                      T      11:14:40      11:15:00      S1     11:15:20      11:16:18
+                 Замын газрын урд
+          6                                1.63           11:16:50    S1     11:16:55      11:17:20
+                 уулзвар
+                 Урбанекийн урд уул
+          7                                0.33           11:18:05    S1     11:18:10      11:18:30
+                 звар
+                 3-leg intersection
+          8      between Ikh Touruu        0.95           11:20:20
+                 and Narni Street
+
+         Symbols for Delay Cause:
+         LT: Left turn                                               BP:   Bus Loading/Unloading                                           S1:   Traffic signal
+         RT: Right turn                                              T:    General congestion                                              S2:   Traffic enforcer
+         SS: Stop sign                                               PC:   Parked cars                                                     TA:   Traffic accident
+         PED: Pedestrains                                            MB:   Mid block                                                       DP:   Double parking
+         OT: Others (pls.specify)
+         TRAVEL TIME SURVEY
+         Route No:                             R-2                     Direction:   From            3-leg intersection between Ikh Touruu and Narni              IS-2
+                                                                                                    Street
+         Date:                                 2012/5/7                             To              4-leg intersection between Ajilchin Street and               IS-1
+                                                                                                    Chinggis Avenue
+         Supervisor:                           Bayarjargal             Surveyor:    Bolor-Erdene
+         Time Period:                                            Morning Peak       Inter-Peak            Everning Peak
+         Sample No:                                              First              Second                Third
+
+                      Check Point      Distance      Time                    Delay 1                            Delay 2                            Delay 3
+          No
+                   (Intersection etc.)   /km/   Started/Passed    DA     Stop time   Restart time    DA     Stop time   Restart time    DA     Stop time   Restart time
+                 3-leg intersection
+          1      between Ikh Touruu        0       11:24:10
+                 and Narni Street
+                 Урбанекийн урд уул
+          2                              0.93      11:26:50        T     11:26:51      11:26:52      S1     11:26:55      11:27:00      LT     11:27:20         11:27:21
+                 звар
+                 Замын газрын урд
+          3                              0.33      11:27:50       RT     11:28:20      11:28:10
+                 уулзвар
+                 120-ын автобусны
+          4                              1.42      11:30:30
+                 буудал
+                 120-н аюулгүйн той
+          5                              0.13      11:31:15        T     11:32:00      11:32:40
+AN-191           рог
+                                                                   T     11:34:30      11:34:50       T     11:36:05      11:36:25      T      11:37:00         11:37:20
+                 АПУ-гийн хойд уулз
+          6                            0.36          11:33:50      T     11:37:45      11:38:15       T     11:39:05      11:39:18      S1     11:39:30         11:40:00
+                 вар
+                                                                  S1     11:40:10      11:41:10
+                                                                  TA     11:44:35      11:44:55       T     11:45:00      11:45:50       T     11:48:00         11:49:00
+          7      Цагаан хаалга          0.8          11:41:30
+                                                                   T     11:53:30      11:53:33
+                 4-leg intersection
+                 between Ajilchin
+          8                             1.4          11:54:10
+                 Street and Chinggis
+                 Avenue
+
+         Symbols for Delay Cause:
+         LT: Left turn                                           BP:   Bus Loading/Unloading                                           S1:   Traffic signal
+         RT: Right turn                                          T:    General congestion                                              S2:   Traffic enforcer
+         SS: Stop sign                                           PC:   Parked cars                                                     TA:   Traffic accident
+         PED: Pedestrains                                        MB:   Mid block                                                       DP:   Double parking
+         OT: Others (pls.specify)
+         TRAVEL TIME SURVEY
+         Route No:                              R-2                     Direction:     From       3-leg intersection between Ikh Touruu and Narni                IS-2
+                                                                                                  Street
+         Date:                                  2012/5/7                               To         4-leg intersection between Ajilchin Street and                 IS-1
+                                                                                                  Chinggis Avenue
+         Supervisor:                            Bayarjargal             Surveyor:      Bolor-Erdene
+         Time Period:                                             Morning Peak         Inter-Peak        Everning Peak
+         Sample No:                                               First                Second            Third
+
+                                                                             Delay 1                          Delay 2                             Delay 3
+                     Check Point        Distance      Time
+          No
+                  (Intersection etc.)     /km/   Started/Passed    DA    Stop time     Restart time   DA   Stop time    Restart time    DA    Stop time     Restart time
+                 3-leg intersection
+          1      between Ikh Touruu        0          13:55:10
+                 and Narni Street
+                 Урбанекийн урд уул
+          2                              0.93         13:57:05     S1     13:57:35      13:58:30
+                 звар
+                 Замын газрын урд
+          3                              0.33         13:58:45    PED     13:59:15      13:59:17      RT   14:00:01      14:01:55
+                 уулзвар
+                 120-ын автобусны
+AN-192    4                              1.42         14:03:10     S1     14:03:20      14:03:35
+                 буудал
+                 120-н аюулгүйн той
+          5                              0.13         14:04:09
+                 рог
+                 АПУ-гийн хойд уулз
+          6                              0.36         14:05:50
+                 вар
+                                                                    T     14:07:40      17:09:00      T    14:11:30      14:11:50       T      14:15:10         14:15:20
+          7      Цагаан хаалга            0.8         14:06:30
+                                                                    T     14:15:50      14:15:52      T    14:16:10      14:16:15       S1     14:16:55         14:17:10
+                 4-leg intersection
+                 between Ajilchin
+          8                               1.4         14:17:20
+                 Street and Chinggis
+                 Avenue
+
+         Symbols for Delay Cause:
+         LT: Left turn                                            BP:   Bus Loading/Unloading                                          S1:   Traffic signal
+         RT: Right turn                                           T:    General congestion                                             S2:   Traffic enforcer
+         SS: Stop sign                                            PC:   Parked cars                                                    TA:   Traffic accident
+         PED: Pedestrains                                         MB:   Mid block                                                      DP:   Double parking
+         OT: Others (pls.specify)
+         TRAVEL TIME SURVEY
+         Route No:                              R-2                     Direction:    From      4-leg intersection between Ajilchin Street and                 IS-1
+                                                                                                Chinggis Avenue
+         Date:                                  2012/5/7                             To         3-leg intersection between Ikh Touruu and Narni                IS-2
+                                                                                                Street
+         Supervisor:                            Bayarjargal             Surveyor:    Bolor-Erdene
+         Time Period:                                             Morning Peak       Inter-Peak        Everning Peak
+         Sample No:                                               First              Second            Third
+                                                                             Delay 1                         Delay 2                         Delay 3
+                     Check Point        Distance      Time
+          No
+                  (Intersection etc.)     /km/   Started/Passed    DA     Stop time   Restart time   DA   Stop time   Restart time    DA    Stop time    Restart time
+                 4-leg intersection
+                 between Ajilchin
+          1                                0          14:19:30      T     14:22:20     14:24:20      T    14:24:25     14:29:50        T     14:30:45         14:32:00
+                 Street and Chinggis
+                 Avenue
+          2      Цагаан хаалга            1.4         14:34:20     S1     14:34:35     14:35:10
+                 АПУ-гийн хойд уулз
+          3                               0.8         14:36:45
+                 вар
+                 120-н аюулгүйн той
+          4                              0.38         14:37:30     S1     14:38:20     14:38:10
+                 рог
+                                                                    T     14:39:20     14:40:40      T    14:42:20     14:42:40       T      14:43:55         14:44:05
+                 120-ын автобусны
+AN-193    5                              0.28         14:39:00      T     14:44:20     14:44:40      T    14:46:40     14:47:10       S1     14:51:20         14:52:00
+                 буудал
+                                                                    T     14:53:45     14:54:10      S1   14:54:20     14:54:50
+                 Замын газрын урд
+          6                              1.63         14:55:00      T     14:55:20     14:56:20      T    14:57:50     18:58:00
+                 уулзвар
+                                                                    T     14:59:15     14:59:20      T    14:59:40     15:00:00       T      15:00:20         15:01:30
+                 Урбанекийн урд уул
+          7                              0.33         14:58:40      T     15:01:35     15:01:50      T    15:03:10     15:03:50       T      15:05:05         15:06:30
+                 звар
+                                                                    T     15:07:25     15:07:40      T    15:09:10     15:09:20       S1     15:09:30         15:10:00
+                 3-leg intersection
+          8      between Ikh Touruu      0.95         15:12:00
+                 and Narni Street
+
+         Symbols for Delay Cause:
+         LT: Left turn                                            BP:   Bus Loading/Unloading                                        S1:   Traffic signal
+         RT: Right turn                                           T:    General congestion                                           S2:   Traffic enforcer
+         SS: Stop sign                                            PC:   Parked cars                                                  TA:   Traffic accident
+         PED: Pedestrains                                         MB:   Mid block                                                    DP:   Double parking
+         OT: Others (pls.specify)
+         TRAVEL TIME SURVEY
+         Route No:                              R-2                     Direction:     From       3-leg intersection between Ikh Touruu and Narni                IS-2
+                                                                                                  Street
+         Date:                                  2012/5/7                               To         4-leg intersection between Ajilchin Street and                 IS-1
+                                                                                                  Chinggis Avenue
+         Supervisor:                            Bayarjargal             Surveyor:      Bolor-Erdene
+         Time Period:                                             Morning Peak         Inter-Peak        Everning Peak
+         Sample No:                                               First                Second            Third
+
+                                                                             Delay 1                          Delay 2                             Delay 3
+                     Check Point        Distance      Time
+          No
+                  (Intersection etc.)     /km/   Started/Passed    DA    Stop time     Restart time   DA   Stop time    Restart time    DA    Stop time     Restart time
+                 3-leg intersection
+          1      between Ikh Touruu        0          15:13:40     S1     15:15:10      15:15:25
+                 and Narni Street
+                 Урбанекийн урд уул
+          2                              0.93         15:15:30     S1     15:16:10      15:16:50
+                 звар
+                 Замын газрын урд
+          3                              0.33         15:17:05     RT     15:18:40      15:18:45      T    15:21:00      15:21:03
+                 уулзвар
+                 120-ын автобусны
+AN-194    4                              1.42         15:21:10
+                 буудал
+                 120-н аюулгүйн той
+          5                              0.13         15:21:50
+                 рог
+                 АПУ-гийн хойд уулз
+          6                              0.36         15:22:20
+                 вар
+                                                                    T     15:25:20      15:26:45      T    15:27:55      15:28:00        T     15:28:00         15:29:00
+          7      Цагаан хаалга            0.8         15:23:45
+                                                                    T     15:30:15      15:30:40      S1   15:35:20      15:35:22
+                 4-leg intersection
+                 between Ajilchin
+          8                               1.4         15:36:10
+                 Street and Chinggis
+                 Avenue
+
+         Symbols for Delay Cause:
+         LT: Left turn                                            BP:   Bus Loading/Unloading                                          S1:   Traffic signal
+         RT: Right turn                                           T:    General congestion                                             S2:   Traffic enforcer
+         SS: Stop sign                                            PC:   Parked cars                                                    TA:   Traffic accident
+         PED: Pedestrains                                         MB:   Mid block                                                      DP:   Double parking
+         OT: Others (pls.specify)
+         TRAVEL TIME SURVEY
+         Route No:                              R-2                     Direction:     From       3-leg intersection between Ikh Touruu and Narni                IS-2
+                                                                                                  Street
+         Date:                                  2012/5/7                               To         4-leg intersection between Ajilchin Street and                 IS-1
+                                                                                                  Chinggis Avenue
+         Supervisor:                            Bayarjargal             Surveyor:      Bolor-Erdene
+         Time Period:                                             Morning Peak         Inter-Peak        Everning Peak
+         Sample No:                                               First                Second            Third
+
+                                                                             Delay 1                          Delay 2                             Delay 3
+                     Check Point        Distance      Time
+          No
+                  (Intersection etc.)     /km/   Started/Passed    DA    Stop time     Restart time   DA   Stop time    Restart time    DA    Stop time     Restart time
+                 3-leg intersection
+          1      between Ikh Touruu        0          20:10:50      T     20:12:05      20:12:30
+                 and Narni Street
+                 Урбанекийн урд уул
+          2                              0.93         20:12:55      T     20:14:50      20:16:25      S1   20:17:10      20:18:10       S1     20:18:40         20:20:00
+                 звар
+                 Замын газрын урд
+          3                              0.33         20:20:25      T     20:22:15      20:22:30      RT   20:24:20      20:24:40
+AN-195           уулзвар
+                 120-ын автобусны
+          4                              1.42         20:29:10
+                 буудал
+                 120-н аюулгүйн той
+          5                              0.13         20:30:00
+                 рог
+                 АПУ-гийн хойд уулз
+          6                              0.36         20:30:40
+                 вар
+          7      Цагаан хаалга            0.8         20:32:35      T     20:35:00      20:36:10      T    20:37:20      20:37:40        T     20:39:30         20:39:40
+                 4-leg intersection
+                 between Ajilchin
+          8                               1.4         20:43:50
+                 Street and Chinggis
+                 Avenue
+
+         Symbols for Delay Cause:
+         LT: Left turn                                            BP:   Bus Loading/Unloading                                          S1:   Traffic signal
+         RT: Right turn                                           T:    General congestion                                             S2:   Traffic enforcer
+         SS: Stop sign                                            PC:   Parked cars                                                    TA:   Traffic accident
+         PED: Pedestrains                                         MB:   Mid block                                                      DP:   Double parking
+         OT: Others (pls.specify)
+         TRAVEL TIME SURVEY
+         Route No:                              R-2                     Direction:     From       4-leg intersection between Ajilchin Street and                 IS-1
+                                                                                                  Chinggis Avenue
+         Date:                                  2012/5/7                               To         3-leg intersection between Ikh Touruu and Narni                IS-2
+                                                                                                  Street
+         Supervisor:                            Bayarjargal             Surveyor:      Bolor-Erdene
+         Time Period:                                             Morning Peak         Inter-Peak        Everning Peak
+         Sample No:                                               First                Second            Third
+
+                                                                             Delay 1                          Delay 2                             Delay 3
+                     Check Point        Distance      Time
+          No
+                  (Intersection etc.)     /km/   Started/Passed    DA    Stop time     Restart time   DA   Stop time    Restart time    DA    Stop time     Restart time
+                 4-leg intersection
+                 between Ajilchin
+          1                                0          20:44:50     OT     20:46:12      20:46:13
+                 Street and Chinggis
+                 Avenue
+          2      Цагаан хаалга            1.4         20:49:25
+                 АПУ-гийн хойд уулз
+          3                               0.8         20:51:15
+                 вар
+                 120-н аюулгүйн той
+          4                              0.38         20:52:00     S1     20:52:12      20:52:25      S1   20:53:15      20:53:30
+AN-196           рог
+                 120-ын автобусны                                   T     20:59:20      21:00:45      T    21:01:05      21:01:40       S1     21:02:10         21:03:20
+          5                              0.28         20:53:40
+                 буудал                                             T     21:04:05      21:05:05
+                 Замын газрын урд
+          6                              1.63         21:05:30     S1     21:05:35      21:06:30
+                 уулзвар
+                 Урбанекийн урд уул
+          7                              0.33         21:07:05     S1     21:09:00      21:09:25
+                 звар
+                 3-leg intersection
+          8      between Ikh Touruu      0.95         21:09:26
+                 and Narni Street
+
+         Symbols for Delay Cause:
+         LT: Left turn                                            BP:   Bus Loading/Unloading                                          S1:   Traffic signal
+         RT: Right turn                                           T:    General congestion                                             S2:   Traffic enforcer
+         SS: Stop sign                                            PC:   Parked cars                                                    TA:   Traffic accident
+         PED: Pedestrains                                         MB:   Mid block                                                      DP:   Double parking
+         OT: Others (pls.specify)
+         TRAVEL TIME SURVEY
+         Route No:                            R-2                     Direction:     From       3-leg intersection between Ikh Touruu and Narni                IS-2
+         Date:                                2012/5/7                               To         4-leg intersection between Ajilchin Street and                 IS-1
+         Supervisor:                          Bayarjargal             Surveyor:      Bolor-Erdene
+         Time Period:                                           Morning Peak         Inter-Peak        Everning Peak
+         Sample No:                                             First                Second            Third
+
+                                                                           Delay 1                          Delay 2                             Delay 3
+                   Check Point        Distance      Time
+          No
+                (Intersection etc.)     /km/   Started/Passed    DA    Stop time     Restart time   DA   Stop time    Restart time    DA    Stop time     Restart time
+               3-leg intersection
+          1    between Ikh Touruu        0        21:12:50       S1     21:14:40      21:15:00
+               and Narni Street
+               Урбанекийн урд уул
+          2                            0.93       21:15:05       S1     21:15:40      21:16:00
+               звар
+               Замын газрын урд
+          3                            0.33       21:16:30       RT     21:18:30      21:19:30      T    21:22:40      21:22:45       S1     21:23:35         21:23:45
+               уулзвар
+               120-ын автобусны
+          4                            1.42       21:24:00
+               буудал
+               120-н аюулгүйн той
+AN-197    5                            0.13       21:24:40
+               рог
+               АПУ-гийн хойд уулз
+          6                            0.36       21:25:15       S1     21:27:05      21:27:20
+               вар
+               Монгол дээд сургуу
+          7                             0.8       21:28:00        T     21:30:30      21:30:10      T    21:33:05      21:34:05       S1     21:36:30         21:37:00
+               лийн хойд уулзвар
+               4-leg intersection
+               between Ajilchin
+          8                             1.4       21:37:15
+               Street and Chinggis
+               Avenue
+
+         Symbols for Delay Cause:
+         LT: Left turn                                          BP:   Bus Loading/Unloading                                          S1:   Traffic signal
+         RT: Right turn                                         T:    General congestion                                             S2:   Traffic enforcer
+         SS: Stop sign                                          PC:   Parked cars                                                    TA:   Traffic accident
+         PED: Pedestrains                                       MB:   Mid block                                                      DP:   Double parking
+         OT: Others (pls.specify)
+                    Route-2 /A/
+
+                               Check Point           Distance
+                                                                M-First       M-Third        I-First       I-Third       E-First   E-Third
+                            (Intersection etc.)        /km/
+                    3-leg intersection between Ikh
+                1                                         0      0.00             0.00        0.00          0.00          0.00       0.00
+                    Touruu and Narni Street
+                2   Урбанекийн урд уулзвар             0.93      0.03             0.04        0.03          0.03          0.03       0.04
+                3   Замын газрын урд уулзвар           0.33      0.03             0.02        0.03          0.03          0.12       0.02
+                4   120-ын автобусны буудал            1.42      0.05             0.04        0.07          0.07          0.15       0.13
+                5   120-н аюулгүйн тойрог              0.13      0.01             0.01        0.02          0.01          0.01       0.01
+                6   АПУ-гийн хойд уулзвар              0.36      0.01             0.04        0.03          0.01          0.01       0.01
+                7   Tsagaan haalga                     0.8       0.08             0.13        0.01          0.02          0.03       0.05
+                    4-leg intersection between
+                8   Ajilchin Street and Chinggis       1.4       0.22             0.21        0.18          0.21          0.19       0.15
+                    Avenue
+                                Total                  5.37      0.42             0.50        0.37          0.38          0.55       0.41
+
+
+                                                                      Route-2 /A/
+
+                0.25
+
+AN-198
+
+                0.20
+
+
+                                                                                                                                   M-First
+                0.15
+                                                                                                                                   M-Third
+         Time                                                                                                                      I-First
+                0.10                                                                                                               I-Third
+                                                                                                                                   E-First
+                                                                                                                                   E-Third
+                0.05
+
+
+
+                0.00
+                             1             2          3         4             5          6             7             8
+
+                                                                    Check point
+                       Route-2 /B/
+
+                                  Check Point           Distance
+                                                                   M-Second      I-Second       E-Second
+                               (Intersection etc.)        /km/
+                       4-leg intersection between
+                 1     Ajilchin Street and Chinggis          0         0.00        0.00           0.00
+                       Avenue
+                 2     Tsagaan haalga                       1.4        0.43        0.25           0.08
+                 3     АПУ-гийн хойд уулзвар                 0.8       0.05        0.04           0.03
+                 4     120-н аюулгүйн тойрог                0.38       0.01        0.01           0.01
+                 5     120-ын автобусны буудал              0.28       0.04        0.03           0.03
+                 6     Замын газрын урд уулзвар             1.63       0.16        0.27           0.20
+                 7     Урбанекийн урд уулзвар               0.33       0.02        0.06           0.03
+                       3-leg intersection between Ikh
+                 8                                          0.95       0.04        0.22           0.04
+                       Touruu and Narni Street
+                                   Total                    5.77       0.75        0.88           0.41
+
+
+
+                                                                       Route-2 /B/
+AN-199
+                0.45
+                0.40
+                0.35
+                0.30
+                0.25
+                                                                                                                   M-Second
+         Time   0.20
+                                                                                                                   I-Second
+                0.15                                                                                               E-Second
+                0.10
+                0.05
+                0.00
+                              1             2           3          4          5             6              7   8
+
+                                                                   Check point
+

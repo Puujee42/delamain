@@ -214,6 +214,70 @@ What the synthetic studies say about measuring (`results/week16_learning_curve.c
   Include trips on small (tertiary) streets and on ring or bypass roads, otherwise k cannot be identified.
   Even 480 trips did not pin k down when every trip meets a random congestion level.
 
+### Comparing with Google Maps
+
+`google_compare.csv` lists 8 route/time rows. For each, open Google Maps → Directions → "Depart at" that date and time, and write Google's "typically X-Y min" range into `google_min` / `google_max` by hand (do not download anything). Then:
+
+```
+python3 compare_google.py google_compare.csv --out results/google_compare_result.csv
+```
+
+It prints the model's minutes next to Google's range, how many rows fall inside the range, and the mean gap overall, at peak vs off-peak and on workdays vs weekends. Google's numbers are its own prediction, not a measurement: keep them out of `trips.csv`.
+
+### Calibrated to published UB speeds (optional)
+
+`ub_published.py` fits the model to measured, published Ulaanbaatar speeds:
+- a 2013 GPS study, by road type and time of day;
+- 24 GPS car runs from JICA's 2022 report, on three corridors through the centre at the 2019–2020 morning and evening peaks.
+
+It checks the result on published figures it did not use: JICA's off-peak runs and slow sections, ADB's central Peace Avenue speed, and the 2026 congestion study's hourly pattern. Sources with links are in `published_sources.csv`. The current parameters are v2; v1 is kept in `results/published_calibration_v1.json`.
+
+```
+python3 ub_published.py                                   # fit v1 + v2, JICA run table, held-out checks, cross-validation (~1.5 min)
+python3 app.py --data data_ub_full --from-place "Сүхбаатарын талбай" --to-place "Хүннү молл" --depart "2026-12-23 18:00" --published
+python3 compare_google.py google_compare.csv --published  # both models next to Google's numbers
+```
+
+On the 24 measured JICA runs, the mean error is:
+
+| Model | Mean error |
+|---|---|
+| Week XVI | 95 % |
+| v1 | 16 % (it never saw the runs) |
+| v2 | 12 % (each corridor held out in turn) |
+
+Summer and winter repeats of the same run differ by about 11 %, so 12 % is close to the best these runs allow.
+
+Known weak spots of v2:
+- **The very centre:** v2 is too fast around Sukhbaatar Square (about 13–16 km/h where 5–8 were measured).
+- **Weekends:** they come out too slow.
+
+The default model is unchanged; `--published` is opt-in. See ANALYSIS.md §11–12. On `data_osm`, `--published` uses that graph's own refit (`results/rl_world_params_data_osm.json`) and says so on its first line. The default parameters were fitted on `data_ub_full` and came out 23 % too fast on `data_osm` (ANALYSIS.md §13.16).
+
+### Reinforcement-learning router (experimental, simulated)
+
+`rl_router.py` trains a Q-learning router in a traffic simulator built from the v2 calibration (on `data_osm`, for 8 popular destinations). `rl_experiments.py` reproduces every study. All of its minutes are **synthetic**. It cannot know more about real UB than v2 does.
+
+```
+python3 rl_experiments.py train      # ~30 min per destination; agents go to results/rl13_agents/ (git-ignored)
+python3 app.py --rl --from-place "Зайсан" --to-place "Сүхбаатарын талбай" --depart "2026-12-23 19:10"
+```
+
+In the simulator it stays at the exact time-dependent optimum, but only because it is started there. Learning from scratch failed: after 700 rounds it was still 17–19 % too optimistic, with 70–78 % of trips looping. It picks the same routes as the current system: trip times within 0.01 % (simulated). Results and limits: ANALYSIS.md §13. It is kept as a documented negative result, not as the router.
+
+### Time-dependent routing (`--td`)
+
+With `--published --td`, each street is timed at the clock minute the car reaches it, not at the departure minute. This uses time-dependent Dijkstra (`search.td_dijkstra`) on the calibrated 10-minute table. It also prints the snapshot route's time for comparison.
+
+```
+python3 app.py --data data_ub_full --published --td --from-place "Зайсан" --to-place "Сүхбаатарын талбай" --depart "2026-12-23 17:00"
+python3 td_experiments.py all        # FIFO check, td_exact agreement, 2,400 simulated trips, 24 JICA runs (in-sample and held out)
+```
+
+The routes are practically the same as before (simulated: trip times −0.008 %). The arrival-time estimate is better when the trip crosses a change in the daily profile. Simulated: error 3.65 → 3.52 min overall. Real: on the 24 JICA runs, with each corridor held out of the calibration (`td_experiments.py jica-loco`), the speed error falls from 14.8 % to 11.7 % on `data_ub_full`. The gain is all in the evening runs; mornings are unchanged. Results: ANALYSIS.md §13.13–13.15.
+
+**Busy roads (§14).** On the 24 real JICA runs, with each corridor held out, the model is not too fast on busy roads: busy runs +1.6 %, slightly too slow. It is too fast only on the 5 hand-picked slowest sections. A tested busy-road slowdown made held-out predictions worse and was rejected. It stays available for re-tests only: `--speed-correction results/speed_correction14_busy.json`, which prints a warning. `python3 speed_diag.py all` reruns the diagnosis. §14.4 lists the real trips still needed, with a `log_trip.py` checklist.
+
 ## Experiments, reports, tests
 
 ```sh

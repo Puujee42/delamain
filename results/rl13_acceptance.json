@@ -1,0 +1,17 @@
+{
+ "note": "SYNTHETIC (simulated world)",
+ "n_states": 2400,
+ "V_err_mean_pct": 0.0061035781908774095,
+ "V_err_meanabs_pct": 0.11126453565806775,
+ "V_err_p95abs_pct": 0.4065708269159418,
+ "V_err_maxabs_pct": 2.5121134245128274,
+ "share_V_within_2pct": 0.9995833333333334,
+ "mean_world_arrived": 1.0,
+ "mean_world_looped": 0.0,
+ "mean_world_path_gap_mean_pct": 0.0004071088434880846,
+ "mean_world_path_gap_p99_pct": 0.0,
+ "mean_world_path_gap_max_pct": 0.3085021149485434,
+ "share_within_1pct": 1.0,
+ "LEAK_rl_faster_than_td_exact_trips": 0,
+ "rl_fastest_vs_td_exact_pct": 0.0
+}

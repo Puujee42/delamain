@@ -1,0 +1,158 @@
+{
+ "gps2013_mean_abs_pct": {
+  "week16": 116.9,
+  "v1": 38.4,
+  "v2": 29.0
+ },
+ "jica2020_mean_abs_pct": {
+  "week16": 94.7,
+  "v1_never_saw": 16.2,
+  "v2_in_fit": 11.1,
+  "v2_fit_without_jica": 17.8,
+  "v2_leave_one_corridor_out": 11.9,
+  "v2_loco_bias": -0.8
+ },
+ "checks": [
+  {
+   "model": "Week XVI",
+   "check": "ADB: central Peace Avenue at peak 5-8 km/h",
+   "value": "18.5 km/h",
+   "pass": false,
+   "near": false
+  },
+  {
+   "model": "Week XVI",
+   "check": "ISDE2026: the evening (18:00) is the most congested time of a weekday",
+   "value": "slowest: evening (27.4 km/h)",
+   "pass": true
+  },
+  {
+   "model": "Week XVI",
+   "check": "ISDE2026: weekdays more congested than weekends (daytime)",
+   "value": "weekday 30.0 vs weekend 32.3 km/h",
+   "pass": true
+  },
+  {
+   "model": "Week XVI",
+   "check": "ISDE2026: the centre more congested than further out (evening)",
+   "value": "within 2 km 21.8 vs beyond 5 km 29.6 km/h",
+   "pass": true
+  },
+  {
+   "model": "Week XVI",
+   "check": "JICA2020: Dilav Khutagt Jamsranjav street (3 runs), published 8.8 / 7.6 / 8.7 km/h",
+   "value": "28.2 / 25.9 / 30.0 km/h (mean |error| 235%)",
+   "pass": false,
+   "near": false
+  },
+  {
+   "model": "Week XVI",
+   "check": "JICA2020: Peace Avenue westbound into Sukhbaatar Square (2 runs), published 6.2 / 5.8 km/h",
+   "value": "24.7 / 23.4 km/h (mean |error| 300%)",
+   "pass": false,
+   "near": false
+  },
+  {
+   "model": "Week XVI",
+   "check": "JICA2021: central corridors, weekday 15-17 h, 14.7 km/h (runs 9.0-23.1)",
+   "value": "26.8 km/h on the three JICA2020 corridors",
+   "pass": false
+  },
+  {
+   "model": "v1",
+   "check": "ADB: central Peace Avenue at peak 5-8 km/h",
+   "value": "8.9 km/h",
+   "pass": false,
+   "near": true
+  },
+  {
+   "model": "v1",
+   "check": "ISDE2026: the evening (18:00) is the most congested time of a weekday",
+   "value": "slowest: evening (14.5 km/h)",
+   "pass": true
+  },
+  {
+   "model": "v1",
+   "check": "ISDE2026: weekdays more congested than weekends (daytime)",
+   "value": "weekday 16.8 vs weekend 17.2 km/h",
+   "pass": true
+  },
+  {
+   "model": "v1",
+   "check": "ISDE2026: the centre more congested than further out (evening)",
+   "value": "within 2 km 7.4 vs beyond 5 km 21.2 km/h",
+   "pass": true
+  },
+  {
+   "model": "v1",
+   "check": "JICA2020: Dilav Khutagt Jamsranjav street (3 runs), published 8.8 / 7.6 / 8.7 km/h",
+   "value": "19.8 / 14.0 / 15.4 km/h (mean |error| 96%)",
+   "pass": false,
+   "near": false
+  },
+  {
+   "model": "v1",
+   "check": "JICA2020: Peace Avenue westbound into Sukhbaatar Square (2 runs), published 6.2 / 5.8 km/h",
+   "value": "13.3 / 10.7 km/h (mean |error| 100%)",
+   "pass": false,
+   "near": false
+  },
+  {
+   "model": "v1",
+   "check": "JICA2021: central corridors, weekday 15-17 h, 14.7 km/h (runs 9.0-23.1)",
+   "value": "10.4 km/h on the three JICA2020 corridors",
+   "pass": false
+  },
+  {
+   "model": "v2",
+   "check": "ADB: central Peace Avenue at peak 5-8 km/h",
+   "value": "13.1 km/h",
+   "pass": false,
+   "near": false
+  },
+  {
+   "model": "v2",
+   "check": "ISDE2026: the evening (18:00) is the most congested time of a weekday",
+   "value": "slowest: evening (12.6 km/h)",
+   "pass": true
+  },
+  {
+   "model": "v2",
+   "check": "ISDE2026: weekdays more congested than weekends (daytime)",
+   "value": "weekday 14.5 vs weekend 15.4 km/h",
+   "pass": true
+  },
+  {
+   "model": "v2",
+   "check": "ISDE2026: the centre more congested than further out (evening)",
+   "value": "within 2 km 8.3 vs beyond 5 km 15.3 km/h",
+   "pass": true
+  },
+  {
+   "model": "v2",
+   "check": "JICA2020: Dilav Khutagt Jamsranjav street (3 runs), published 8.8 / 7.6 / 8.7 km/h",
+   "value": "16.2 / 12.5 / 13.4 km/h (mean |error| 67%)",
+   "pass": false,
+   "near": false
+  },
+  {
+   "model": "v2",
+   "check": "JICA2020: Peace Avenue westbound into Sukhbaatar Square (2 runs), published 6.2 / 5.8 km/h",
+   "value": "16.3 / 13.9 km/h (mean |error| 151%)",
+   "pass": false,
+   "near": false
+  },
+  {
+   "model": "v2",
+   "check": "JICA2021: central corridors, weekday 15-17 h, 14.7 km/h (runs 9.0-23.1)",
+   "value": "12.0 km/h on the three JICA2020 corridors",
+   "pass": true
+  }
+ ],
+ "gps2013_leave_one_category_out_v2": {
+  "1": 48.6,
+  "4": 15.2,
+  "5": 52.0,
+  "6": 71.5
+ }
+}

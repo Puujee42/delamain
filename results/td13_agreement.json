@@ -1,0 +1,19 @@
+{
+ "note": "SYNTHETIC trips (section-13 test trips, mean-time world)",
+ "n_trips": 2400,
+ "same_trips_as_rl13_eval_trips_csv": true,
+ "step_lookup_identical_paths": 2400,
+ "step_lookup_max_abs_time_diff_min": 0.0,
+ "linear_lookup_same_path_as_td_exact": 2396,
+ "linear_minus_td_exact_min": {
+  "mean": 0.0008399877778119229,
+  "min": -0.25212907231286863,
+  "max": 0.2941411874555797
+ },
+ "linear_route_driven_on_step_world_minus_td_exact_min": {
+  "mean": 1.450915729871364e-05,
+  "min": -0.03348963895541601,
+  "max": 0.03653052081631358,
+  "share_slower_than_1e-9": 0.00125
+ }
+}
